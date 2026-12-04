@@ -1,320 +1,621 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T06:21:54.307057+00:00",
+  "generated_at": "2026-12-04T06:53:04.967881+00:00",
   "total_candidates": 143,
   "ai_enabled": true,
   "items": [
     {
-      "full_name": "earendil-works/pi",
-      "html_url": "https://github.com/earendil-works/pi",
+      "full_name": "DietrichGebert/ponytail",
+      "html_url": "https://github.com/DietrichGebert/ponytail",
       "track_id": "ai-agent",
       "track_name": "AI & Agent",
-      "language": "TypeScript",
-      "stars": 125526,
-      "stars_today": 215,
-      "forks": 16257,
-      "score": 57.95,
-      "summary_mode": "ai",
-      "one_liner": "极简可扩展的 AI 编码 Agent 工具包，统一 LLM API、Agent 循环与终端界面。",
-      "highlights": [
-        "统一多厂商 LLM API，支持 OpenAI、Anthropic、Google 等",
-        "通过扩展、技能、提示模板和主题自由定制工作流",
-        "支持交互、JSON/RPC 模式及 TypeScript SDK 多种集成方式"
-      ],
-      "use_cases": "想深度定制 AI 编码助手的开发者，以及构建 Agent 应用的团队",
-      "quick_start": "curl -fsSL https://pi.dev/install.sh | sh",
-      "reason": "12.5 万星高热度，模块化设计让 Agent 真正贴合个人工作流",
-      "topics": [],
-      "sources": [
-        "search:devtools-indie",
-        "trending"
-      ]
-    },
-    {
-      "full_name": "open-webui/open-webui",
-      "html_url": "https://github.com/open-webui/open-webui",
-      "track_id": "ai-agent",
-      "track_name": "AI & Agent",
-      "language": "Svelte",
-      "stars": 160187,
+      "language": "JavaScript",
+      "stars": 204426,
       "stars_today": 0,
-      "forks": 23238,
-      "score": 57.05,
+      "forks": 11742,
+      "score": 52.2,
       "summary_mode": "ai",
-      "one_liner": "自托管、可离线运行的友好 AI 聊天界面，统一接入 Ollama 与 OpenAI 兼容模型。",
+      "one_liner": "让 AI 编程助手像最懒的资深工程师一样思考，只写任务真正需要的代码。",
       "highlights": [
-        "完全离线自托管，数据不出本地，支持 Ollama 与 OpenAI 兼容 API",
-        "可扩展为 Agent 平台，通过 ACP 接入智能体与工具链",
-        "提供 Docker、pip、桌面端多种部署方式，开箱即用"
+        "以技能或插件形式注入 Claude Code、Cursor 等 20 种 AI 代理",
+        "基准测试：代码量 -53%、耗时 -41%、成本 -26%、token -45%",
+        "代码更少但更安全：98% 高风险逻辑附带测试，安全任务全部通过"
       ],
-      "use_cases": "想私有化部署大模型对话界面的个人、团队与企业，注重数据隐私者。",
-      "quick_start": "docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main",
-      "reason": "16 万星的自托管 AI 界面标杆，正从聊天 UI 演进为完整 Agent 平台。",
-      "topics": [
-        "ai",
-        "llm",
-        "llm-ui",
-        "llm-webui",
-        "llms",
-        "mcp"
-      ],
-      "sources": [
-        "search:ai-agent",
-        "search:devtools-indie"
-      ]
-    },
-    {
-      "full_name": "morluto/rea",
-      "html_url": "https://github.com/morluto/rea",
-      "track_id": "ai-agent",
-      "track_name": "AI & Agent",
-      "language": "TypeScript",
-      "stars": 488795,
-      "stars_today": 0,
-      "forks": 118179,
-      "score": 56.1,
-      "summary_mode": "ai",
-      "one_liner": "让 AI Agent 通过 MCP 逆向分析二进制、应用与运行时行为，无需源码即可理解功能实现。",
-      "highlights": [
-        "统一 MCP 接口连接原生二进制、JS/Electron、.NET 与网站分析工具",
-        "分析全程本地运行，结论附带证据与局限性说明",
-        "可复用已有 Hopper、Ghidra、IDA 等引擎，静态 JS 分析无需原生引擎"
-      ],
-      "use_cases": "适合想复刻竞品功能、研究应用内部机制的开发者与安全研究人员。",
-      "quick_start": "npx rea-agents setup",
-      "reason": "把逆向工程能力封装成 Agent 可调用的 MCP 工具，降低无源码分析门槛。",
+      "use_cases": "适合使用 Claude Code、Cursor 等 AI 编程代理的开发者，用于减少冗余代码和 token 消耗。",
+      "quick_start": "npm install @dietrichgebert/ponytail",
+      "reason": "用实测数据证明“少写代码”能同时降低成本和提升测试覆盖率，契合当前 AI 代理提效趋势。",
       "topics": [
         "agent-skills",
-        "ai",
-        "android",
+        "ai-agents",
+        "claude",
         "claude-code",
-        "cli",
-        "cpp"
+        "claude-code-plugin",
+        "cursor-rules"
       ],
       "sources": [
         "search:ai-agent"
       ]
     },
     {
-      "full_name": "NousResearch/hermes-agent",
-      "html_url": "https://github.com/NousResearch/hermes-agent",
+      "full_name": "JuliusBrussee/caveman",
+      "html_url": "https://github.com/JuliusBrussee/caveman",
       "track_id": "ai-agent",
       "track_name": "AI & Agent",
-      "language": "Python",
-      "stars": 268148,
+      "language": "Go",
+      "stars": 124771,
       "stars_today": 0,
-      "forks": 61086,
-      "score": 55.87,
+      "forks": 7307,
+      "score": 46.93,
       "summary_mode": "ai",
-      "one_liner": "自改进 AI 智能体，能从经验中创建并优化技能，跨会话记住你。",
+      "one_liner": "用更少 token 让 AI 编码代理回答更短、工具输出更小，且原文可恢复。",
       "highlights": [
-        "内置学习闭环：自动生成技能、使用中自我改进、检索历史会话",
-        "多平台网关：Telegram/Discord/Slack/WhatsApp/CLI 统一接入",
-        "六种终端后端，支持无服务器休眠，可跑在 5 美元 VPS 上"
+        "Skill + 本地代理双模式，兼容 30+ 编码代理",
+        "实测整场 Claude Code 会话省 42.9% 成本",
+        "压缩后的工具输出可完整还原，代码保持精确"
       ],
-      "use_cases": "需要长期陪伴、可自托管、跨平台使用的开发者与 AI 研究者。",
-      "quick_start": "curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash",
-      "reason": "唯一带完整学习闭环的开源智能体，模型可自由切换，部署成本极低。",
+      "use_cases": "高频使用 Claude Code、Codex 等编码代理且在意 token 成本的开发者",
+      "quick_start": "npx @caveman-ai/cli@latest",
+      "reason": "被 Adobe Research 引用、JetBrains A/B 验证，省钱效果有实测数据支撑。",
       "topics": [
         "ai",
-        "ai-agent",
-        "ai-agents",
         "anthropic",
-        "chatgpt",
-        "claude"
-      ],
-      "sources": [
-        "search:ai-agent"
-      ]
-    },
-    {
-      "full_name": "immich-app/immich",
-      "html_url": "https://github.com/immich-app/immich",
-      "track_id": "devtools-indie",
-      "track_name": "效率工具 & 独立开发",
-      "language": "TypeScript",
-      "stars": 120829,
-      "stars_today": 0,
-      "forks": 7763,
-      "score": 41.89,
-      "summary_mode": "ai",
-      "one_liner": "高性能自托管照片视频管理方案，替代谷歌相册，数据完全自主可控。",
-      "highlights": [
-        "支持自动备份、人脸识别、CLIP语义搜索与全局地图",
-        "移动端与Web端功能齐全，支持多用户、相册共享与OAuth",
-        "基于TypeScript/NestJS/Flutter构建，性能高且可自定义存储结构"
-      ],
-      "use_cases": "适合注重隐私、希望自建照片库的个人、家庭或小团队",
-      "quick_start": "",
-      "reason": "12万星标验证的开源谷歌相册替代品，功能成熟且社区活跃",
-      "topics": [
-        "backup-tool",
-        "flutter",
-        "google-photos",
-        "google-photos-alternative",
-        "javascript",
-        "mobile-app"
-      ],
-      "sources": [
-        "search:devtools-indie"
-      ]
-    },
-    {
-      "full_name": "Stirling-Tools/Stirling-PDF",
-      "html_url": "https://github.com/Stirling-Tools/Stirling-PDF",
-      "track_id": "devtools-indie",
-      "track_name": "效率工具 & 独立开发",
-      "language": "TypeScript",
-      "stars": 98060,
-      "stars_today": 0,
-      "forks": 9337,
-      "score": 41.56,
-      "summary_mode": "ai",
-      "one_liner": "开源PDF平台，本地或自托管完成编辑、签名、转换，文档不外传。",
-      "highlights": [
-        "50+PDF工具：合并、拆分、签名、脱敏、OCR、压缩",
-        "桌面端、浏览器、自托管服务器及私有API多形态部署",
-        "无代码自动化流水线与REST API，支持批量处理"
-      ],
-      "use_cases": "注重隐私的个人、团队与企业，需自托管PDF处理或集成API的开发者。",
-      "quick_start": "docker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf",
-      "reason": "近9.8万Star的PDF首选开源方案，隐私安全且功能覆盖全面。",
-      "topics": [
-        "docker",
-        "hacktoberfest",
-        "java",
-        "pdf",
-        "pdf-converter",
-        "pdf-editor"
-      ],
-      "sources": [
-        "search:devtools-indie"
-      ]
-    },
-    {
-      "full_name": "Egonex-AI/Understand-Anything",
-      "html_url": "https://github.com/Egonex-AI/Understand-Anything",
-      "track_id": "devtools-indie",
-      "track_name": "效率工具 & 独立开发",
-      "language": "TypeScript",
-      "stars": 95388,
-      "stars_today": 0,
-      "forks": 8124,
-      "score": 41.51,
-      "summary_mode": "ai",
-      "one_liner": "把任意代码库或文档转成可交互知识图谱，帮你快速看懂整体结构。",
-      "highlights": [
-        "多智能体流水线自动分析文件、函数、类与依赖关系",
-        "支持结构图、业务域视图与知识库图谱三种视角",
-        "内置引导式导览、模糊语义搜索与改动影响分析"
-      ],
-      "use_cases": "适合接手大型陌生代码库的开发者、新人上手与架构梳理。",
-      "quick_start": "",
-      "reason": "近十万星标，跨 Claude Code、Cursor、Copilot 等多款 AI 编程工具通用。",
-      "topics": [
-        "antigravity-skills",
-        "business-knowledge",
+        "caveman",
+        "claude",
         "claude-code",
-        "claude-skills",
-        "codebase-analysis",
-        "codex"
-      ],
-      "sources": [
-        "search:devtools-indie"
-      ]
-    },
-    {
-      "full_name": "t8y2/dbx",
-      "html_url": "https://github.com/t8y2/dbx",
-      "track_id": "systems-infra",
-      "track_name": "系统内核 & 高性能",
-      "language": "Rust",
-      "stars": 32383,
-      "stars_today": 130,
-      "forks": 2967,
-      "score": 38.01,
-      "summary_mode": "ai",
-      "one_liner": "轻量跨平台数据库客户端，25MB 支持 100+ 数据库，内置 AI 与 MCP。",
-      "highlights": [
-        "25MB 单包覆盖 MySQL、PostgreSQL、Redis、达梦等 100+ 数据库",
-        "同时提供桌面端、Docker、CLI 三种形态，内置 AI 助手与 MCP Server",
-        "Rust 编写，跨平台轻量，兼顾 GUI 与命令行使用体验"
-      ],
-      "use_cases": "需要统一管理多种数据库的开发者、DBA，以及想在本地或容器中快速连库的团队。",
-      "quick_start": "",
-      "reason": "Star 超 3.2 万且今日仍涨 130，轻量多库+AI/MCP 契合当下数据库工具需求。",
-      "topics": [
-        "ai",
-        "cli",
-        "clickhouse",
-        "database",
-        "database-client",
-        "database-management"
-      ],
-      "sources": [
-        "trending"
-      ]
-    },
-    {
-      "full_name": "astral-sh/uv",
-      "html_url": "https://github.com/astral-sh/uv",
-      "track_id": "systems-infra",
-      "track_name": "系统内核 & 高性能",
-      "language": "Rust",
-      "stars": 92968,
-      "stars_today": 0,
-      "forks": 4019,
-      "score": 37.92,
-      "summary_mode": "ai",
-      "one_liner": "用 Rust 重写的极速 Python 包与项目管理器，一个工具替代 pip、poetry、pyenv 等。",
-      "highlights": [
-        "比 pip 快 10-100 倍，统一替代 pip、poetry、pyenv、pipx 等工具",
-        "支持通用 lockfile、Cargo 风格工作区与全局缓存去重",
-        "可运行脚本、管理 Python 版本与工具，兼容 pip 命令接口"
-      ],
-      "use_cases": "适合追求安装速度与统一工具链的 Python 开发者、CI 流水线与多项目团队",
-      "quick_start": "curl -LsSf https://astral.sh/uv/install.sh | sh",
-      "reason": "近 9.3 万 Star，正成为 Python 包管理事实标准，显著提速开发与 CI。",
-      "topics": [
-        "packaging",
-        "python",
-        "resolver",
-        "uv"
+        "llm"
       ],
       "sources": [
         "search:systems-infra"
       ]
     },
     {
-      "full_name": "excalidraw/excalidraw",
-      "html_url": "https://github.com/excalidraw/excalidraw",
+      "full_name": "infiniflow/ragflow",
+      "html_url": "https://github.com/infiniflow/ragflow",
+      "track_id": "ai-agent",
+      "track_name": "AI & Agent",
+      "language": "Go",
+      "stars": 95143,
+      "stars_today": 0,
+      "forks": 11506,
+      "score": 46.4,
+      "summary_mode": "ai",
+      "one_liner": "开源RAG引擎，融合Agent能力，为LLM构建高保真上下文层。",
+      "highlights": [
+        "深度文档解析与可视化分块，提升检索精度",
+        "内置Agent模板与多级思考模式，支持Agentic RAG",
+        "统一上下文引擎，可接入多种数据源并增量同步"
+      ],
+      "use_cases": "适合构建企业知识库、智能问答与Agent应用的开发者团队。",
+      "quick_start": "docker compose -f docker/docker-compose.yml up -d",
+      "reason": "近10万Star的RAG头部项目发布1.0，新增Agentic检索与知识编译。",
+      "topics": [
+        "agent-harness",
+        "agent-native-database",
+        "agentic-ai",
+        "agentic-retrieval",
+        "agentic-search",
+        "ai"
+      ],
+      "sources": [
+        "search:systems-infra"
+      ]
+    },
+    {
+      "full_name": "mattpocock/skills",
+      "html_url": "https://github.com/mattpocock/skills",
+      "track_id": "ai-agent",
+      "track_name": "AI & Agent",
+      "language": "Shell",
+      "stars": 338755,
+      "stars_today": 0,
+      "forks": 28577,
+      "score": 45.36,
+      "summary_mode": "ai",
+      "one_liner": "提供一套小型、可组合、可改写的 AI 编码代理技能，让代理做真实工程而非氛围编程。",
+      "highlights": [
+        "技能小而可组合，不接管流程，保留开发者控制权",
+        "兼容任意模型与多种代理（Claude Code、Codex、Copilot 等）",
+        "含 /grill-me 等技能，先对齐需求再动手改代码"
+      ],
+      "use_cases": "适合用 AI 编码代理做真实项目的工程师，尤其是想摆脱重型流程框架的人。",
+      "quick_start": "claude plugin install mattpocock-skills@claude-plugins-official",
+      "reason": "作者日常实战技能开源，星标极高，为代理工程化提供轻量可改的参考范式。",
+      "topics": [],
+      "sources": [
+        "search:ai-agent"
+      ]
+    },
+    {
+      "full_name": "zhouxiaoka/autoclip",
+      "html_url": "https://github.com/zhouxiaoka/autoclip",
+      "track_id": "devtools-indie",
+      "track_name": "效率工具 & 独立开发",
+      "language": "Python",
+      "stars": 21764,
+      "stars_today": 694,
+      "forks": 3014,
+      "score": 40.87,
+      "summary_mode": "ai",
+      "one_liner": "开源本地AI视频剪辑工具，一键把长视频自动剪成适配各平台的短视频。",
+      "highlights": [
+        "本地渲染零订阅，支持Ollama/Whisper完全离线运行",
+        "自动识别高光片段、追踪说话人、生成字幕封面与文案",
+        "内置MCP服务，可被AI Agent调用做视频剪辑"
+      ],
+      "use_cases": "播客、访谈、课程、游戏直播创作者及独立开发者做内容二次分发",
+      "quick_start": "",
+      "reason": "OpusClip开源替代，今日新增694星，本地优先且支持AI Agent集成",
+      "topics": [
+        "ai-agent",
+        "ai-video-editor",
+        "claude-code",
+        "content-repurposing",
+        "desktop-app",
+        "douyin"
+      ],
+      "sources": [
+        "trending"
+      ]
+    },
+    {
+      "full_name": "microsoft/playwright",
+      "html_url": "https://github.com/microsoft/playwright",
+      "track_id": "devtools-indie",
+      "track_name": "效率工具 & 独立开发",
+      "language": "TypeScript",
+      "stars": 101734,
+      "stars_today": 0,
+      "forks": 7060,
+      "score": 40.42,
+      "summary_mode": "ai",
+      "one_liner": "用一套 API 跨 Chromium、Firefox、WebKit 做端到端测试与浏览器自动化。",
+      "highlights": [
+        "自动等待与 web-first 断言，无需人为设置超时",
+        "每个测试独立浏览器上下文，隔离且开销极低",
+        "Trace Viewer 回放操作、DOM 快照与网络请求"
+      ],
+      "use_cases": "前端团队做 E2E 测试，以及用 AI 编码代理驱动浏览器自动化的人。",
+      "quick_start": "npm init playwright@latest",
+      "reason": "新增 CLI 与 MCP 入口，让编码代理和 LLM 也能低成本驱动浏览器。",
+      "topics": [
+        "automation",
+        "chrome",
+        "chromium",
+        "e2e-testing",
+        "electron",
+        "end-to-end-testing"
+      ],
+      "sources": [
+        "search:devtools-indie"
+      ]
+    },
+    {
+      "full_name": "clash-verge-rev/clash-verge-rev",
+      "html_url": "https://github.com/clash-verge-rev/clash-verge-rev",
+      "track_id": "devtools-indie",
+      "track_name": "效率工具 & 独立开发",
+      "language": "TypeScript",
+      "stars": 162368,
+      "stars_today": 0,
+      "forks": 11690,
+      "score": 39.09,
+      "summary_mode": "ai",
+      "one_liner": "基于 Tauri 的跨平台 Clash Meta 图形客户端，提供现代化代理管理体验。",
+      "highlights": [
+        "Rust+Tauri 2 构建，体积小、性能强",
+        "内置 mihomo 内核，支持 TUN 模式与系统代理守卫",
+        "可视化节点/规则编辑，支持 WebDAV 配置同步"
+      ],
+      "use_cases": "需要跨 Windows/macOS/Linux 管理代理规则与订阅的进阶用户",
+      "quick_start": "",
+      "reason": "16 万 Star 的活跃维护项目，是 Clash 生态中最主流的跨平台 GUI 之一",
+      "topics": [
+        "clash",
+        "clash-meta",
+        "clash-verge",
+        "linux",
+        "mac",
+        "mihomo"
+      ],
+      "sources": [
+        "search:systems-infra"
+      ]
+    },
+    {
+      "full_name": "dani-garcia/vaultwarden",
+      "html_url": "https://github.com/dani-garcia/vaultwarden",
+      "track_id": "systems-infra",
+      "track_name": "系统内核 & 高性能",
+      "language": "Rust",
+      "stars": 72084,
+      "stars_today": 0,
+      "forks": 3607,
+      "score": 37.78,
+      "summary_mode": "ai",
+      "one_liner": "用 Rust 实现轻量级 Bitwarden 兼容服务端，适合自托管密码管理。",
+      "highlights": [
+        "Rust 编写，资源占用远低于官方服务，适合低配自托管",
+        "兼容官方 Bitwarden 客户端，支持个人保险库、Send、附件等",
+        "完整组织功能：集合、共享、成员角色、事件日志、2FA"
+      ],
+      "use_cases": "适合想自托管密码管理、追求低资源占用的个人或小团队。",
+      "quick_start": "docker run -d --name vaultwarden -v /vw-data/:/data/ -p 80:80 vaultwarden/server:latest",
+      "reason": "7.2 万星标，是自托管密码管理领域最活跃的 Rust 替代方案。",
+      "topics": [
+        "bitwarden",
+        "bitwarden-rs",
+        "docker",
+        "rocket",
+        "rust",
+        "vaultwarden"
+      ],
+      "sources": [
+        "search:systems-infra"
+      ]
+    },
+    {
+      "full_name": "netdata/netdata",
+      "html_url": "https://github.com/netdata/netdata",
+      "track_id": "systems-infra",
+      "track_name": "系统内核 & 高性能",
+      "language": "Go",
+      "stars": 81773,
+      "stars_today": 0,
+      "forks": 6752,
+      "score": 37.38,
+      "summary_mode": "ai",
+      "one_liner": "开源全栈可观测性平台，每秒采集指标、日志、链路并用AI自动定位故障。",
+      "highlights": [
+        "每指标每秒采集，内置机器学习异常检测，成本约0.6字节/样本",
+        "分布式独立Hub架构，数据不集中，可扩展至10万+节点",
+        "2000+集成，覆盖APM、NPM、日志、云与OpenTelemetry"
+      ],
+      "use_cases": "适合运维/SRE团队及需要实时全栈监控与AI排障的基础设施场景。",
+      "quick_start": "",
+      "reason": "8万+星的开源可观测性标杆，AI SRE与全栈实时监控持续受关注。",
+      "topics": [
+        "ai",
+        "anomaly-detection",
+        "dashboard",
+        "data-visualization",
+        "database",
+        "devops"
+      ],
+      "sources": [
+        "search:systems-infra"
+      ]
+    },
+    {
+      "full_name": "AykutSarac/jsoncrack.com",
+      "html_url": "https://github.com/AykutSarac/jsoncrack.com",
       "track_id": "frontend-viz",
       "track_name": "前端工程 & 可视化",
       "language": "TypeScript",
-      "stars": 136875,
+      "stars": 44688,
       "stars_today": 0,
-      "forks": 16475,
-      "score": 37.75,
+      "forks": 3592,
+      "score": 37.2,
       "summary_mode": "ai",
-      "one_liner": "开源手绘风虚拟白板，可实时协作、端到端加密，也能以 React 组件嵌入自有应用。",
+      "one_liner": "将 JSON、YAML、XML、CSV 数据转换为可交互图形，便于探索、格式化与校验。",
       "highlights": [
-        "手绘风格无限画布，支持箭头绑定、Mermaid 转可编辑图形",
-        "实时协作 + 端到端加密 + 本地优先自动保存",
-        "提供 @excalidraw/excalidraw React 组件，可深度定制嵌入"
+        "多格式互转与图形化展示，支持深色/浅色模式",
+        "内置 jq/JSONPath 查询、Schema 生成与多语言代码生成",
+        "纯本地处理数据，支持导出 PNG/JPEG/SVG 图片"
       ],
-      "use_cases": "适合画流程图/线框图的产品、设计、研发团队，以及需内嵌白板的 SaaS 应用。",
-      "quick_start": "npm install react react-dom @excalidraw/excalidraw",
-      "reason": "13.6 万 Star 的成熟白板方案，MIT 开源且可组件化嵌入，替代商业白板首选。",
+      "use_cases": "适合开发者、数据分析师快速理解复杂 JSON 结构，或集成到 VS Code/Chrome 中使用。",
+      "quick_start": "git clone https://github.com/AykutSarac/jsoncrack.com.git && cd jsoncrack.com && pnpm install && pnpm dev:www",
+      "reason": "4.4 万星的前端可视化利器，本地隐私安全，集成生态完善，值得前端与数据工作者关注。",
       "topics": [
-        "canvas",
-        "collaboration",
+        "csv",
         "diagrams",
-        "drawing",
-        "hacktoberfest",
-        "productivity"
+        "graph",
+        "json",
+        "nextjs",
+        "react"
       ],
       "sources": [
         "search:frontend-viz"
+      ]
+    },
+    {
+      "full_name": "cathrynlavery/diagram-design",
+      "html_url": "https://github.com/cathrynlavery/diagram-design",
+      "track_id": "trending-general",
+      "track_name": "全站热榜",
+      "language": "HTML",
+      "stars": 78765,
+      "stars_today": 759,
+      "forks": 5492,
+      "score": 37.11,
+      "summary_mode": "ai",
+      "one_liner": "让 AI 编码代理按品牌风格生成 54 种编辑级图表，输出单文件 HTML+SVG。",
+      "highlights": [
+        "54 种图表类型，覆盖架构图、象限图、时序图等常见需求",
+        "输出自包含 HTML+SVG，双击即开，无外部依赖",
+        "可导入 draw.io/Mermaid/Excalidraw/PlantUML，并抓取网站配色字体匹配品牌"
+      ],
+      "use_cases": "适合用 Claude Code、Cursor 等 AI 代理写文档、做架构图的技术团队与独立开发者。",
+      "quick_start": "npx skills add cathrynlavery/diagram-design",
+      "reason": "近 8 万星且日增 759，填补 AI 代理生成图表“能用但难看”的空白。",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "codex",
+        "data-visualization",
+        "diagrams",
+        "drawio"
+      ],
+      "sources": [
+        "trending"
+      ]
+    },
+    {
+      "full_name": "elementalsouls/Claude-BugHunter",
+      "html_url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "track_id": "trending-general",
+      "track_name": "全站热榜",
+      "language": "Python",
+      "stars": 34755,
+      "stars_today": 1422,
+      "forks": 3396,
+      "score": 36.78,
+      "summary_mode": "ai",
+      "one_liner": "为 Claude Code 提供 85 个技能包，让 AI 像资深漏洞赏金研究员一样工作。",
+      "highlights": [
+        "85 个技能 + 16 个斜杠命令，覆盖 24 类漏洞与 681 条公开报告模式",
+        "内置企业身份与基础设施攻击矩阵，含 2024–2026 CVE 链",
+        "按主题自动加载技能，无需按名称调用，支持 Burp MCP 集成"
+      ],
+      "use_cases": "适合漏洞赏金猎人、外部红队及授权渗透测试人员使用",
+      "quick_start": "/plugin marketplace add elementalsouls/Claude-BugHunter",
+      "reason": "今日新增 1422 星，将 Claude Code 变成可审计的实战化红队操作员",
+      "topics": [
+        "ai-security",
+        "anthropic",
+        "application-security",
+        "bug-bounty",
+        "bugbounty",
+        "bugcrowd"
+      ],
+      "sources": [
+        "trending"
+      ]
+    },
+    {
+      "full_name": "d3/d3",
+      "html_url": "https://github.com/d3/d3",
+      "track_id": "frontend-viz",
+      "track_name": "前端工程 & 可视化",
+      "language": "Shell",
+      "stars": 114077,
+      "stars_today": 0,
+      "forks": 22654,
+      "score": 36.27,
+      "summary_mode": "ai",
+      "one_liner": "用 SVG、Canvas 和 HTML 把数据变成动态可视化图形。",
+      "highlights": [
+        "基于 Web 标准的底层 API，提供极高的定制自由度",
+        "十余年沉淀，是众多高层图表库的底层基石",
+        "支持 SVG、Canvas、HTML 多种渲染方式"
+      ],
+      "use_cases": "适合需要高度定制数据可视化的前端开发者与数据从业者",
+      "quick_start": "npm install d3",
+      "reason": "114k Stars 的可视化领域标杆，至今仍是定制图表首选",
+      "topics": [
+        "chart",
+        "charts",
+        "d3",
+        "data-visualization",
+        "svg",
+        "visualization"
+      ],
+      "sources": [
+        "search:frontend-viz"
+      ]
+    },
+    {
+      "full_name": "farion1231/cc-switch",
+      "html_url": "https://github.com/farion1231/cc-switch",
+      "track_id": "ai-agent",
+      "track_name": "AI & Agent",
+      "language": "Rust",
+      "stars": 159092,
+      "stars_today": 0,
+      "forks": 10382,
+      "score": 45.14,
+      "summary_mode": "ai",
+      "one_liner": "一键切换 Claude Code、Codex 等 AI 编程工具的 API 供应商，并统一管理 MCP、Skills 与提示词。",
+      "highlights": [
+        "跨平台桌面应用，基于 Tauri 2 与 Rust 构建",
+        "一键切换多家 AI 编程工具的 API 供应商",
+        "集中管理 MCP、Skills、Prompts，免手改配置文件"
+      ],
+      "use_cases": "同时使用多个 AI 编程工具、需频繁切换 API 供应商的开发者",
+      "quick_start": "",
+      "reason": "Star 数极高，解决多 AI 编程工具配置碎片化痛点，省去手改 JSON、TOML、YAML 的麻烦。",
+      "topics": [
+        "ai-tools",
+        "claude-code",
+        "codex",
+        "deepseek-harness",
+        "desktop-app",
+        "grok"
+      ],
+      "sources": [
+        "search:ai-agent"
+      ]
+    },
+    {
+      "full_name": "anthropics/skills",
+      "html_url": "https://github.com/anthropics/skills",
+      "track_id": "ai-agent",
+      "track_name": "AI & Agent",
+      "language": "Python",
+      "stars": 204145,
+      "stars_today": 0,
+      "forks": 23895,
+      "score": 44.46,
+      "summary_mode": "ai",
+      "one_liner": "Anthropic 开源 Claude Agent Skills 实现与规范，让 Claude 按可复用指令完成专项任务。",
+      "highlights": [
+        "每个技能是含 SKILL.md 的自包含文件夹，动态加载指令与脚本",
+        "开源 docx/pdf/pptx/xlsx 文档技能，为生产级复杂技能提供参考",
+        "提供 Agent Skills 规范、模板与插件市场安装方式"
+      ],
+      "use_cases": "想让 Claude 稳定执行文档处理、企业工作流或自定义任务的开发者与团队。",
+      "quick_start": "/plugin marketplace add anthropics/skills",
+      "reason": "20 万星的开源技能库，是构建可复用 Agent 能力的事实参考标准。",
+      "topics": [
+        "agent-skills"
+      ],
+      "sources": [
+        "search:ai-agent"
+      ]
+    },
+    {
+      "full_name": "ollama/ollama",
+      "html_url": "https://github.com/ollama/ollama",
+      "track_id": "ai-agent",
+      "track_name": "AI & Agent",
+      "language": "Go",
+      "stars": 189048,
+      "stars_today": 0,
+      "forks": 19379,
+      "score": 43.76,
+      "summary_mode": "ai",
+      "one_liner": "一条命令在本地或云端运行 DeepSeek、Qwen、Gemma 等开源大模型。",
+      "highlights": [
+        "Go 编写，跨 macOS/Windows/Linux/Docker 一键安装",
+        "内置 REST API 与 Python/JS SDK，可接入 Claude Code 等工具",
+        "支持 llama.cpp 后端，模型下载运行管理一体化"
+      ],
+      "use_cases": "想在本地私有化部署或快速试用开源大模型的开发者与团队",
+      "quick_start": "curl -fsSL https://ollama.com/install.sh | sh",
+      "reason": "近 19 万 Star 的开源模型运行事实标准，生态集成极广",
+      "topics": [
+        "deepseek",
+        "gemma",
+        "glm",
+        "go",
+        "golang",
+        "gpt-oss"
+      ],
+      "sources": [
+        "search:ai-agent"
+      ]
+    },
+    {
+      "full_name": "huggingface/transformers",
+      "html_url": "https://github.com/huggingface/transformers",
+      "track_id": "ai-agent",
+      "track_name": "AI & Agent",
+      "language": "Python",
+      "stars": 169612,
+      "stars_today": 0,
+      "forks": 35387,
+      "score": 43.37,
+      "summary_mode": "ai",
+      "one_liner": "统一文本、视觉、音频与多模态模型的PyTorch定义框架，推理训练共用一套实现。",
+      "highlights": [
+        "一次定义模型，推理与训练复用同一PyTorch实现",
+        "新架构发布即跟进，并复现原始论文结果",
+        "vLLM、SGLang、Unsloth等生态工具直接基于其定义构建"
+      ],
+      "use_cases": "适合需要快速加载、微调或部署主流开源大模型与多模态模型的AI开发者。",
+      "quick_start": "pip install transformers",
+      "reason": "它是几乎所有开源模型工具链的底层定义层，生态整合度极高。",
+      "topics": [
+        "audio",
+        "deep-learning",
+        "deepseek",
+        "gemma",
+        "glm",
+        "hacktoberfest"
+      ],
+      "sources": [
+        "search:ai-agent"
+      ]
+    },
+    {
+      "full_name": "msitarzewski/agency-agents",
+      "html_url": "https://github.com/msitarzewski/agency-agents",
+      "track_id": "ai-agent",
+      "track_name": "AI & Agent",
+      "language": "Shell",
+      "stars": 173015,
+      "stars_today": 0,
+      "forks": 28296,
+      "score": 42.05,
+      "summary_mode": "ai",
+      "one_liner": "提供一整套带人格与流程的AI专家代理，可一键装入主流编码工具。",
+      "highlights": [
+        "每个代理有专属人格、工作流与可交付成果，非通用提示模板",
+        "支持Claude Code、Cursor、Codex、Gemini等十余种工具一键安装",
+        "可按团队或单个代理选择性安装，并自动保持更新"
+      ],
+      "use_cases": "适合想为编码助手快速配备领域专家角色的开发者与团队。",
+      "quick_start": "brew install --cask msitarzewski/agency-agents/agency-agents",
+      "reason": "把提示工程产品化为可复用代理库，跨工具生态覆盖广、上手极快。",
+      "topics": [],
+      "sources": [
+        "search:ai-agent"
+      ]
+    },
+    {
+      "full_name": "mvanhorn/last30days-skill",
+      "html_url": "https://github.com/mvanhorn/last30days-skill",
+      "track_id": "ai-agent",
+      "track_name": "AI & Agent",
+      "language": "Python",
+      "stars": 80385,
+      "stars_today": 689,
+      "forks": 7426,
+      "score": 40.98,
+      "summary_mode": "ai",
+      "one_liner": "让AI代理并行搜索Reddit、X、YouTube等15+社交平台，按真实互动热度生成话题简报。",
+      "highlights": [
+        "聚合15+平台，按点赞、播放、真金白银赔率等真实互动打分",
+        "零配置即可用Reddit、HN、Polymarket，向导30秒解锁X、YouTube等",
+        "AI代理裁判跨平台综合，输出一份30天话题速览"
+      ],
+      "use_cases": "适合需要快速掌握某人或某话题近30天真实动态的从业者、销售、投资人。",
+      "quick_start": "/plugin marketplace add mvanhorn/last30days-skill && /plugin install last30days",
+      "reason": "GitHub趋势日榜第一，解决单一AI无法跨平台社交搜索的痛点。",
+      "topics": [
+        "agent-skills",
+        "artificial-intelligence",
+        "automation",
+        "bot",
+        "command-line",
+        "data-science"
+      ],
+      "sources": [
+        "trending"
+      ]
+    },
+    {
+      "full_name": "google-labs-code/stitch-skills",
+      "html_url": "https://github.com/google-labs-code/stitch-skills",
+      "track_id": "ai-agent",
+      "track_name": "AI & Agent",
+      "language": "TypeScript",
+      "stars": 16257,
+      "stars_today": 490,
+      "forks": 1855,
+      "score": 40.73,
+      "summary_mode": "ai",
+      "one_liner": "为编码 Agent 提供接入 Google Stitch MCP 的设计技能库，让 AI 直接生成 UI 设计。",
+      "highlights": [
+        "遵循 Agent Skills 开放标准，兼容 Claude Code、Cursor 等主流编码 Agent",
+        "16 个技能打包为 design/build/utilities 三个插件，按需安装",
+        "通过 Stitch MCP 服务器调用 Google Stitch 设计能力"
+      ],
+      "use_cases": "适合用 AI 编码助手做前端/UI 设计、希望 Agent 直接产出界面稿的开发者。",
+      "quick_start": "npx skills add google-labs-code/stitch-skills --skill '*'",
+      "reason": "今日新增 490 星，Google 官方出品，打通 Agent 与设计工具链。",
+      "topics": [],
+      "sources": [
+        "trending"
       ]
     }
   ]
