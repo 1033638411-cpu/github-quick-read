@@ -1,1 +1,51 @@
-
+name: "⚙️ 调整关注领域 / 屏蔽关键词"
+description: "提交后 GitHub Actions 会自动更新 config/interests.json，并发送微信确认通知"
+title: "[兴趣调整] "
+labels: ["interest-update"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交此表单后，系统会在约 15 秒内自动更新你的 `config/interests.json`、关闭本 Issue，并推送一条微信确认消息（仅仓库本人提交生效）。
+  - type: dropdown
+    id: action
+    attributes:
+      label: "操作类型"
+      options:
+        - "添加关注关键词 / 新赛道"
+        - "删除赛道或关键词"
+        - "添加全局屏蔽词"
+        - "仅调整每日推送条数"
+    validations:
+      required: true
+  - type: input
+    id: track
+    attributes:
+      label: "目标赛道（已有赛道名/ID 或新赛道名称）"
+      description: "如：AI & Agent、ai-agent、或填一个新赛道名如「量化交易」（添加全局屏蔽词或改条数时可留空）"
+      placeholder: "例如：量化交易 或 ai-agent"
+  - type: input
+    id: keywords
+    attributes:
+      label: "关键词 / 屏蔽词（逗号分隔）"
+      description: "多个词用英文或中文逗号隔开"
+      placeholder: "例如：quant, backtest, trading"
+  - type: input
+    id: languages
+    attributes:
+      label: "编程语言（可选，逗号分隔）"
+      placeholder: "例如：Python, Rust"
+  - type: input
+    id: daily_limit
+    attributes:
+      label: "每日推送条数（可选，1~20）"
+      placeholder: "例如：10"
+  - type: dropdown
+    id: trigger_now
+    attributes:
+      label: "更新后立即推送一次？"
+      options:
+        - "否（等下次定时生效）"
+        - "是（立即按新配置跑一次并推微信）"
+    validations:
+      required: true
