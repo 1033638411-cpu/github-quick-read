@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "date": "2026-12-04",
+    "count": 10,
+    "ai_enabled": false,
+    "tracks": [
+      "AI & Agent",
+      "前端工程 & 可视化",
+      "效率工具 & 独立开发",
+      "系统内核 & 高性能"
+    ],
+    "json_path": "data/digests/2026-12-04.json",
+    "md_path": "digests/2026-12-04.md"
+  }
+]
