@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GitHub Quick Read · 每日开源速读</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --card: #131a26;
+      --card-hover: #182233;
+      --border: #243044;
+      --text: #e6edf6;
+      --muted: #93a4bd;
+      --accent: #58a6ff;
+      --green: #3fb950;
+      --amber: #d29922;
+      --chip: #1c273a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 20px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.65rem;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+    select, input[type="search"] {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-size: 0.9rem;
+      outline: none;
+    }
+    input[type="search"] {
+      flex: 1 1 220px;
+    }
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+    .pill {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      cursor: pointer;
+    }
+    .pill.active {
+      background: var(--accent);
+      color: #08101c;
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .card:hover {
+      background: var(--card-hover);
+      border-color: #354764;
+    }
+    .card-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    .repo-title {
+      font-size: 1.08rem;
+      font-weight: 650;
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .repo-title:hover { text-decoration: underline; }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 0.78rem;
+    }
+    .badge {
+      background: var(--chip);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 2px 8px;
+      color: var(--muted);
+    }
+    .badge.hot { color: var(--amber); }
+    .badge.track { color: var(--green); }
+    .one-liner {
+      margin: 6px 0 10px;
+      font-size: 0.98rem;
+      font-weight: 500;
+    }
+    .highlights {
+      margin: 0 0 10px;
+      padding-left: 18px;
+      color: #c8d3e3;
+      font-size: 0.9rem;
+    }
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+    code.cmd {
+      display: inline-block;
+      background: #0d131d;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 2px 8px;
+      font-size: 0.82rem;
+      color: #a5d6ff;
+    }
+    .empty {
+      text-align: center;
+      color: var(--muted);
+      padding: 48px 16px;
+      border: 1px dashed var(--border);
+      border-radius: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>GitHub Quick Read · 每日开源速读</h1>
+        <p class="subtitle" id="meta-line">正在加载最新日报…</p>
+      </div>
+      <div class="controls">
+        <select id="date-select" aria-label="选择归档日期"></select>
+      </div>
+    </header>
+
+    <div class="controls">
+      <input id="search-input" type="search" placeholder="按项目名、语言、亮点或关键词过滤…" />
+    </div>
+
+    <div class="pills" id="track-pills"></div>
+    <main class="grid" id="cards"></main>
+  </div>
+
+  <script>
+    const state = { digest: null, selectedTrack: "all", query: "" };
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;");
+    }
+
+    async function loadJson(path) {
+      const res = await fetch(path, { cache: "no-store" });
+      if (!res.ok) throw new Error(`Failed to fetch ${path}`);
+      return res.json();
+    }
+
+    function renderTrackPills(items) {
+      const counts = new Map();
+      for (const item of items) {
+        counts.set(item.track_name, (counts.get(item.track_name) || 0) + 1);
+      }
+      const container = document.getElementById("track-pills");
+      const tracks = ["all", ...counts.keys()];
+      container.innerHTML = tracks.map((track) => {
+        const label = track === "all" ? `全部 (${items.length})` : `${track} (${counts.get(track)})`;
+        const active = state.selectedTrack === track ? "active" : "";
+        return `<button class="pill ${active}" data-track="${escapeHtml(track)}">${escapeHtml(label)}</button>`;
+      }).join("");
+
+      container.querySelectorAll(".pill").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.selectedTrack = btn.dataset.track;
+          render();
+        });
+      });
+    }
+
+    function renderCards() {
+      const cardsEl = document.getElementById("cards");
+      const digest = state.digest;
+      if (!digest || !digest.items || !digest.items.length) {
+        cardsEl.innerHTML = `<div class="empty">暂无日报数据，请先运行 GitHub Actions 生成今日速读。</div>`;
+        return;
+      }
+
+      const q = state.query.trim().toLowerCase();
+      const filtered = digest.items.filter((item) => {
+        if (state.selectedTrack !== "all" && item.track_name !== state.selectedTrack) return false;
+        if (!q) return true;
+        const blob = [
+          item.full_name, item.language, item.one_liner,
+          item.use_cases, item.reason, ...(item.highlights || []), ...(item.topics || [])
+        ].join(" ").toLowerCase();
+        return blob.includes(q);
+      });
+
+      if (!filtered.length) {
+        cardsEl.innerHTML = `<div class="empty">没有匹配当前筛选条件的项目。</div>`;
+        return;
+      }
+
+      cardsEl.innerHTML = filtered.map((item) => {
+        const todayBadge = item.stars_today > 0
+          ? `<span class="badge hot">+${item.stars_today} today</span>`
+          : "";
+        const highlights = (item.highlights || []).map((h) => `<li>${escapeHtml(h)}</li>`).join("");
+        const quickStart = item.quick_start
+          ? `<div>快速体验：<code class="cmd">${escapeHtml(item.quick_start)}</code></div>`
+          : "";
+        return `
+          <article class="card">
+            <div class="card-top">
+              <a class="repo-title" href="${escapeHtml(item.html_url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.full_name)}</a>
+              <div class="badges">
+                <span class="badge track">${escapeHtml(item.track_name)}</span>
+                <span class="badge">${escapeHtml(item.language)}</span>
+                <span class="badge">⭐ ${Number(item.stars || 0).toLocaleString()}</span>
+                ${todayBadge}
+                <span class="badge">${item.summary_mode === "ai" ? "AI 精读" : "规则速读"}</span>
+              </div>
+            </div>
+            <p class="one-liner">${escapeHtml(item.one_liner)}</p>
+            <ul class="highlights">${highlights}</ul>
+            ${quickStart}
+            <div class="meta-row">
+              ${item.use_cases ? `<span>适用：${escapeHtml(item.use_cases)}</span>` : ""}
+              ${item.reason ? `<span>理由：${escapeHtml(item.reason)}</span>` : ""}
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function render() {
+      const digest = state.digest;
+      const metaEl = document.getElementById("meta-line");
+      if (digest) {
+        const mode = digest.ai_enabled ? "AI 精读" : "规则速读";
+        metaEl.textContent = `${digest.date} · 从 ${digest.total_candidates} 个候选中精选 ${digest.items.length} 项（${mode}）`;
+        renderTrackPills(digest.items);
+      }
+      renderCards();
+    }
+
+    async function init() {
+      const select = document.getElementById("date-select");
+      document.getElementById("search-input").addEventListener("input", (e) => {
+        state.query = e.target.value;
+        renderCards();
+      });
+
+      try {
+        const archive = await loadJson("data/archive.json");
+        select.innerHTML = archive.map((entry) =>
+          `<option value="${escapeHtml(entry.json_path)}">${escapeHtml(entry.date)} (${entry.count}项)</option>`
+        ).join("");
+        select.addEventListener("change", async () => {
+          state.selectedTrack = "all";
+          state.digest = await loadJson(select.value);
+          render();
+        });
+      } catch (_) {
+        select.innerHTML = `<option value="data/latest.json">最新日报</option>`;
+      }
+
+      try {
+        state.digest = await loadJson("data/latest.json");
+        render();
+      } catch (err) {
+        document.getElementById("meta-line").textContent = "尚未生成日报数据";
+        renderCards();
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>
