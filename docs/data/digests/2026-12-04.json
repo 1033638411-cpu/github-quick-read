@@ -1,309 +1,320 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T06:09:44.225408+00:00",
+  "generated_at": "2026-12-04T06:21:54.307057+00:00",
   "total_candidates": 143,
-  "ai_enabled": false,
+  "ai_enabled": true,
   "items": [
     {
-      "full_name": "langgenius/dify",
-      "html_url": "https://github.com/langgenius/dify",
-      "track_id": "ai-agent",
-      "track_name": "AI & Agent",
-      "language": "Python",
-      "stars": 162393,
-      "stars_today": 0,
-      "forks": 25650,
-      "score": 61.17,
-      "summary_mode": "rule",
-      "one_liner": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "highlights": [
-        "Self-hosting Dify Community Edition",
-        "Dify Enterprise",
-        "Code: Read the Contribution Guide, then browse good first issues."
-      ],
-      "use_cases": "适合关注 AI & Agent 的开发者（相关标签：agent, agentic-ai, agentic-framework, agentic-workflow）",
-      "quick_start": "docker compose up -d",
-      "reason": "匹配「AI & Agent」兴趣赛道 · 主力语言 Python",
-      "topics": [
-        "agent",
-        "agentic-ai",
-        "agentic-framework",
-        "agentic-workflow",
-        "ai",
-        "automation"
-      ],
-      "sources": [
-        "search:ai-agent",
-        "search:devtools-indie"
-      ]
-    },
-    {
-      "full_name": "headroomlabs-ai/headroom",
-      "html_url": "https://github.com/headroomlabs-ai/headroom",
-      "track_id": "ai-agent",
-      "track_name": "AI & Agent",
-      "language": "Python",
-      "stars": 81468,
-      "stars_today": 0,
-      "forks": 6426,
-      "score": 60.24,
-      "summary_mode": "rule",
-      "one_liner": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
-      "highlights": [
-        "Library — compress(messages) in Python or TypeScript, inline in any app.",
-        "Proxy — headroom proxy --port 8787, zero code changes, any language.",
-        "MCP server — headroom_compress, headroom_retrieve, headroom_stats for any MCP client."
-      ],
-      "use_cases": "适合关注 AI & Agent 的开发者（相关标签：agent, ai, anthropic, claude-code）",
-      "quick_start": "pip install headroom-ai",
-      "reason": "匹配「AI & Agent」兴趣赛道 · 主力语言 Python",
-      "topics": [
-        "agent",
-        "ai",
-        "anthropic",
-        "claude-code",
-        "compression",
-        "context-engineering"
-      ],
-      "sources": [
-        "search:systems-infra"
-      ]
-    },
-    {
-      "full_name": "obra/superpowers",
-      "html_url": "https://github.com/obra/superpowers",
-      "track_id": "ai-agent",
-      "track_name": "AI & Agent",
-      "language": "Shell",
-      "stars": 332401,
-      "stars_today": 904,
-      "forks": 29749,
-      "score": 59.91,
-      "summary_mode": "rule",
-      "one_liner": "An agentic skills framework & software development methodology that works.",
-      "highlights": [
-        "How it works",
-        "Commercial Services",
-        "Getting Started"
-      ],
-      "use_cases": "适合关注 AI & Agent 的开发者（相关标签：ai, brainstorming, coding, obra）",
-      "quick_start": "git clone https://github.com/obra/superpowers.git",
-      "reason": "今日新增 +904 stars · 匹配「AI & Agent」兴趣赛道 · 主力语言 Shell",
-      "topics": [
-        "ai",
-        "brainstorming",
-        "coding",
-        "obra",
-        "sdlc",
-        "skills"
-      ],
-      "sources": [
-        "search:ai-agent",
-        "trending"
-      ]
-    },
-    {
-      "full_name": "anomalyco/opencode",
-      "html_url": "https://github.com/anomalyco/opencode",
+      "full_name": "earendil-works/pi",
+      "html_url": "https://github.com/earendil-works/pi",
       "track_id": "ai-agent",
       "track_name": "AI & Agent",
       "language": "TypeScript",
-      "stars": 230927,
-      "stars_today": 251,
-      "forks": 31549,
-      "score": 58.93,
-      "summary_mode": "rule",
-      "one_liner": "The open source coding agent.",
+      "stars": 125526,
+      "stars_today": 215,
+      "forks": 16257,
+      "score": 57.95,
+      "summary_mode": "ai",
+      "one_liner": "极简可扩展的 AI 编码 Agent 工具包，统一 LLM API、Agent 循环与终端界面。",
       "highlights": [
-        "build - Default, full-access agent for development work",
-        "plan - Read-only agent for analysis and code exploration",
-        "Denies file edits by default"
+        "统一多厂商 LLM API，支持 OpenAI、Anthropic、Google 等",
+        "通过扩展、技能、提示模板和主题自由定制工作流",
+        "支持交互、JSON/RPC 模式及 TypeScript SDK 多种集成方式"
       ],
-      "use_cases": "适合关注 AI & Agent 的开发者",
-      "quick_start": "brew install anomalyco/tap/opencode-v2 # macOS and Linux (recommended, always up to date)",
-      "reason": "今日新增 +251 stars · 匹配「AI & Agent」兴趣赛道 · 主力语言 TypeScript",
+      "use_cases": "想深度定制 AI 编码助手的开发者，以及构建 Agent 应用的团队",
+      "quick_start": "curl -fsSL https://pi.dev/install.sh | sh",
+      "reason": "12.5 万星高热度，模块化设计让 Agent 真正贴合个人工作流",
       "topics": [],
       "sources": [
-        "search:ai-agent",
+        "search:devtools-indie",
         "trending"
       ]
     },
     {
-      "full_name": "debpalash/VoiceStudio",
-      "html_url": "https://github.com/debpalash/VoiceStudio",
-      "track_id": "devtools-indie",
-      "track_name": "效率工具 & 独立开发",
-      "language": "Python",
-      "stars": 122378,
+      "full_name": "open-webui/open-webui",
+      "html_url": "https://github.com/open-webui/open-webui",
+      "track_id": "ai-agent",
+      "track_name": "AI & Agent",
+      "language": "Svelte",
+      "stars": 160187,
       "stars_today": 0,
-      "forks": 13682,
-      "score": 42.96,
-      "summary_mode": "rule",
-      "one_liner": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "forks": 23238,
+      "score": 57.05,
+      "summary_mode": "ai",
+      "one_liner": "自托管、可离线运行的友好 AI 聊天界面，统一接入 Ollama 与 OpenAI 兼容模型。",
       "highlights": [
-        "Dictate & transcribe — A floating dictation widget and local transcription",
-        "Narrate & batch — Stories, audiobooks and queued jobs",
-        "Connect & automate — Local API, MCP, reusable recipes and watch folders"
+        "完全离线自托管，数据不出本地，支持 Ollama 与 OpenAI 兼容 API",
+        "可扩展为 Agent 平台，通过 ACP 接入智能体与工具链",
+        "提供 Docker、pip、桌面端多种部署方式，开箱即用"
       ],
-      "use_cases": "适合关注 效率工具 & 独立开发 的开发者（相关标签：ai, audiobook, cuda, dubbing）",
-      "quick_start": "",
-      "reason": "匹配「效率工具 & 独立开发」兴趣赛道 · 主力语言 Python",
+      "use_cases": "想私有化部署大模型对话界面的个人、团队与企业，注重数据隐私者。",
+      "quick_start": "docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main",
+      "reason": "16 万星的自托管 AI 界面标杆，正从聊天 UI 演进为完整 Agent 平台。",
       "topics": [
         "ai",
-        "audiobook",
-        "cuda",
-        "dubbing",
-        "elevenlabs-alternative",
-        "huggingface"
+        "llm",
+        "llm-ui",
+        "llm-webui",
+        "llms",
+        "mcp"
       ],
       "sources": [
+        "search:ai-agent",
         "search:devtools-indie"
       ]
     },
     {
-      "full_name": "nexu-io/open-design",
-      "html_url": "https://github.com/nexu-io/open-design",
+      "full_name": "morluto/rea",
+      "html_url": "https://github.com/morluto/rea",
+      "track_id": "ai-agent",
+      "track_name": "AI & Agent",
+      "language": "TypeScript",
+      "stars": 488795,
+      "stars_today": 0,
+      "forks": 118179,
+      "score": 56.1,
+      "summary_mode": "ai",
+      "one_liner": "让 AI Agent 通过 MCP 逆向分析二进制、应用与运行时行为，无需源码即可理解功能实现。",
+      "highlights": [
+        "统一 MCP 接口连接原生二进制、JS/Electron、.NET 与网站分析工具",
+        "分析全程本地运行，结论附带证据与局限性说明",
+        "可复用已有 Hopper、Ghidra、IDA 等引擎，静态 JS 分析无需原生引擎"
+      ],
+      "use_cases": "适合想复刻竞品功能、研究应用内部机制的开发者与安全研究人员。",
+      "quick_start": "npx rea-agents setup",
+      "reason": "把逆向工程能力封装成 Agent 可调用的 MCP 工具，降低无源码分析门槛。",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "android",
+        "claude-code",
+        "cli",
+        "cpp"
+      ],
+      "sources": [
+        "search:ai-agent"
+      ]
+    },
+    {
+      "full_name": "NousResearch/hermes-agent",
+      "html_url": "https://github.com/NousResearch/hermes-agent",
+      "track_id": "ai-agent",
+      "track_name": "AI & Agent",
+      "language": "Python",
+      "stars": 268148,
+      "stars_today": 0,
+      "forks": 61086,
+      "score": 55.87,
+      "summary_mode": "ai",
+      "one_liner": "自改进 AI 智能体，能从经验中创建并优化技能，跨会话记住你。",
+      "highlights": [
+        "内置学习闭环：自动生成技能、使用中自我改进、检索历史会话",
+        "多平台网关：Telegram/Discord/Slack/WhatsApp/CLI 统一接入",
+        "六种终端后端，支持无服务器休眠，可跑在 5 美元 VPS 上"
+      ],
+      "use_cases": "需要长期陪伴、可自托管、跨平台使用的开发者与 AI 研究者。",
+      "quick_start": "curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash",
+      "reason": "唯一带完整学习闭环的开源智能体，模型可自由切换，部署成本极低。",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "anthropic",
+        "chatgpt",
+        "claude"
+      ],
+      "sources": [
+        "search:ai-agent"
+      ]
+    },
+    {
+      "full_name": "immich-app/immich",
+      "html_url": "https://github.com/immich-app/immich",
       "track_id": "devtools-indie",
       "track_name": "效率工具 & 独立开发",
       "language": "TypeScript",
-      "stars": 110944,
+      "stars": 120829,
       "stars_today": 0,
-      "forks": 12498,
-      "score": 42.75,
-      "summary_mode": "rule",
-      "one_liner": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
+      "forks": 7763,
+      "score": 41.89,
+      "summary_mode": "ai",
+      "one_liner": "高性能自托管照片视频管理方案，替代谷歌相册，数据完全自主可控。",
       "highlights": [
-        "OpenDesign: The 1st Collaborative AI Design Agent Workspace",
-        "> ✨ Celebrating 100K GitHub stars with OpenDesign Go — Go credits are doubled: $8 for your first month, with u"
+        "支持自动备份、人脸识别、CLIP语义搜索与全局地图",
+        "移动端与Web端功能齐全，支持多用户、相册共享与OAuth",
+        "基于TypeScript/NestJS/Flutter构建，性能高且可自定义存储结构"
       ],
-      "use_cases": "适合关注 效率工具 & 独立开发 的开发者（相关标签：agent-skills, ai-design, byok, claude-code-for-design）",
+      "use_cases": "适合注重隐私、希望自建照片库的个人、家庭或小团队",
       "quick_start": "",
-      "reason": "匹配「效率工具 & 独立开发」兴趣赛道 · 主力语言 TypeScript",
+      "reason": "12万星标验证的开源谷歌相册替代品，功能成熟且社区活跃",
       "topics": [
-        "agent-skills",
-        "ai-design",
-        "byok",
-        "claude-code-for-design",
-        "claude-design",
-        "codex-design"
+        "backup-tool",
+        "flutter",
+        "google-photos",
+        "google-photos-alternative",
+        "javascript",
+        "mobile-app"
       ],
       "sources": [
         "search:devtools-indie"
       ]
     },
     {
-      "full_name": "ultraworkers/claw-code",
-      "html_url": "https://github.com/ultraworkers/claw-code",
+      "full_name": "Stirling-Tools/Stirling-PDF",
+      "html_url": "https://github.com/Stirling-Tools/Stirling-PDF",
+      "track_id": "devtools-indie",
+      "track_name": "效率工具 & 独立开发",
+      "language": "TypeScript",
+      "stars": 98060,
+      "stars_today": 0,
+      "forks": 9337,
+      "score": 41.56,
+      "summary_mode": "ai",
+      "one_liner": "开源PDF平台，本地或自托管完成编辑、签名、转换，文档不外传。",
+      "highlights": [
+        "50+PDF工具：合并、拆分、签名、脱敏、OCR、压缩",
+        "桌面端、浏览器、自托管服务器及私有API多形态部署",
+        "无代码自动化流水线与REST API，支持批量处理"
+      ],
+      "use_cases": "注重隐私的个人、团队与企业，需自托管PDF处理或集成API的开发者。",
+      "quick_start": "docker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf",
+      "reason": "近9.8万Star的PDF首选开源方案，隐私安全且功能覆盖全面。",
+      "topics": [
+        "docker",
+        "hacktoberfest",
+        "java",
+        "pdf",
+        "pdf-converter",
+        "pdf-editor"
+      ],
+      "sources": [
+        "search:devtools-indie"
+      ]
+    },
+    {
+      "full_name": "Egonex-AI/Understand-Anything",
+      "html_url": "https://github.com/Egonex-AI/Understand-Anything",
+      "track_id": "devtools-indie",
+      "track_name": "效率工具 & 独立开发",
+      "language": "TypeScript",
+      "stars": 95388,
+      "stars_today": 0,
+      "forks": 8124,
+      "score": 41.51,
+      "summary_mode": "ai",
+      "one_liner": "把任意代码库或文档转成可交互知识图谱，帮你快速看懂整体结构。",
+      "highlights": [
+        "多智能体流水线自动分析文件、函数、类与依赖关系",
+        "支持结构图、业务域视图与知识库图谱三种视角",
+        "内置引导式导览、模糊语义搜索与改动影响分析"
+      ],
+      "use_cases": "适合接手大型陌生代码库的开发者、新人上手与架构梳理。",
+      "quick_start": "",
+      "reason": "近十万星标，跨 Claude Code、Cursor、Copilot 等多款 AI 编程工具通用。",
+      "topics": [
+        "antigravity-skills",
+        "business-knowledge",
+        "claude-code",
+        "claude-skills",
+        "codebase-analysis",
+        "codex"
+      ],
+      "sources": [
+        "search:devtools-indie"
+      ]
+    },
+    {
+      "full_name": "t8y2/dbx",
+      "html_url": "https://github.com/t8y2/dbx",
       "track_id": "systems-infra",
       "track_name": "系统内核 & 高性能",
       "language": "Rust",
-      "stars": 194663,
-      "stars_today": 0,
-      "forks": 106904,
-      "score": 42.64,
-      "summary_mode": "rule",
-      "one_liner": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+      "stars": 32383,
+      "stars_today": 130,
+      "forks": 2967,
+      "score": 38.01,
+      "summary_mode": "ai",
+      "one_liner": "轻量跨平台数据库客户端，25MB 支持 100+ 数据库，内置 AI 与 MCP。",
       "highlights": [
-        "rust/ — canonical Rust workspace and the claw CLI binary",
-        "USAGE.md — task-oriented usage guide for the current product surface",
-        "PARITY.md — Rust-port parity status and migration notes"
+        "25MB 单包覆盖 MySQL、PostgreSQL、Redis、达梦等 100+ 数据库",
+        "同时提供桌面端、Docker、CLI 三种形态，内置 AI 助手与 MCP Server",
+        "Rust 编写，跨平台轻量，兼顾 GUI 与命令行使用体验"
       ],
-      "use_cases": "适合关注 系统内核 & 高性能 的开发者",
-      "quick_start": "git clone https://github.com/ultraworkers/claw-code",
-      "reason": "匹配「系统内核 & 高性能」兴趣赛道 · 主力语言 Rust",
-      "topics": [],
+      "use_cases": "需要统一管理多种数据库的开发者、DBA，以及想在本地或容器中快速连库的团队。",
+      "quick_start": "",
+      "reason": "Star 超 3.2 万且今日仍涨 130，轻量多库+AI/MCP 契合当下数据库工具需求。",
+      "topics": [
+        "ai",
+        "cli",
+        "clickhouse",
+        "database",
+        "database-client",
+        "database-management"
+      ],
       "sources": [
-        "search:ai-agent",
+        "trending"
+      ]
+    },
+    {
+      "full_name": "astral-sh/uv",
+      "html_url": "https://github.com/astral-sh/uv",
+      "track_id": "systems-infra",
+      "track_name": "系统内核 & 高性能",
+      "language": "Rust",
+      "stars": 92968,
+      "stars_today": 0,
+      "forks": 4019,
+      "score": 37.92,
+      "summary_mode": "ai",
+      "one_liner": "用 Rust 重写的极速 Python 包与项目管理器，一个工具替代 pip、poetry、pyenv 等。",
+      "highlights": [
+        "比 pip 快 10-100 倍，统一替代 pip、poetry、pyenv、pipx 等工具",
+        "支持通用 lockfile、Cargo 风格工作区与全局缓存去重",
+        "可运行脚本、管理 Python 版本与工具，兼容 pip 命令接口"
+      ],
+      "use_cases": "适合追求安装速度与统一工具链的 Python 开发者、CI 流水线与多项目团队",
+      "quick_start": "curl -LsSf https://astral.sh/uv/install.sh | sh",
+      "reason": "近 9.3 万 Star，正成为 Python 包管理事实标准，显著提速开发与 CI。",
+      "topics": [
+        "packaging",
+        "python",
+        "resolver",
+        "uv"
+      ],
+      "sources": [
         "search:systems-infra"
       ]
     },
     {
-      "full_name": "odysseus-dev/odysseus",
-      "html_url": "https://github.com/odysseus-dev/odysseus",
-      "track_id": "devtools-indie",
-      "track_name": "效率工具 & 独立开发",
-      "language": "Python",
-      "stars": 96147,
-      "stars_today": 0,
-      "forks": 2081,
-      "score": 42.55,
-      "summary_mode": "rule",
-      "one_liner": "Self-hosted AI workspace.",
-      "highlights": [
-        "Chat + Agents — local/API models, tools, MCP, files, shell, skills, and memory.",
-        "Cookbook — hardware-aware model recommendations, downloads, and serving.",
-        "Deep Research — multi-step web research with source reading and report generation."
-      ],
-      "use_cases": "适合关注 效率工具 & 独立开发 的开发者",
-      "quick_start": "git clone https://github.com/odysseus-dev/odysseus.git",
-      "reason": "匹配「效率工具 & 独立开发」兴趣赛道 · 主力语言 Python",
-      "topics": [],
-      "sources": [
-        "search:devtools-indie"
-      ]
-    },
-    {
-      "full_name": "tldraw/tldraw",
-      "html_url": "https://github.com/tldraw/tldraw",
+      "full_name": "excalidraw/excalidraw",
+      "html_url": "https://github.com/excalidraw/excalidraw",
       "track_id": "frontend-viz",
       "track_name": "前端工程 & 可视化",
       "language": "TypeScript",
-      "stars": 51719,
+      "stars": 136875,
       "stars_today": 0,
-      "forks": 3627,
-      "score": 39.96,
-      "summary_mode": "rule",
-      "one_liner": "Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK.",
+      "forks": 16475,
+      "score": 37.75,
+      "summary_mode": "ai",
+      "one_liner": "开源手绘风虚拟白板，可实时协作、端到端加密，也能以 React 组件嵌入自有应用。",
       "highlights": [
-        "Multiplayer — self-hostable real-time collaboration with @tldraw/sync",
-        "Runtime API - drive the canvas at runtime with the Editor API",
-        "Fully extensible — custom shapes, tools, bindings, UI components, side effects, and event hooks"
+        "手绘风格无限画布，支持箭头绑定、Mermaid 转可编辑图形",
+        "实时协作 + 端到端加密 + 本地优先自动保存",
+        "提供 @excalidraw/excalidraw React 组件，可深度定制嵌入"
       ],
-      "use_cases": "适合关注 前端工程 & 可视化 的开发者（相关标签：canvas, collaboration, design, diagram）",
-      "quick_start": "npx create-tldraw@latest",
-      "reason": "匹配「前端工程 & 可视化」兴趣赛道 · 主力语言 TypeScript",
+      "use_cases": "适合画流程图/线框图的产品、设计、研发团队，以及需内嵌白板的 SaaS 应用。",
+      "quick_start": "npm install react react-dom @excalidraw/excalidraw",
+      "reason": "13.6 万 Star 的成熟白板方案，MIT 开源且可组件化嵌入，替代商业白板首选。",
       "topics": [
         "canvas",
         "collaboration",
-        "design",
-        "diagram",
+        "diagrams",
         "drawing",
-        "infinite"
+        "hacktoberfest",
+        "productivity"
       ],
       "sources": [
         "search:frontend-viz"
-      ]
-    },
-    {
-      "full_name": "supabase/supabase",
-      "html_url": "https://github.com/supabase/supabase",
-      "track_id": "systems-infra",
-      "track_name": "系统内核 & 高性能",
-      "language": "TypeScript",
-      "stars": 115841,
-      "stars_today": 0,
-      "forks": 15122,
-      "score": 38.54,
-      "summary_mode": "rule",
-      "one_liner": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
-      "highlights": [
-        "[x] Hosted Postgres Database. Docs",
-        "[x] Authentication and Authorization. Docs",
-        "[x] Auto-generated APIs."
-      ],
-      "use_cases": "适合关注 系统内核 & 高性能 的开发者（相关标签：ai, alternative, auth, database）",
-      "quick_start": "",
-      "reason": "匹配「系统内核 & 高性能」兴趣赛道 · 主力语言 TypeScript",
-      "topics": [
-        "ai",
-        "alternative",
-        "auth",
-        "database",
-        "deno",
-        "embeddings"
-      ],
-      "sources": [
-        "search:systems-infra"
       ]
     }
   ]

@@ -2,7 +2,7 @@
   {
     "date": "2026-12-04",
     "count": 10,
-    "ai_enabled": false,
+    "ai_enabled": true,
     "tracks": [
       "AI & Agent",
       "前端工程 & 可视化",
