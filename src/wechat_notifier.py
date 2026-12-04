@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import os
 from typing import Any
 
 from .http_utils import HttpRequestError, request_json
@@ -29,7 +30,11 @@ def _format_item_markdown(idx: int, item: QuickReadItem) -> str:
     return "\n".join(lines)
 
 
-def format_digest_markdown(digest: DailyDigest, pages_base_url: str = "") -> str:
+def format_digest_markdown(
+    digest: DailyDigest,
+    pages_base_url: str = "",
+    adjust_url: str = "",
+) -> str:
     """Render a readable Markdown digest suitable for WeChat and archive files."""
     mode_label = "AI 精读" if digest.ai_enabled else "规则速读"
     header_lines = [
@@ -38,6 +43,16 @@ def format_digest_markdown(digest: DailyDigest, pages_base_url: str = "") -> str
     ]
     if pages_base_url:
         header_lines.append(f"> 🌐 网页速读卡片与历史归档：[点击打开 GitHub Pages]({pages_base_url})")
+
+    resolved_adjust_url = adjust_url
+    if not resolved_adjust_url:
+        gh_repo = os.environ.get("GITHUB_REPOSITORY", "").strip()
+        if gh_repo:
+            resolved_adjust_url = (
+                f"https://github.com/{gh_repo}/issues/new?template=adjust-interests.yml"
+            )
+    if resolved_adjust_url:
+        header_lines.append(f"> ⚙️ 增删关注领域 / 屏蔽关键词：[点击一键调整]({resolved_adjust_url})")
 
     if not digest.items:
         header_lines.append("\n今日暂无符合阈值且未在冷却期内的项目。")
