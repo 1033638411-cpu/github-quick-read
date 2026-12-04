@@ -11,6 +11,7 @@ from unittest.mock import patch
 
 from src.config import load_config
 from src.github_fetcher import parse_trending_html
+from src.issue_handler import apply_interest_update, parse_issue_form
 from src.models import AppConfig, InterestTrack, RepoCandidate
 from src.ranker import is_in_cooldown, select_daily_repos
 from src.site_builder import write_static_site_data
@@ -230,6 +231,49 @@ class TestQuickRead(unittest.TestCase):
         cfg = load_config(cfg_path)
         self.assertGreaterEqual(len(cfg.tracks), 1)
         self.assertGreater(cfg.daily_limit, 0)
+
+    def test_issue_form_interest_updates(self) -> None:
+        body = """### 操作类型
+
+添加关注关键词 / 新赛道
+
+### 目标赛道（已有赛道名/ID 或新赛道名称）
+
+量化交易
+
+### 关键词 / 屏蔽词（逗号分隔）
+
+quant, backtest, trading
+
+### 编程语言（可选，逗号分隔）
+
+Python
+
+### 每日推送条数（可选，1~20）
+
+8
+
+### 更新后立即推送一次？
+
+是（立即按新配置跑一次并推微信）
+"""
+        fields = parse_issue_form(body)
+        base_cfg = {"daily_limit": 10, "global_exclude_keywords": ["awesome-"], "tracks": []}
+        updated, changes, trigger_now = apply_interest_update(base_cfg, fields)
+        self.assertTrue(trigger_now)
+        self.assertEqual(updated["daily_limit"], 8)
+        self.assertEqual(len(updated["tracks"]), 1)
+        self.assertEqual(updated["tracks"][0]["name"], "量化交易")
+        self.assertIn("quant", updated["tracks"][0]["keywords"])
+        self.assertGreaterEqual(len(changes), 2)
+
+        # Test global exclude update
+        excl_fields = parse_issue_form(
+            "### 操作类型\n\n添加全局屏蔽词\n\n### 关键词 / 屏蔽词（逗号分隔）\n\ntutorial, course\n"
+        )
+        updated2, _, trigger2 = apply_interest_update(updated, excl_fields)
+        self.assertFalse(trigger2)
+        self.assertIn("tutorial", updated2["global_exclude_keywords"])
 
 
 if __name__ == "__main__":
