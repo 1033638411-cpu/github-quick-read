@@ -1,14 +1,12 @@
 [
   {
     "date": "2026-12-04",
-    "count": 20,
+    "count": 10,
     "ai_enabled": true,
     "tracks": [
-      "AI & Agent",
+      "AI 应用与多模态",
       "全站热榜",
-      "前端工程 & 可视化",
-      "效率工具 & 独立开发",
-      "系统内核 & 高性能"
+      "效率工具 & 自动化"
     ],
     "json_path": "data/digests/2026-12-04.json",
     "md_path": "digests/2026-12-04.md"

@@ -48,5 +48,15 @@
   "huggingface/transformers": "2026-12-04T06:53:04.967881+00:00",
   "msitarzewski/agency-agents": "2026-12-04T06:53:04.967881+00:00",
   "mvanhorn/last30days-skill": "2026-12-04T06:53:04.967881+00:00",
-  "google-labs-code/stitch-skills": "2026-12-04T06:53:04.967881+00:00"
+  "google-labs-code/stitch-skills": "2026-12-04T06:53:04.967881+00:00",
+  "anthropics/claude-code": "2026-12-04T07:25:55.829232+00:00",
+  "langflow-ai/langflow": "2026-12-04T07:25:55.829232+00:00",
+  "HKUDS/CLI-Anything": "2026-12-04T07:25:55.829232+00:00",
+  "microsoft/markitdown": "2026-12-04T07:25:55.829232+00:00",
+  "toeverything/AFFiNE": "2026-12-04T07:25:55.829232+00:00",
+  "github/spec-kit": "2026-12-04T07:25:55.829232+00:00",
+  "jingyaogong/minimind": "2026-12-04T07:25:55.829232+00:00",
+  "appwrite/appwrite": "2026-12-04T07:25:55.829232+00:00",
+  "colbymchenry/codegraph": "2026-12-04T07:25:55.829232+00:00",
+  "Tracer-Cloud/opensre": "2026-12-04T07:25:55.829232+00:00"
 }
