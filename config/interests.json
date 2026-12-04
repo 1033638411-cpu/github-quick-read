@@ -1,9 +1,15 @@
 {
-  "daily_limit": 10,
+  "daily_limit": 20,
   "cooldown_days": 14,
   "fetch_trending": true,
   "trending_since": "daily",
-  "trending_languages": ["", "python", "typescript", "rust", "go"],
+  "trending_languages": [
+    "",
+    "python",
+    "typescript",
+    "rust",
+    "go"
+  ],
   "global_exclude_keywords": [
     "awesome-",
     "interview",
@@ -17,9 +23,25 @@
       "id": "ai-agent",
       "name": "AI & Agent",
       "description": "大模型应用、Agent 框架、MCP、RAG 与本地推理工具",
-      "keywords": ["agent", "mcp", "llm", "rag", "workflow", "reasoning", "coding-agent"],
-      "topics": ["ai-agents", "llm", "mcp", "rag"],
-      "languages": ["Python", "TypeScript"],
+      "keywords": [
+        "agent",
+        "mcp",
+        "llm",
+        "rag",
+        "workflow",
+        "reasoning",
+        "coding-agent"
+      ],
+      "topics": [
+        "ai-agents",
+        "llm",
+        "mcp",
+        "rag"
+      ],
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
       "min_stars": 80,
       "lookback_days": 14,
       "quota": 4,
@@ -29,9 +51,26 @@
       "id": "devtools-indie",
       "name": "效率工具 & 独立开发",
       "description": "开发者效率工具、CLI、自动化工作流、Local-first 与自部署应用",
-      "keywords": ["cli", "self-hosted", "local-first", "automation", "developer-tools", "productivity"],
-      "topics": ["cli", "self-hosted", "developer-tools", "automation"],
-      "languages": ["Python", "TypeScript", "Go", "Rust"],
+      "keywords": [
+        "cli",
+        "self-hosted",
+        "local-first",
+        "automation",
+        "developer-tools",
+        "productivity"
+      ],
+      "topics": [
+        "cli",
+        "self-hosted",
+        "developer-tools",
+        "automation"
+      ],
+      "languages": [
+        "Python",
+        "TypeScript",
+        "Go",
+        "Rust"
+      ],
       "min_stars": 60,
       "lookback_days": 14,
       "quota": 3,
@@ -41,9 +80,25 @@
       "id": "frontend-viz",
       "name": "前端工程 & 可视化",
       "description": "现代 Web 框架、交互组件、图形可视化与性能工程",
-      "keywords": ["webgpu", "threejs", "canvas", "visualization", "ui", "bundler"],
-      "topics": ["frontend", "visualization", "webgpu", "react", "vue"],
-      "languages": ["TypeScript", "JavaScript"],
+      "keywords": [
+        "webgpu",
+        "threejs",
+        "canvas",
+        "visualization",
+        "ui",
+        "bundler"
+      ],
+      "topics": [
+        "frontend",
+        "visualization",
+        "webgpu",
+        "react",
+        "vue"
+      ],
+      "languages": [
+        "TypeScript",
+        "JavaScript"
+      ],
       "min_stars": 80,
       "lookback_days": 14,
       "quota": 2,
@@ -53,13 +108,44 @@
       "id": "systems-infra",
       "name": "系统内核 & 高性能",
       "description": "Rust/Go 系统编程、数据库、网络代理与高性能计算",
-      "keywords": ["rust", "database", "proxy", "ebpf", "wasm", "runtime"],
-      "topics": ["rust", "database", "webassembly", "systems-programming"],
-      "languages": ["Rust", "Go", "C++", "Zig"],
+      "keywords": [
+        "rust",
+        "database",
+        "proxy",
+        "ebpf",
+        "wasm",
+        "runtime"
+      ],
+      "topics": [
+        "rust",
+        "database",
+        "webassembly",
+        "systems-programming"
+      ],
+      "languages": [
+        "Rust",
+        "Go",
+        "C++",
+        "Zig"
+      ],
       "min_stars": 80,
       "lookback_days": 21,
       "quota": 2,
       "weight": 1.0
+    },
+    {
+      "id": "nvh",
+      "name": "有限元建模、NVH仿真、汽车行业",
+      "description": "通过微信/Issue 自定义添加的关注赛道：有限元建模、NVH仿真、汽车行业",
+      "keywords": [
+        "有限元建模、NVH仿真、汽车行业"
+      ],
+      "topics": [],
+      "languages": [],
+      "min_stars": 50,
+      "lookback_days": 14,
+      "quota": 3,
+      "weight": 1.15
     }
   ]
 }
