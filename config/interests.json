@@ -1,15 +1,9 @@
 {
-  "daily_limit": 20,
+  "daily_limit": 10,
   "cooldown_days": 14,
   "fetch_trending": true,
   "trending_since": "daily",
-  "trending_languages": [
-    "",
-    "python",
-    "typescript",
-    "rust",
-    "go"
-  ],
+  "trending_languages": ["", "python", "c++", "typescript", "rust"],
   "global_exclude_keywords": [
     "awesome-",
     "interview",
@@ -20,132 +14,148 @@
   ],
   "tracks": [
     {
-      "id": "ai-agent",
-      "name": "AI & Agent",
-      "description": "大模型应用、Agent 框架、MCP、RAG 与本地推理工具",
+      "id": "nvh-signal",
+      "name": "NVH 试验与信号处理",
+      "description": "振动噪声试验、FFT/阶次跟踪、模态分析、FRF、声品质与车载测试数据（MDF/TDMS/CAN）",
       "keywords": [
-        "agent",
-        "mcp",
-        "llm",
-        "rag",
-        "workflow",
-        "reasoning",
-        "coding-agent"
+        "vibration",
+        "acoustics",
+        "modal",
+        "signal-processing",
+        "nvh",
+        "order-tracking",
+        "frf",
+        "psychoacoustics",
+        "can-bus",
+        "mdf",
+        "tdms",
+        "fft"
       ],
       "topics": [
-        "ai-agents",
-        "llm",
-        "mcp",
-        "rag"
+        "acoustics",
+        "signal-processing",
+        "vibration",
+        "modal-analysis",
+        "can-bus",
+        "automotive"
       ],
-      "languages": [
-        "Python",
-        "TypeScript"
+      "languages": ["Python", "MATLAB", "C++", "Rust"],
+      "min_stars": 15,
+      "lookback_days": 45,
+      "quota": 2,
+      "weight": 1.3
+    },
+    {
+      "id": "cae-fem",
+      "name": "CAE 仿真与物理 AI",
+      "description": "有限元/边界元仿真、Gmsh/FEniCS/CalculiX、PyVista 可视化、PINNs 与仿真代理模型",
+      "keywords": [
+        "finite-element",
+        "gmsh",
+        "pyvista",
+        "physics-informed",
+        "fem",
+        "cae",
+        "fenics",
+        "calculix",
+        "openfoam",
+        "pinns",
+        "surrogate-model",
+        "mesh",
+        "vtk"
       ],
-      "min_stars": 80,
-      "lookback_days": 14,
-      "quota": 4,
+      "topics": [
+        "finite-element-method",
+        "fem",
+        "cae",
+        "cfd",
+        "pinns",
+        "scientific-computing",
+        "mesh-generation"
+      ],
+      "languages": ["Python", "C++", "Julia", "Fortran", "Rust"],
+      "min_stars": 20,
+      "lookback_days": 45,
+      "quota": 2,
       "weight": 1.25
     },
     {
-      "id": "devtools-indie",
-      "name": "效率工具 & 独立开发",
-      "description": "开发者效率工具、CLI、自动化工作流、Local-first 与自部署应用",
+      "id": "photography-imaging",
+      "name": "摄影后期与影像 AI",
+      "description": "开源 RAW 修图、色彩科学/LUT、自托管智能相册、AI 降噪超分修复与 EXIF 工具",
       "keywords": [
-        "cli",
+        "photography",
+        "exif",
+        "color-grading",
+        "image-restoration",
+        "raw-photo",
+        "darktable",
+        "immich",
+        "lut",
+        "denoising",
+        "super-resolution",
+        "photo-management",
+        "watermark"
+      ],
+      "topics": [
+        "photography",
+        "photo-management",
+        "color-grading",
+        "image-restoration",
+        "super-resolution",
+        "exif",
+        "raw"
+      ],
+      "languages": ["Python", "TypeScript", "Rust", "C++", "Swift"],
+      "min_stars": 40,
+      "lookback_days": 30,
+      "quota": 2,
+      "weight": 1.15
+    },
+    {
+      "id": "ai-agent",
+      "name": "AI 应用与多模态",
+      "description": "大模型实用工具、Agent 工作流、MCP、RAG 本地知识库、视觉多模态与 ComfyUI",
+      "keywords": [
+        "agent",
+        "mcp",
+        "rag",
+        "comfyui",
+        "llm",
+        "multimodal",
+        "vision",
+        "workflow",
+        "local-llm",
+        "ocr",
+        "document-ai"
+      ],
+      "topics": ["ai-agents", "llm", "mcp", "rag", "multimodal", "comfyui"],
+      "languages": ["Python", "TypeScript"],
+      "min_stars": 80,
+      "lookback_days": 14,
+      "quota": 3,
+      "weight": 1.2
+    },
+    {
+      "id": "devtools-indie",
+      "name": "效率工具 & 自动化",
+      "description": "日常提效工具、Local-first、自部署应用、自动化脚本与数据分析",
+      "keywords": [
         "self-hosted",
         "local-first",
         "automation",
-        "developer-tools",
-        "productivity"
-      ],
-      "topics": [
         "cli",
-        "self-hosted",
-        "developer-tools",
-        "automation"
+        "productivity",
+        "markdown",
+        "knowledge-base",
+        "data-analysis"
       ],
-      "languages": [
-        "Python",
-        "TypeScript",
-        "Go",
-        "Rust"
-      ],
+      "topics": ["self-hosted", "productivity", "automation", "cli", "developer-tools"],
+      "languages": ["Python", "TypeScript", "Go", "Rust"],
       "min_stars": 60,
       "lookback_days": 14,
-      "quota": 3,
-      "weight": 1.1
-    },
-    {
-      "id": "frontend-viz",
-      "name": "前端工程 & 可视化",
-      "description": "现代 Web 框架、交互组件、图形可视化与性能工程",
-      "keywords": [
-        "webgpu",
-        "threejs",
-        "canvas",
-        "visualization",
-        "ui",
-        "bundler"
-      ],
-      "topics": [
-        "frontend",
-        "visualization",
-        "webgpu",
-        "react",
-        "vue"
-      ],
-      "languages": [
-        "TypeScript",
-        "JavaScript"
-      ],
-      "min_stars": 80,
-      "lookback_days": 14,
-      "quota": 2,
+      "quota": 1,
       "weight": 1.0
-    },
-    {
-      "id": "systems-infra",
-      "name": "系统内核 & 高性能",
-      "description": "Rust/Go 系统编程、数据库、网络代理与高性能计算",
-      "keywords": [
-        "rust",
-        "database",
-        "proxy",
-        "ebpf",
-        "wasm",
-        "runtime"
-      ],
-      "topics": [
-        "rust",
-        "database",
-        "webassembly",
-        "systems-programming"
-      ],
-      "languages": [
-        "Rust",
-        "Go",
-        "C++",
-        "Zig"
-      ],
-      "min_stars": 80,
-      "lookback_days": 21,
-      "quota": 2,
-      "weight": 1.0
-    },
-    {
-      "id": "nvh",
-      "name": "有限元建模、NVH仿真、汽车行业",
-      "description": "通过微信/Issue 自定义添加的关注赛道：有限元建模、NVH仿真、汽车行业",
-      "keywords": [
-        "有限元建模、NVH仿真、汽车行业"
-      ],
-      "topics": [],
-      "languages": [],
-      "min_stars": 50,
-      "lookback_days": 14,
-      "quota": 3,
-      "weight": 1.15
     }
   ]
 }
