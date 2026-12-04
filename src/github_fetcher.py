@@ -177,19 +177,22 @@ def _candidate_from_api_item(item: dict[str, Any], source: str) -> RepoCandidate
     )
 
 
-def _build_track_query(track: InterestTrack, now: datetime) -> str:
+def _build_track_queries(track: InterestTrack, now: datetime) -> list[str]:
+    """Build parenthesis-free GitHub Search API queries for reliable niche recall."""
     cutoff = (now - timedelta(days=track.lookback_days)).strftime("%Y-%m-%d")
-    terms = track.keywords[:4] or track.topics[:3]
-    if terms:
-        quoted = [f'"{t}"' if " " in t or "-" in t else t for t in terms]
-        clause = "(" + " OR ".join(quoted) + ")"
-        parts = [clause]
-    else:
-        parts = []
+    qualifiers = f"stars:>={track.min_stars} pushed:>={cutoff} archived:false fork:false"
 
-    parts.append(f"stars:>={track.min_stars}")
-    parts.append(f"pushed:>={cutoff}")
-    return " ".join(parts)
+    queries: list[str] = []
+    for kw in track.keywords[:2]:
+        term = f'"{kw}"' if " " in kw or "-" in kw else kw
+        queries.append(f"{term} {qualifiers}")
+
+    for topic in track.topics[:1]:
+        clean_topic = topic.strip().lower()
+        if clean_topic:
+            queries.append(f"topic:{clean_topic} {qualifiers}")
+
+    return queries or [qualifiers]
 
 
 def fetch_candidates(config: AppConfig, now: datetime | None = None) -> list[RepoCandidate]:
@@ -198,19 +201,21 @@ def fetch_candidates(config: AppConfig, now: datetime | None = None) -> list[Rep
     pool: dict[str, RepoCandidate] = {}
     headers = _github_headers(config.github_token)
 
-    # 1) GitHub Search API per configured interest track
+    # 1) GitHub Search API per configured interest track (multi-query, no broken OR parens)
     for track in config.tracks:
-        query = _build_track_query(track, ref)
-        encoded = urllib.parse.urlencode({"q": query, "sort": "stars", "order": "desc", "per_page": 20})
-        url = f"{GITHUB_API_BASE}/search/repositories?{encoded}"
-        try:
-            data = request_json(url, headers=headers)
-            for item in data.get("items", []):
-                if item.get("archived") or item.get("fork"):
-                    continue
-                _merge_candidate(pool, _candidate_from_api_item(item, f"search:{track.id}"))
-        except HttpRequestError as exc:
-            print(f"[warn] GitHub Search failed for track '{track.id}': {exc}")
+        for query in _build_track_queries(track, ref):
+            encoded = urllib.parse.urlencode(
+                {"q": query, "sort": "stars", "order": "desc", "per_page": 10}
+            )
+            url = f"{GITHUB_API_BASE}/search/repositories?{encoded}"
+            try:
+                data = request_json(url, headers=headers)
+                for item in data.get("items", []):
+                    if item.get("archived") or item.get("fork"):
+                        continue
+                    _merge_candidate(pool, _candidate_from_api_item(item, f"search:{track.id}"))
+            except HttpRequestError as exc:
+                print(f"[warn] GitHub Search failed for track '{track.id}' ({query}): {exc}")
 
     # 2) GitHub Trending pages (daily rising stars)
     if config.fetch_trending:
