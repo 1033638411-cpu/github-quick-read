@@ -1,165 +1,35 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T05:54:48.298535+00:00",
+  "generated_at": "2026-12-04T06:09:44.225408+00:00",
   "total_candidates": 143,
   "ai_enabled": false,
   "items": [
     {
-      "full_name": "firecrawl/firecrawl",
-      "html_url": "https://github.com/firecrawl/firecrawl",
-      "track_id": "ai-agent",
-      "track_name": "AI & Agent",
-      "language": "TypeScript",
-      "stars": 216448,
-      "stars_today": 966,
-      "forks": 11546,
-      "score": 70.55,
-      "summary_mode": "rule",
-      "one_liner": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "highlights": [
-        "Firecrawl Local. One binary on your own machine. Clean Markdown, an MCP server for your agent, and the Firecrawl API on localhost.",
-        "Firecrawl Cloud. Everything Local does, at scale, with nothing to run. Cloud adds search and Alexandria.",
-        "Self-hosting. Deploy the full Firecrawl server from apps/api on your own infrastructure."
-      ],
-      "use_cases": "适合关注 AI & Agent 的开发者（相关标签：ai, ai-agents, ai-crawler, ai-scraping）",
-      "quick_start": "pip install firecrawl",
-      "reason": "今日新增 +966 stars · 匹配「AI & Agent」兴趣赛道 · 主力语言 TypeScript",
-      "topics": [
-        "ai",
-        "ai-agents",
-        "ai-crawler",
-        "ai-scraping",
-        "ai-search",
-        "crawler"
-      ],
-      "sources": [
-        "search:ai-agent",
-        "trending"
-      ]
-    },
-    {
-      "full_name": "Graphify-Labs/graphify",
-      "html_url": "https://github.com/Graphify-Labs/graphify",
+      "full_name": "langgenius/dify",
+      "html_url": "https://github.com/langgenius/dify",
       "track_id": "ai-agent",
       "track_name": "AI & Agent",
       "language": "Python",
-      "stars": 156770,
+      "stars": 162393,
       "stars_today": 0,
-      "forks": 15078,
-      "score": 67.19,
+      "forks": 25650,
+      "score": 61.17,
       "summary_mode": "rule",
-      "one_liner": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "one_liner": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "highlights": [
-        "Website: graphify.com &nbsp;&middot;&nbsp; Docs: docs.graphify.com",
-        "Read this in other languages"
+        "Self-hosting Dify Community Edition",
+        "Dify Enterprise",
+        "Code: Read the Contribution Guide, then browse good first issues."
       ],
-      "use_cases": "适合关注 AI & Agent 的开发者（相关标签：ai-agents, antigravity, ast, claude-code）",
-      "quick_start": "uv tool install graphifyy      # install the CLI (or: pipx install graphifyy)",
+      "use_cases": "适合关注 AI & Agent 的开发者（相关标签：agent, agentic-ai, agentic-framework, agentic-workflow）",
+      "quick_start": "docker compose up -d",
       "reason": "匹配「AI & Agent」兴趣赛道 · 主力语言 Python",
       "topics": [
-        "ai-agents",
-        "antigravity",
-        "ast",
-        "claude-code",
-        "code-analysis",
-        "code-search"
-      ],
-      "sources": [
-        "search:devtools-indie"
-      ]
-    },
-    {
-      "full_name": "rtk-ai/rtk",
-      "html_url": "https://github.com/rtk-ai/rtk",
-      "track_id": "devtools-indie",
-      "track_name": "效率工具 & 独立开发",
-      "language": "Rust",
-      "stars": 88730,
-      "stars_today": 140,
-      "forks": 5725,
-      "score": 66.79,
-      "summary_mode": "rule",
-      "one_liner": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-      "highlights": [
-        "Never blocks. If a filter fails, you get the raw output, and the command's exit code is passed through unchanged.",
-        "Never worse. RTK never prints more than the command did.",
-        "Nothing hidden. Output that is cut says where the full version is, and rtk bypass runs any command unfiltered, still tracked in rtk gain:"
-      ],
-      "use_cases": "适合关注 效率工具 & 独立开发 的开发者（相关标签：agentic-coding, ai-coding, anthropic, claude-code）",
-      "quick_start": "brew install rtk",
-      "reason": "今日新增 +140 stars · 匹配「效率工具 & 独立开发」兴趣赛道 · 主力语言 Rust",
-      "topics": [
-        "agentic-coding",
-        "ai-coding",
-        "anthropic",
-        "claude-code",
-        "cli",
-        "command-line-tool"
-      ],
-      "sources": [
-        "search:devtools-indie",
-        "search:systems-infra",
-        "trending"
-      ]
-    },
-    {
-      "full_name": "affaan-m/ECC",
-      "html_url": "https://github.com/affaan-m/ECC",
-      "track_id": "ai-agent",
-      "track_name": "AI & Agent",
-      "language": "JavaScript",
-      "stars": 316092,
-      "stars_today": 0,
-      "forks": 46305,
-      "score": 62.47,
-      "summary_mode": "rule",
-      "one_liner": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "highlights": [
-        "Install Node.js 18 or newer, Git, and Claude Code.",
-        "Open PowerShell from the Windows Start menu.",
-        "Confirm that each prerequisite is available:"
-      ],
-      "use_cases": "适合关注 AI & Agent 的开发者（相关标签：ai-agents, anthropic, claude, claude-code）",
-      "quick_start": "npx ecc-universal@2.2.3 setup",
-      "reason": "匹配「AI & Agent」兴趣赛道 · 主力语言 JavaScript",
-      "topics": [
-        "ai-agents",
-        "anthropic",
-        "claude",
-        "claude-code",
-        "developer-tools",
-        "llm"
-      ],
-      "sources": [
-        "search:ai-agent"
-      ]
-    },
-    {
-      "full_name": "Significant-Gravitas/AutoGPT",
-      "html_url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "track_id": "ai-agent",
-      "track_name": "AI & Agent",
-      "language": "Python",
-      "stars": 188274,
-      "stars_today": 0,
-      "forks": 45808,
-      "score": 62.32,
-      "summary_mode": "rule",
-      "one_liner": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "highlights": [
-        "Choose your Expert. Tell Otto what you need, pick a specialist, or create one for your own way of working.",
-        "Brief them on the job. Share the context, connect the apps they need, and agree on the first outcome.",
-        "Review and refine. Check the work and adjust the instructions. Activate routines for jobs that keep coming back."
-      ],
-      "use_cases": "适合关注 AI & Agent 的开发者（相关标签：agentic-ai, agents, ai, ai-agents）",
-      "quick_start": "docker run -d \\",
-      "reason": "匹配「AI & Agent」兴趣赛道 · 主力语言 Python",
-      "topics": [
+        "agent",
         "agentic-ai",
-        "agents",
+        "agentic-framework",
+        "agentic-workflow",
         "ai",
-        "ai-agents",
-        "artificial-intelligence",
         "automation"
       ],
       "sources": [
@@ -168,163 +38,272 @@
       ]
     },
     {
-      "full_name": "n8n-io/n8n",
-      "html_url": "https://github.com/n8n-io/n8n",
-      "track_id": "devtools-indie",
-      "track_name": "效率工具 & 独立开发",
-      "language": "TypeScript",
-      "stars": 213058,
-      "stars_today": 0,
-      "forks": 61740,
-      "score": 55.26,
-      "summary_mode": "rule",
-      "one_liner": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "highlights": [
-        "AI-Native Automation Platform: Build and operationalize AI workflows and multi-step agents using your own data, models, and tools",
-        "From Prototype to Production: Design multi-step AI workflows with logic, tool use, human approvals, and full observability",
-        "Code When You Need It: Combine visual building with JavaScript, Python, and npm packages for advanced AI workflows"
-      ],
-      "use_cases": "适合关注 效率工具 & 独立开发 的开发者（相关标签：ai, apis, automation, cli）",
-      "quick_start": "docker run -it --rm --name n8n -p 5678:5678 -v n8n_data:/home/node/.n8n docker.n8n.io/n8nio/n8n",
-      "reason": "匹配「效率工具 & 独立开发」兴趣赛道 · 主力语言 TypeScript",
-      "topics": [
-        "ai",
-        "apis",
-        "automation",
-        "cli",
-        "data-flow",
-        "development"
-      ],
-      "sources": [
-        "search:ai-agent",
-        "search:devtools-indie"
-      ]
-    },
-    {
-      "full_name": "rustdesk/rustdesk",
-      "html_url": "https://github.com/rustdesk/rustdesk",
-      "track_id": "systems-infra",
-      "track_name": "系统内核 & 高性能",
-      "language": "Rust",
-      "stars": 133088,
-      "stars_today": 263,
-      "forks": 21680,
-      "score": 54.07,
-      "summary_mode": "rule",
-      "one_liner": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
-      "highlights": [
-        "Prepare your Rust development env and C++ build env",
-        "Install vcpkg, and set VCPKG_ROOT env variable correctly",
-        "Windows: vcpkg install libvpx:x64-windows-static libyuv:x64-windows-static opus:x64-windows-static aom:x64-windows-static"
-      ],
-      "use_cases": "适合关注 系统内核 & 高性能 的开发者（相关标签：android, anydesk, dart, flatpak）",
-      "quick_start": "git clone https://github.com/microsoft/vcpkg",
-      "reason": "今日新增 +263 stars · 匹配「系统内核 & 高性能」兴趣赛道 · 主力语言 Rust",
-      "topics": [
-        "android",
-        "anydesk",
-        "dart",
-        "flatpak",
-        "flutter",
-        "flutter-apps"
-      ],
-      "sources": [
-        "search:devtools-indie",
-        "trending"
-      ]
-    },
-    {
-      "full_name": "Panniantong/Agent-Reach",
-      "html_url": "https://github.com/Panniantong/Agent-Reach",
-      "track_id": "devtools-indie",
-      "track_name": "效率工具 & 独立开发",
+      "full_name": "headroomlabs-ai/headroom",
+      "html_url": "https://github.com/headroomlabs-ai/headroom",
+      "track_id": "ai-agent",
+      "track_name": "AI & Agent",
       "language": "Python",
-      "stars": 117021,
+      "stars": 81468,
       "stars_today": 0,
-      "forks": 10561,
-      "score": 48.76,
+      "forks": 6426,
+      "score": 60.24,
       "summary_mode": "rule",
-      "one_liner": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "one_liner": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
       "highlights": [
-        "要登录才能用的功能：在小红书搜笔记、在 X 查账号动态、读职位详情等。",
-        "视频里的内容：B站和 YouTube 的字幕，以及 YouTube 视频、小宇宙播客的语音转文字。",
-        "中文平台：B站、小红书、V2EX、雪球，通用搜索覆盖很差。"
+        "Library — compress(messages) in Python or TypeScript, inline in any app.",
+        "Proxy — headroom proxy --port 8787, zero code changes, any language.",
+        "MCP server — headroom_compress, headroom_retrieve, headroom_stats for any MCP client."
       ],
-      "use_cases": "适合关注 效率工具 & 独立开发 的开发者（相关标签：agent-infrastructure, ai-agent, ai-search, automation）",
-      "quick_start": "",
-      "reason": "匹配「效率工具 & 独立开发」兴趣赛道 · 主力语言 Python",
+      "use_cases": "适合关注 AI & Agent 的开发者（相关标签：agent, ai, anthropic, claude-code）",
+      "quick_start": "pip install headroom-ai",
+      "reason": "匹配「AI & Agent」兴趣赛道 · 主力语言 Python",
       "topics": [
-        "agent-infrastructure",
-        "ai-agent",
-        "ai-search",
-        "automation",
-        "bilibili",
-        "claude-code"
-      ],
-      "sources": [
-        "search:devtools-indie"
-      ]
-    },
-    {
-      "full_name": "storytold/photocraft",
-      "html_url": "https://github.com/storytold/photocraft",
-      "track_id": "systems-infra",
-      "track_name": "系统内核 & 高性能",
-      "language": "Rust",
-      "stars": 82894,
-      "stars_today": 0,
-      "forks": 14523,
-      "score": 46.71,
-      "summary_mode": "rule",
-      "one_liner": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
-      "highlights": [
-        "Image editing; an open-source, clean-room reimplementation of Adobe Photoshop, rebuilt in pure Rust.",
-        "Layers, masks, adjustment layers, layer styles, type, vectors, brushes and real PSD files,"
-      ],
-      "use_cases": "适合关注 系统内核 & 高性能 的开发者（相关标签：art, image-editing, image-editing-software, image-editor）",
-      "quick_start": "",
-      "reason": "匹配「系统内核 & 高性能」兴趣赛道 · 主力语言 Rust",
-      "topics": [
-        "art",
-        "image-editing",
-        "image-editing-software",
-        "image-editor",
-        "images",
-        "photo-editing"
+        "agent",
+        "ai",
+        "anthropic",
+        "claude-code",
+        "compression",
+        "context-engineering"
       ],
       "sources": [
         "search:systems-infra"
       ]
     },
     {
-      "full_name": "mrdoob/three.js",
-      "html_url": "https://github.com/mrdoob/three.js",
+      "full_name": "obra/superpowers",
+      "html_url": "https://github.com/obra/superpowers",
+      "track_id": "ai-agent",
+      "track_name": "AI & Agent",
+      "language": "Shell",
+      "stars": 332401,
+      "stars_today": 904,
+      "forks": 29749,
+      "score": 59.91,
+      "summary_mode": "rule",
+      "one_liner": "An agentic skills framework & software development methodology that works.",
+      "highlights": [
+        "How it works",
+        "Commercial Services",
+        "Getting Started"
+      ],
+      "use_cases": "适合关注 AI & Agent 的开发者（相关标签：ai, brainstorming, coding, obra）",
+      "quick_start": "git clone https://github.com/obra/superpowers.git",
+      "reason": "今日新增 +904 stars · 匹配「AI & Agent」兴趣赛道 · 主力语言 Shell",
+      "topics": [
+        "ai",
+        "brainstorming",
+        "coding",
+        "obra",
+        "sdlc",
+        "skills"
+      ],
+      "sources": [
+        "search:ai-agent",
+        "trending"
+      ]
+    },
+    {
+      "full_name": "anomalyco/opencode",
+      "html_url": "https://github.com/anomalyco/opencode",
+      "track_id": "ai-agent",
+      "track_name": "AI & Agent",
+      "language": "TypeScript",
+      "stars": 230927,
+      "stars_today": 251,
+      "forks": 31549,
+      "score": 58.93,
+      "summary_mode": "rule",
+      "one_liner": "The open source coding agent.",
+      "highlights": [
+        "build - Default, full-access agent for development work",
+        "plan - Read-only agent for analysis and code exploration",
+        "Denies file edits by default"
+      ],
+      "use_cases": "适合关注 AI & Agent 的开发者",
+      "quick_start": "brew install anomalyco/tap/opencode-v2 # macOS and Linux (recommended, always up to date)",
+      "reason": "今日新增 +251 stars · 匹配「AI & Agent」兴趣赛道 · 主力语言 TypeScript",
+      "topics": [],
+      "sources": [
+        "search:ai-agent",
+        "trending"
+      ]
+    },
+    {
+      "full_name": "debpalash/VoiceStudio",
+      "html_url": "https://github.com/debpalash/VoiceStudio",
+      "track_id": "devtools-indie",
+      "track_name": "效率工具 & 独立开发",
+      "language": "Python",
+      "stars": 122378,
+      "stars_today": 0,
+      "forks": 13682,
+      "score": 42.96,
+      "summary_mode": "rule",
+      "one_liner": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "highlights": [
+        "Dictate & transcribe — A floating dictation widget and local transcription",
+        "Narrate & batch — Stories, audiobooks and queued jobs",
+        "Connect & automate — Local API, MCP, reusable recipes and watch folders"
+      ],
+      "use_cases": "适合关注 效率工具 & 独立开发 的开发者（相关标签：ai, audiobook, cuda, dubbing）",
+      "quick_start": "",
+      "reason": "匹配「效率工具 & 独立开发」兴趣赛道 · 主力语言 Python",
+      "topics": [
+        "ai",
+        "audiobook",
+        "cuda",
+        "dubbing",
+        "elevenlabs-alternative",
+        "huggingface"
+      ],
+      "sources": [
+        "search:devtools-indie"
+      ]
+    },
+    {
+      "full_name": "nexu-io/open-design",
+      "html_url": "https://github.com/nexu-io/open-design",
+      "track_id": "devtools-indie",
+      "track_name": "效率工具 & 独立开发",
+      "language": "TypeScript",
+      "stars": 110944,
+      "stars_today": 0,
+      "forks": 12498,
+      "score": 42.75,
+      "summary_mode": "rule",
+      "one_liner": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
+      "highlights": [
+        "OpenDesign: The 1st Collaborative AI Design Agent Workspace",
+        "> ✨ Celebrating 100K GitHub stars with OpenDesign Go — Go credits are doubled: $8 for your first month, with u"
+      ],
+      "use_cases": "适合关注 效率工具 & 独立开发 的开发者（相关标签：agent-skills, ai-design, byok, claude-code-for-design）",
+      "quick_start": "",
+      "reason": "匹配「效率工具 & 独立开发」兴趣赛道 · 主力语言 TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai-design",
+        "byok",
+        "claude-code-for-design",
+        "claude-design",
+        "codex-design"
+      ],
+      "sources": [
+        "search:devtools-indie"
+      ]
+    },
+    {
+      "full_name": "ultraworkers/claw-code",
+      "html_url": "https://github.com/ultraworkers/claw-code",
+      "track_id": "systems-infra",
+      "track_name": "系统内核 & 高性能",
+      "language": "Rust",
+      "stars": 194663,
+      "stars_today": 0,
+      "forks": 106904,
+      "score": 42.64,
+      "summary_mode": "rule",
+      "one_liner": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+      "highlights": [
+        "rust/ — canonical Rust workspace and the claw CLI binary",
+        "USAGE.md — task-oriented usage guide for the current product surface",
+        "PARITY.md — Rust-port parity status and migration notes"
+      ],
+      "use_cases": "适合关注 系统内核 & 高性能 的开发者",
+      "quick_start": "git clone https://github.com/ultraworkers/claw-code",
+      "reason": "匹配「系统内核 & 高性能」兴趣赛道 · 主力语言 Rust",
+      "topics": [],
+      "sources": [
+        "search:ai-agent",
+        "search:systems-infra"
+      ]
+    },
+    {
+      "full_name": "odysseus-dev/odysseus",
+      "html_url": "https://github.com/odysseus-dev/odysseus",
+      "track_id": "devtools-indie",
+      "track_name": "效率工具 & 独立开发",
+      "language": "Python",
+      "stars": 96147,
+      "stars_today": 0,
+      "forks": 2081,
+      "score": 42.55,
+      "summary_mode": "rule",
+      "one_liner": "Self-hosted AI workspace.",
+      "highlights": [
+        "Chat + Agents — local/API models, tools, MCP, files, shell, skills, and memory.",
+        "Cookbook — hardware-aware model recommendations, downloads, and serving.",
+        "Deep Research — multi-step web research with source reading and report generation."
+      ],
+      "use_cases": "适合关注 效率工具 & 独立开发 的开发者",
+      "quick_start": "git clone https://github.com/odysseus-dev/odysseus.git",
+      "reason": "匹配「效率工具 & 独立开发」兴趣赛道 · 主力语言 Python",
+      "topics": [],
+      "sources": [
+        "search:devtools-indie"
+      ]
+    },
+    {
+      "full_name": "tldraw/tldraw",
+      "html_url": "https://github.com/tldraw/tldraw",
       "track_id": "frontend-viz",
       "track_name": "前端工程 & 可视化",
-      "language": "JavaScript",
-      "stars": 120230,
+      "language": "TypeScript",
+      "stars": 51719,
       "stars_today": 0,
-      "forks": 37143,
-      "score": 40.9,
+      "forks": 3627,
+      "score": 39.96,
       "summary_mode": "rule",
-      "one_liner": "JavaScript 3D Library.",
+      "one_liner": "Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK.",
       "highlights": [
-        "The aim of the project is to create an easy-to-use, lightweight, cross-browser, general-purpose 3D library. Th",
-        "This code creates a scene, a camera, and a geometric cube, and it adds the cube to the scene. It then creates "
+        "Multiplayer — self-hostable real-time collaboration with @tldraw/sync",
+        "Runtime API - drive the canvas at runtime with the Editor API",
+        "Fully extensible — custom shapes, tools, bindings, UI components, side effects, and event hooks"
       ],
-      "use_cases": "适合关注 前端工程 & 可视化 的开发者（相关标签：3d, augmented-reality, canvas, html5）",
-      "quick_start": "git clone --depth=1 https://github.com/mrdoob/three.js.git",
-      "reason": "匹配「前端工程 & 可视化」兴趣赛道 · 主力语言 JavaScript",
+      "use_cases": "适合关注 前端工程 & 可视化 的开发者（相关标签：canvas, collaboration, design, diagram）",
+      "quick_start": "npx create-tldraw@latest",
+      "reason": "匹配「前端工程 & 可视化」兴趣赛道 · 主力语言 TypeScript",
       "topics": [
-        "3d",
-        "augmented-reality",
         "canvas",
-        "html5",
-        "javascript",
-        "svg"
+        "collaboration",
+        "design",
+        "diagram",
+        "drawing",
+        "infinite"
       ],
       "sources": [
         "search:frontend-viz"
+      ]
+    },
+    {
+      "full_name": "supabase/supabase",
+      "html_url": "https://github.com/supabase/supabase",
+      "track_id": "systems-infra",
+      "track_name": "系统内核 & 高性能",
+      "language": "TypeScript",
+      "stars": 115841,
+      "stars_today": 0,
+      "forks": 15122,
+      "score": 38.54,
+      "summary_mode": "rule",
+      "one_liner": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
+      "highlights": [
+        "[x] Hosted Postgres Database. Docs",
+        "[x] Authentication and Authorization. Docs",
+        "[x] Auto-generated APIs."
+      ],
+      "use_cases": "适合关注 系统内核 & 高性能 的开发者（相关标签：ai, alternative, auth, database）",
+      "quick_start": "",
+      "reason": "匹配「系统内核 & 高性能」兴趣赛道 · 主力语言 TypeScript",
+      "topics": [
+        "ai",
+        "alternative",
+        "auth",
+        "database",
+        "deno",
+        "embeddings"
+      ],
+      "sources": [
+        "search:systems-infra"
       ]
     }
   ]
