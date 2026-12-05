@@ -1,302 +1,328 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T07:25:55.829232+00:00",
-  "total_candidates": 91,
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T01:55:02.587025+00:00",
+  "total_candidates": 160,
   "ai_enabled": true,
   "items": [
     {
-      "full_name": "anthropics/claude-code",
-      "html_url": "https://github.com/anthropics/claude-code",
+      "full_name": "stablyai/orca",
+      "html_url": "https://github.com/stablyai/orca",
       "track_id": "ai-agent",
       "track_name": "AI 应用与多模态",
       "language": "TypeScript",
-      "stars": 158051,
-      "stars_today": 0,
-      "forks": 25171,
-      "score": 45.33,
+      "stars": 156549,
+      "stars_today": 2327,
+      "forks": 10059,
+      "score": 66.32,
       "summary_mode": "ai",
-      "one_liner": "终端里的智能编程助手，用自然语言理解代码库并自动执行开发任务。",
+      "one_liner": "开源智能体IDE，用你自己的Claude Code/Codex订阅批量运行机器人并远程调度。",
       "highlights": [
-        "常驻终端，直接理解整个代码库上下文",
-        "自然语言驱动，自动完成例行任务与Git工作流",
-        "支持终端、IDE及GitHub @claude 多入口调用"
+        "协调器智能体自动拆分任务，并行启动多个工作智能体",
+        "Chat与终端双向切换，对话上下文不丢失",
+        "桌面/移动/SSH/云VM多端运行，笔记本休眠任务不停"
       ],
-      "use_cases": "适合希望用自然语言加速日常编码、重构与Git操作的开发者。",
-      "quick_start": "curl -fsSL https://claude.ai/install.sh | bash",
-      "reason": "15.8万Star的官方Agent编程工具，代表终端AI编码主流方向。",
-      "topics": [],
-      "sources": [
-        "search:ai-agent"
-      ]
-    },
-    {
-      "full_name": "langflow-ai/langflow",
-      "html_url": "https://github.com/langflow-ai/langflow",
-      "track_id": "ai-agent",
-      "track_name": "AI 应用与多模态",
-      "language": "Python",
-      "stars": 157094,
-      "stars_today": 0,
-      "forks": 10491,
-      "score": 43.66,
-      "summary_mode": "ai",
-      "one_liner": "可视化搭建并部署 AI 智能体与工作流，无需从零写代码。",
-      "highlights": [
-        "拖拽式可视化构建，组件可用 Python 深度定制",
-        "一键部署为 API 或 MCP 服务器，供任意框架调用",
-        "内置多智能体编排、对话管理与可观测性集成"
-      ],
-      "use_cases": "适合想快速原型并上线 AI 智能体应用的开发者与团队。",
-      "quick_start": "uv pip install langflow -U && uv run langflow run",
-      "reason": "15.7 万星的开源智能体平台，可视化加 MCP 部署，落地门槛低。",
+      "use_cases": "适合已订阅Claude Code或Codex、想批量自动化修bug与提PR的开发者",
+      "quick_start": "",
+      "reason": "今日新增2327星，把多智能体编排与移动端接管做成了开箱即用的IDE",
       "topics": [
-        "agents",
-        "chatgpt",
-        "generative-ai",
-        "large-language-models",
-        "multiagent",
-        "react-flow"
+        "agent-ide",
+        "ai-agents",
+        "automation",
+        "bot",
+        "claude-code",
+        "codex"
       ],
       "sources": [
-        "search:ai-agent"
-      ]
-    },
-    {
-      "full_name": "HKUDS/CLI-Anything",
-      "html_url": "https://github.com/HKUDS/CLI-Anything",
-      "track_id": "ai-agent",
-      "track_name": "AI 应用与多模态",
-      "language": "Python",
-      "stars": 70720,
-      "stars_today": 585,
-      "forks": 6639,
-      "score": 40.27,
-      "summary_mode": "ai",
-      "one_liner": "让任意软件通过自动生成 CLI 变成 AI Agent 可直接调用的原生工具。",
-      "highlights": [
-        "一条命令为软件生成 Agent 可调用的 CLI harness",
-        "CLI-Hub 社区注册表，pip 一键安装管理各类 CLI",
-        "输出 JSON 与人类可读双格式，2461 项测试全通过"
-      ],
-      "use_cases": "想让 Cursor、Claude Code 等 Agent 操作 CAD、3D、办公等软件的开发者。",
-      "quick_start": "pip install cli-anything-hub && cli-hub install <name>",
-      "reason": "7 万星、日增 585，正成为 Agent 接入传统软件的标准化入口。",
-      "topics": [],
-      "sources": [
+        "search:ai-agent",
         "trending"
       ]
     },
     {
-      "full_name": "microsoft/markitdown",
-      "html_url": "https://github.com/microsoft/markitdown",
+      "full_name": "browser-use/browser-use",
+      "html_url": "https://github.com/browser-use/browser-use",
+      "track_id": "ai-agent",
+      "track_name": "AI 应用与多模态",
+      "language": "Python",
+      "stars": 122761,
+      "stars_today": 0,
+      "forks": 13755,
+      "score": 57.8,
+      "summary_mode": "ai",
+      "one_liner": "开源浏览器智能体，让大模型在真实浏览器中自动完成网页任务",
+      "highlights": [
+        "模型通过持久 REPL 写 Python 代码，经 CDP 直接操控 Chrome",
+        "兼容任意 LLM，可本地运行或接入云端浏览器",
+        "MIT 开源，支持验证码、代理与隐身等真实场景能力"
+      ],
+      "use_cases": "适合需要网页自动化的开发者、AI Agent 研究者及爬虫与流程自动化团队",
+      "quick_start": "pip install browser-use",
+      "reason": "12 万星的开源浏览器 Agent 基础设施，架构简洁且生态成熟",
+      "topics": [
+        "ai-agents",
+        "ai-tools",
+        "browser-agent",
+        "browser-automation",
+        "browser-use",
+        "cdp"
+      ],
+      "sources": [
+        "search:ai-agent"
+      ]
+    },
+    {
+      "full_name": "Mintplex-Labs/anything-llm",
+      "html_url": "https://github.com/Mintplex-Labs/anything-llm",
+      "track_id": "ai-agent",
+      "track_name": "AI 应用与多模态",
+      "language": "JavaScript",
+      "stars": 68917,
+      "stars_today": 0,
+      "forks": 7813,
+      "score": 57.45,
+      "summary_mode": "ai",
+      "one_liner": "本地优先的一体化 AI 应用，让你私有化部署 ChatGPT，与文档对话并运行 AI Agent。",
+      "highlights": [
+        "内置本地 LLM 引擎，支持 CPU/GPU 零配置运行",
+        "智能技能选择，工具无限扩展且 token 消耗降低 80%",
+        "支持多用户、MCP 兼容与无代码 Agent 构建器"
+      ],
+      "use_cases": "适合注重数据隐私、需私有化部署文档问答与 AI Agent 的个人、团队和企业。",
+      "quick_start": "docker pull mintplexlabs/anythingllm && docker run -p 3001:3001 mintplexlabs/anythingllm",
+      "reason": "近 7 万星且持续迭代，本地私有 AI 工作台正成为企业替代云端方案的热门选择。",
+      "topics": [
+        "agent-computer",
+        "agent-harness",
+        "agent-orchestration",
+        "agentic-ai",
+        "agentic-workflow",
+        "ai-agents"
+      ],
+      "sources": [
+        "search:devtools-indie"
+      ]
+    },
+    {
+      "full_name": "storytold/lightcraft",
+      "html_url": "https://github.com/storytold/lightcraft",
+      "track_id": "photography-imaging",
+      "track_name": "摄影后期与影像 AI",
+      "language": "Rust",
+      "stars": 16712,
+      "stars_today": 0,
+      "forks": 6275,
+      "score": 45.16,
+      "summary_mode": "ai",
+      "one_liner": "纯 Rust 编写的开源非破坏性 RAW 照片库与后期编辑器，跨平台且支持 AI 代理驱动。",
+      "highlights": [
+        "场景参考、宽色域、32 位浮点渲染管线，高光柔和过渡",
+        "纯 Rust 实现，原生支持 macOS/Windows/Linux 及 WebAssembly",
+        "内置 MCP 服务器，可被 AI 代理端到端操控"
+      ],
+      "use_cases": "适合追求隐私与本地处理的摄影师、RAW 后期用户及 AI 影像自动化开发者。",
+      "quick_start": "",
+      "reason": "1.6 万星纯 Rust 影像项目，跨平台加 MCP 代理集成，代表开源摄影后期新方向。",
+      "topics": [
+        "art",
+        "photography",
+        "raw",
+        "raw-editor",
+        "raw-processing",
+        "rust"
+      ],
+      "sources": [
+        "search:photography-imaging"
+      ]
+    },
+    {
+      "full_name": "siyuan-note/siyuan",
+      "html_url": "https://github.com/siyuan-note/siyuan",
       "track_id": "devtools-indie",
       "track_name": "效率工具 & 自动化",
-      "language": "Python",
-      "stars": 199709,
-      "stars_today": 221,
-      "forks": 15216,
-      "score": 39.59,
-      "summary_mode": "ai",
-      "one_liner": "把 PDF、Office 文档、图片、音频等各类文件统一转成 Markdown，供 LLM 和文本分析使用。",
-      "highlights": [
-        "保留标题、列表、表格、链接等文档结构，输出对 LLM 友好且省 token",
-        "支持 PDF、Word、PPT、Excel、图片、音频、HTML、ZIP、YouTube 等格式",
-        "可选依赖按格式拆分安装，并支持第三方插件扩展（如 OCR）"
-      ],
-      "use_cases": "适合需要把文档喂给 LLM 或做文本分析的开发者、RAG 与自动化流程。",
-      "quick_start": "pip install 'markitdown[all]' && markitdown path-to-file.pdf > document.md",
-      "reason": "微软出品、近 20 万 Star，是 LLM 文档预处理的事实标准工具，今日仍高速增长。",
-      "topics": [
-        "autogen",
-        "autogen-extension",
-        "langchain",
-        "markdown",
-        "microsoft-office",
-        "openai"
-      ],
-      "sources": [
-        "trending"
-      ]
-    },
-    {
-      "full_name": "toeverything/AFFiNE",
-      "html_url": "https://github.com/toeverything/AFFiNE",
-      "track_id": "trending-general",
-      "track_name": "全站热榜",
       "language": "TypeScript",
-      "stars": 82256,
-      "stars_today": 446,
-      "forks": 6187,
-      "score": 36.26,
+      "stars": 47531,
+      "stars_today": 0,
+      "forks": 3152,
+      "score": 44.4,
       "summary_mode": "ai",
-      "one_liner": "开源一体化知识库，融合文档、白板与数据库，可替代 Notion 和 Miro。",
+      "one_liner": "开源隐私优先的自托管知识库，支持块级引用与AI智能体协作。",
       "highlights": [
-        "文档与无边框白板深度融合，任意块可拖上画布",
-        "本地优先架构，数据存本地并支持实时协作",
-        "内置多模态 AI，可生成幻灯片、思维导图与原型"
+        "块级引用与双向链接，Markdown所见即所得编辑",
+        "本地优先、自托管，数据完全由用户掌控",
+        "内置AI写作问答与MCP，支持智能体协作"
       ],
-      "use_cases": "适合需要笔记、白板、任务规划一体的团队和个人，注重隐私与自托管者。",
-      "quick_start": "docker run -it --rm -p 3010:3010 -v $(pwd)/storage:/app/storage toeverything/affine:latest",
-      "reason": "今日新增 446 星，开源替代 Notion/Miro 热度持续攀升，值得关注。",
+      "use_cases": "适合注重隐私的知识工作者、开发者及需要自托管笔记的个人或团队。",
+      "quick_start": "docker run -d -v workspace_dir_host:workspace_dir_container -p 6806:6806 b3log/siyuan --workspace=workspace_dir_container",
+      "reason": "本地优先加AI智能体协作，契合当下隐私与自动化双重需求。",
       "topics": [
-        "app",
-        "crdt",
-        "editor",
-        "electron",
+        "agentic-ai",
+        "ai-agent",
         "knowledge-base",
-        "markdown"
+        "local-first",
+        "markdown",
+        "mcp"
       ],
       "sources": [
-        "trending"
+        "search:devtools-indie"
       ]
     },
     {
-      "full_name": "github/spec-kit",
-      "html_url": "https://github.com/github/spec-kit",
+      "full_name": "jmrplens/phonometry",
+      "html_url": "https://github.com/jmrplens/phonometry",
+      "track_id": "nvh-signal",
+      "track_name": "NVH 试验与信号处理",
+      "language": "Python",
+      "stars": 136,
+      "stars_today": 0,
+      "forks": 26,
+      "score": 40.27,
+      "summary_mode": "ai",
+      "one_liner": "Python 声学测量库，按 IEC/ANSI 标准实现滤波、计权与声级计量",
+      "highlights": [
+        "1899 项一致性校验，覆盖 111 个领域，CI 每次 PR 自动重跑",
+        "倍频程滤波器达 IEC 61260-1 Class 1，计权与声级达 IEC 61672-1 Class 1",
+        "覆盖建筑、环境、心理、水声、航空噪声及 2D FDTD 波模拟"
+      ],
+      "use_cases": "适合 NVH 工程师、声学研究者及需标准合规声学计算的 Python 开发者",
+      "quick_start": "pip install phonometry",
+      "reason": "标准逐条实现且可验证，替代零散脚本，是少见的合规声学工具箱",
+      "topics": [
+        "acoustics",
+        "aircraft-noise",
+        "building-acoustics",
+        "dsp",
+        "environmental-noise",
+        "filter-bank"
+      ],
+      "sources": [
+        "search:nvh-signal"
+      ]
+    },
+    {
+      "full_name": "photoview/photoview",
+      "html_url": "https://github.com/photoview/photoview",
+      "track_id": "photography-imaging",
+      "track_name": "摄影后期与影像 AI",
+      "language": "Go",
+      "stars": 6575,
+      "stars_today": 0,
+      "forks": 501,
+      "score": 38.77,
+      "summary_mode": "ai",
+      "one_liner": "为自托管服务器打造的照片画廊，按文件系统目录组织并快速浏览海量高清照片。",
+      "highlights": [
+        "扫描本地目录自动生成缩略图，浏览极速",
+        "目录即相册，与文件系统结构完全一致",
+        "支持多用户路径隔离与相册/单图公开分享"
+      ],
+      "use_cases": "拥有 NAS 或自建服务器的摄影师，需要私有化照片管理与分享。",
+      "quick_start": "docker compose up -d",
+      "reason": "6.5k 星的自托管相册方案，Docker 一键部署，适合替代云相册保护隐私。",
+      "topics": [
+        "docker",
+        "exif",
+        "gallery",
+        "hacktoberfest",
+        "nas",
+        "photo"
+      ],
+      "sources": [
+        "search:photography-imaging"
+      ]
+    },
+    {
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "track_id": "trending-general",
       "track_name": "全站热榜",
       "language": "Python",
-      "stars": 153722,
-      "stars_today": 198,
-      "forks": 13818,
-      "score": 35.94,
+      "stars": 158792,
+      "stars_today": 611,
+      "forks": 16723,
+      "score": 37.95,
       "summary_mode": "ai",
-      "one_liner": "为 AI 编程代理提供结构化流程、可复用模板与可记录产出的开源工具包。",
+      "one_liner": "为 AI 编程助手提供专业 UI/UX 设计智能，一键生成完整设计系统。",
       "highlights": [
-        "内置 SDD 流程，覆盖规格、规划、实现到收敛",
-        "支持扩展、预设、工作流与私有目录组合定制",
-        "可接入 Copilot 等多种 AI 编程代理"
+        "内置194条推理规则与80种可检索 UI 风格",
+        "AI 驱动的设计系统生成器，秒级输出定制方案",
+        "支持多平台多框架，覆盖 Claude、Cursor 等主流 AI 工具"
       ],
-      "use_cases": "适合用 AI 代理做规格驱动开发、修 Bug 或评估想法的团队与个人。",
-      "quick_start": "uv tool install specify-cli && specify init my-project --integration copilot",
-      "reason": "GitHub 官方出品，星数超 15 万，今日仍新增近 200，热度极高。",
+      "use_cases": "适合用 AI 写前端、需要快速产出专业级界面设计的开发者与团队",
+      "quick_start": "npx ui-ux-pro-max-cli",
+      "reason": "全站热榜高星项目，今日新增611星，AI 辅助设计赛道热度持续攀升",
       "topics": [
-        "ai",
-        "copilot",
-        "development",
-        "engineering",
-        "prd",
-        "spec"
+        "ai-skills",
+        "antigravity",
+        "claude",
+        "claude-code",
+        "codex",
+        "command-line"
       ],
       "sources": [
         "trending"
       ]
     },
     {
-      "full_name": "jingyaogong/minimind",
-      "html_url": "https://github.com/jingyaogong/minimind",
-      "track_id": "ai-agent",
-      "track_name": "AI 应用与多模态",
-      "language": "Python",
-      "stars": 75435,
-      "stars_today": 513,
-      "forks": 10004,
-      "score": 40.15,
+      "full_name": "AhmadHassan-BTed/AhSilence",
+      "html_url": "https://github.com/AhmadHassan-BTed/AhSilence",
+      "track_id": "nvh-signal",
+      "track_name": "NVH 试验与信号处理",
+      "language": "Kotlin",
+      "stars": 4910,
+      "stars_today": 0,
+      "forks": 17,
+      "score": 37.94,
       "summary_mode": "ai",
-      "one_liner": "从零训练64M超小语言模型，2小时3块钱即可复现完整LLM链路。",
+      "one_liner": "开源安卓主动降噪引擎，实时分析环境低频嗡鸣并发出反相声波抵消。",
       "highlights": [
-        "核心算法纯PyTorch原生实现，不依赖transformers等高层封装",
-        "覆盖预训练、SFT、LoRA、DPO、PPO/GRPO、Tool Use、Agentic RL全流程",
-        "主线结构对齐Qwen3生态，兼容llama.cpp、vllm、ollama等推理引擎"
+        "自研Cooley-Tukey Radix-2 FFT实时识别主频噪声",
+        "零分配GC-free热循环，避免掉帧与系统限流",
+        "前台服务常驻，锁屏仍持续降噪"
       ],
-      "use_cases": "想深入理解LLM底层原理、亲手训练小模型的开发者与学习者。",
-      "quick_start": "git clone https://github.com/jingyaogong/minimind",
-      "reason": "今日新增513星，是低门槛复现大模型全链路的高热度教学型项目。",
+      "use_cases": "适合受空调、电器低频嗡鸣困扰的安卓用户及DSP学习者",
+      "quick_start": "git clone https://github.com/ahmadhassan-bted/ahsilence.git && ./gradlew clean assembleDebug",
+      "reason": "把复杂DSP降噪做成可运行的安卓开源应用，架构清晰值得学习。",
       "topics": [
-        "artificial-intelligence",
-        "large-language-model"
-      ],
-      "sources": [
-        "trending"
-      ]
-    },
-    {
-      "full_name": "appwrite/appwrite",
-      "html_url": "https://github.com/appwrite/appwrite",
-      "track_id": "ai-agent",
-      "track_name": "AI 应用与多模态",
-      "language": "TypeScript",
-      "stars": 58833,
-      "stars_today": 59,
-      "forks": 5923,
-      "score": 38.99,
-      "summary_mode": "ai",
-      "one_liner": "开源一体化云后端，为开发者和AI代理提供认证、数据库、存储、函数等全套服务。",
-      "highlights": [
-        "内置MCP服务器，Cursor、Claude Code等编码代理可直接操作在线项目",
-        "模块化产品统一平台，从原型到生产无需切换工具",
-        "支持Docker一键自托管，也可使用托管云服务"
-      ],
-      "use_cases": "需要快速搭建后端全栈的开发者，以及希望让AI代理直接管理项目资源的团队。",
-      "quick_start": "docker run -it --rm --publish 127.0.0.1:20080:20080 --volume /var/run/docker.sock:/var/run/docker.sock --volume \"$(pwd)\"/appwrite:/usr/src/code/appwrite:rw --entrypoint=\"install\" appwrite/appwrite:2.7.2",
-      "reason": "Agent-first架构紧跟AI开发趋势，5.8万星验证成熟度，今日仍有活跃更新。",
-      "topics": [
+        "acoustics",
+        "active-noise-cancellation",
         "android",
-        "appwrite",
-        "backend",
-        "backend-as-a-service",
-        "docker",
-        "firebase"
+        "audio-processing",
+        "clean-architecture",
+        "digital-signal-processing"
       ],
       "sources": [
-        "trending"
+        "search:nvh-signal"
       ]
     },
     {
-      "full_name": "colbymchenry/codegraph",
-      "html_url": "https://github.com/colbymchenry/codegraph",
-      "track_id": "ai-agent",
-      "track_name": "AI 应用与多模态",
-      "language": "TypeScript",
-      "stars": 79525,
-      "stars_today": 83,
-      "forks": 5317,
-      "score": 37.1,
-      "summary_mode": "ai",
-      "one_liner": "为 AI 编程助手提供预索引代码知识图谱，自动同步变更，减少 token 与工具调用。",
-      "highlights": [
-        "Rust 内核驱动，号称最快的完整代码图谱，100% 本地运行",
-        "代码变更自动同步索引，为 Agent 提供精准上下文",
-        "兼容 Claude Code、Cursor、Codex、Gemini 等十余种 Agent"
-      ],
-      "use_cases": "使用 AI 编程助手进行大型代码库开发、需要降低 token 消耗的团队与个人开发者",
-      "quick_start": "curl -fsSL https://raw.githubusercontent.com/colbymchenry/codegraph/main/install.sh | sh",
-      "reason": "近 8 万 Star 且今日仍增长，解决 AI 编码 Agent 上下文冗余的核心痛点。",
-      "topics": [],
-      "sources": [
-        "trending"
-      ]
-    },
-    {
-      "full_name": "Tracer-Cloud/opensre",
-      "html_url": "https://github.com/Tracer-Cloud/opensre",
-      "track_id": "ai-agent",
-      "track_name": "AI 应用与多模态",
+      "full_name": "pyvista/scikit-gmsh",
+      "html_url": "https://github.com/pyvista/scikit-gmsh",
+      "track_id": "cae-fem",
+      "track_name": "CAE 仿真与物理 AI",
       "language": "Python",
-      "stars": 18111,
-      "stars_today": 365,
-      "forks": 2445,
-      "score": 37.09,
+      "stars": 82,
+      "stars_today": 0,
+      "forks": 6,
+      "score": 36.16,
       "summary_mode": "ai",
-      "one_liner": "开源CLI智能体，自动排查CI/CD失败原因并推送修复建议供审查。",
+      "one_liner": "为 Gmsh 提供面向对象的 Python 接口，简化 3D 有限元网格生成。",
       "highlights": [
-        "读取失败运行日志，追踪根因并生成可审查的修复补丁",
-        "区分CI环境故障与代码缺陷，避免无效重跑",
-        "自托管部署，支持接入自有模型，数据不出内网"
+        "类 scipy.spatial.Delaunay 的直观对象化 API",
+        "无缝集成 Scientific Python 生态（PyVista 等）",
+        "基于成熟 Gmsh 内核生成高质量 3D 有限元网格"
       ],
-      "use_cases": "适合DevOps/SRE团队及频繁被红色构建困扰的工程组织",
-      "quick_start": "curl -fsSL https://install.opensre.com | bash -s -- -gh && opensre",
-      "reason": "今日新增365星，直击AI写码后CI维护痛点，开源可自托管。",
+      "use_cases": "需要 Python 快速构建有限元网格的 CAE 工程师与科研人员",
+      "quick_start": "pip install scikit-gmsh",
+      "reason": "降低 Gmsh 使用门槛，让 Python 仿真前处理更简洁高效。",
       "topics": [
-        "alerting",
-        "ci-cd",
-        "cli",
-        "datadog",
-        "devops",
-        "gitlab-ci"
+        "3d",
+        "engineering",
+        "fem",
+        "finite-element-analysis",
+        "gmsh",
+        "hacktoberfest"
       ],
       "sources": [
-        "trending"
+        "search:cae-fem"
       ]
     }
   ]
