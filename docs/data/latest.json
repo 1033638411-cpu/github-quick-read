@@ -1,325 +1,315 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T01:55:02.587025+00:00",
-  "total_candidates": 160,
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T01:44:31.752767+00:00",
+  "total_candidates": 157,
   "ai_enabled": true,
   "items": [
     {
-      "full_name": "stablyai/orca",
-      "html_url": "https://github.com/stablyai/orca",
+      "full_name": "unslothai/unsloth",
+      "html_url": "https://github.com/unslothai/unsloth",
       "track_id": "ai-agent",
       "track_name": "AI 应用与多模态",
-      "language": "TypeScript",
-      "stars": 156549,
-      "stars_today": 2327,
-      "forks": 10059,
-      "score": 66.32,
+      "language": "Python",
+      "stars": 81235,
+      "stars_today": 181,
+      "forks": 7679,
+      "score": 57.45,
       "summary_mode": "ai",
-      "one_liner": "开源智能体IDE，用你自己的Claude Code/Codex订阅批量运行机器人并远程调度。",
+      "one_liner": "本地桌面应用，一站式运行与微调大语言模型和扩散模型。",
       "highlights": [
-        "协调器智能体自动拆分任务，并行启动多个工作智能体",
-        "Chat与终端双向切换，对话上下文不丢失",
-        "桌面/移动/SSH/云VM多端运行，笔记本休眠任务不停"
+        "微调速度提升2倍、显存占用降低70%且不损失精度",
+        "支持LoRA、QLoRA、全参微调、RL、GRPO、DPO等完整训练方式",
+        "跨平台支持NVIDIA、AMD、Intel、CPU及Vulkan后端"
       ],
-      "use_cases": "适合已订阅Claude Code或Codex、想批量自动化修bug与提PR的开发者",
-      "quick_start": "",
-      "reason": "今日新增2327星，把多智能体编排与移动端接管做成了开箱即用的IDE",
+      "use_cases": "想在本地私有环境运行或微调LLM、扩散模型的开发者与研究者。",
+      "quick_start": "curl -fsSL https://unsloth.ai/install.sh | sh",
+      "reason": "今日新增181星，桌面版降低本地训练门槛，生态覆盖主流新模型。",
       "topics": [
-        "agent-ide",
-        "ai-agents",
-        "automation",
-        "bot",
-        "claude-code",
-        "codex"
+        "agent",
+        "ai",
+        "chatgpt",
+        "deepseek",
+        "fine-tuning",
+        "gemma"
       ],
       "sources": [
-        "search:ai-agent",
+        "search:devtools-indie",
         "trending"
       ]
     },
     {
-      "full_name": "browser-use/browser-use",
-      "html_url": "https://github.com/browser-use/browser-use",
+      "full_name": "langchain-ai/langchain",
+      "html_url": "https://github.com/langchain-ai/langchain",
       "track_id": "ai-agent",
       "track_name": "AI 应用与多模态",
       "language": "Python",
-      "stars": 122761,
+      "stars": 150437,
       "stars_today": 0,
-      "forks": 13755,
-      "score": 57.8,
+      "forks": 25236,
+      "score": 57.12,
       "summary_mode": "ai",
-      "one_liner": "开源浏览器智能体，让大模型在真实浏览器中自动完成网页任务",
+      "one_liner": "用统一接口串联模型、工具与数据源，快速构建 LLM 智能体应用。",
       "highlights": [
-        "模型通过持久 REPL 写 Python 代码，经 CDP 直接操控 Chrome",
-        "兼容任意 LLM，可本地运行或接入云端浏览器",
-        "MIT 开源，支持验证码、代理与隐身等真实场景能力"
+        "模型可互换的标准化抽象，避免被单一厂商锁定",
+        "海量第三方集成，覆盖模型、向量库、检索与工具",
+        "模块化组件架构，从原型到生产平滑扩展"
       ],
-      "use_cases": "适合需要网页自动化的开发者、AI Agent 研究者及爬虫与流程自动化团队",
-      "quick_start": "pip install browser-use",
-      "reason": "12 万星的开源浏览器 Agent 基础设施，架构简洁且生态成熟",
+      "use_cases": "适合需要快速搭建并迭代 AI 智能体与 LLM 应用的 Python 开发者",
+      "quick_start": "uv add langchain",
+      "reason": "15 万星生态成熟，是当前智能体工程的事实标准入口",
       "topics": [
+        "agents",
+        "ai",
         "ai-agents",
-        "ai-tools",
-        "browser-agent",
-        "browser-automation",
-        "browser-use",
-        "cdp"
+        "anthropic",
+        "chatgpt",
+        "deepagents"
       ],
       "sources": [
         "search:ai-agent"
       ]
     },
     {
-      "full_name": "Mintplex-Labs/anything-llm",
-      "html_url": "https://github.com/Mintplex-Labs/anything-llm",
+      "full_name": "deepseek-ai/deepseek-harness",
+      "html_url": "https://github.com/deepseek-ai/deepseek-harness",
       "track_id": "ai-agent",
       "track_name": "AI 应用与多模态",
-      "language": "JavaScript",
-      "stars": 68917,
+      "language": "TypeScript",
+      "stars": 291289,
       "stars_today": 0,
-      "forks": 7813,
-      "score": 57.45,
+      "forks": 36559,
+      "score": 52.08,
       "summary_mode": "ai",
-      "one_liner": "本地优先的一体化 AI 应用，让你私有化部署 ChatGPT，与文档对话并运行 AI Agent。",
+      "one_liner": "DeepSeek 开源智能体运行框架，用一切皆插件的架构统一编排 AI Agent。",
       "highlights": [
-        "内置本地 LLM 引擎，支持 CPU/GPU 零配置运行",
-        "智能技能选择，工具无限扩展且 token 消耗降低 80%",
-        "支持多用户、MCP 兼容与无代码 Agent 构建器"
+        "一切皆插件，基于 Cordis 实现时空可组合的编程范式",
+        "一条 npx 命令即可启动本地 Web UI 智能体工作台",
+        "插件生态开放，用 dsh-plugin 话题即可发现和发布扩展"
       ],
-      "use_cases": "适合注重数据隐私、需私有化部署文档问答与 AI Agent 的个人、团队和企业。",
-      "quick_start": "docker pull mintplexlabs/anythingllm && docker run -p 3001:3001 mintplexlabs/anythingllm",
-      "reason": "近 7 万星且持续迭代，本地私有 AI 工作台正成为企业替代云端方案的热门选择。",
+      "use_cases": "适合构建、调试和扩展 AI Agent 的开发者与研究者。",
+      "quick_start": "npx @deepseek-ai/dsh web",
+      "reason": "DeepSeek 官方开源的 Agent 框架，插件化架构新颖，生态刚起步值得抢先关注。",
       "topics": [
-        "agent-computer",
-        "agent-harness",
-        "agent-orchestration",
-        "agentic-ai",
-        "agentic-workflow",
-        "ai-agents"
+        "ai-agents",
+        "cordis",
+        "dsh",
+        "dsh-plugin"
       ],
       "sources": [
-        "search:devtools-indie"
+        "search:ai-agent"
       ]
     },
     {
-      "full_name": "storytold/lightcraft",
-      "html_url": "https://github.com/storytold/lightcraft",
-      "track_id": "photography-imaging",
-      "track_name": "摄影后期与影像 AI",
-      "language": "Rust",
-      "stars": 16712,
-      "stars_today": 0,
-      "forks": 6275,
-      "score": 45.16,
-      "summary_mode": "ai",
-      "one_liner": "纯 Rust 编写的开源非破坏性 RAW 照片库与后期编辑器，跨平台且支持 AI 代理驱动。",
-      "highlights": [
-        "场景参考、宽色域、32 位浮点渲染管线，高光柔和过渡",
-        "纯 Rust 实现，原生支持 macOS/Windows/Linux 及 WebAssembly",
-        "内置 MCP 服务器，可被 AI 代理端到端操控"
-      ],
-      "use_cases": "适合追求隐私与本地处理的摄影师、RAW 后期用户及 AI 影像自动化开发者。",
-      "quick_start": "",
-      "reason": "1.6 万星纯 Rust 影像项目，跨平台加 MCP 代理集成，代表开源摄影后期新方向。",
-      "topics": [
-        "art",
-        "photography",
-        "raw",
-        "raw-editor",
-        "raw-processing",
-        "rust"
-      ],
-      "sources": [
-        "search:photography-imaging"
-      ]
-    },
-    {
-      "full_name": "siyuan-note/siyuan",
-      "html_url": "https://github.com/siyuan-note/siyuan",
+      "full_name": "TriliumNext/Trilium",
+      "html_url": "https://github.com/TriliumNext/Trilium",
       "track_id": "devtools-indie",
       "track_name": "效率工具 & 自动化",
       "language": "TypeScript",
-      "stars": 47531,
+      "stars": 39308,
       "stars_today": 0,
-      "forks": 3152,
-      "score": 44.4,
+      "forks": 2665,
+      "score": 40.32,
       "summary_mode": "ai",
-      "one_liner": "开源隐私优先的自托管知识库，支持块级引用与AI智能体协作。",
+      "one_liner": "开源跨平台层级笔记应用，专注构建大型个人知识库。",
       "highlights": [
-        "块级引用与双向链接，Markdown所见即所得编辑",
-        "本地优先、自托管，数据完全由用户掌控",
-        "内置AI写作问答与MCP，支持智能体协作"
+        "笔记可任意深层级组织，单条笔记支持多处克隆引用",
+        "内置代码、Markdown、表格、Mermaid、Excalidraw画布等多种笔记类型",
+        "集合视图支持日历、表格、看板、地图等展示方式"
       ],
-      "use_cases": "适合注重隐私的知识工作者、开发者及需要自托管笔记的个人或团队。",
-      "quick_start": "docker run -d -v workspace_dir_host:workspace_dir_container -p 6806:6806 b3log/siyuan --workspace=workspace_dir_container",
-      "reason": "本地优先加AI智能体协作，契合当下隐私与自动化双重需求。",
+      "use_cases": "适合需要长期积累、结构化整理大量笔记的知识工作者与自建知识库用户",
+      "quick_start": "docker run -d -p 8080:8080 triliumnext/trilium",
+      "reason": "近4万星的开源本地优先知识库，功能全面且支持Docker自托管",
       "topics": [
-        "agentic-ai",
-        "ai-agent",
+        "electron",
+        "electron-app",
         "knowledge-base",
-        "local-first",
-        "markdown",
-        "mcp"
+        "knowledge-graph",
+        "knowledge-management",
+        "knowledge-management-graph"
       ],
       "sources": [
         "search:devtools-indie"
       ]
     },
     {
-      "full_name": "jmrplens/phonometry",
-      "html_url": "https://github.com/jmrplens/phonometry",
-      "track_id": "nvh-signal",
-      "track_name": "NVH 试验与信号处理",
-      "language": "Python",
-      "stars": 136,
-      "stars_today": 0,
-      "forks": 26,
-      "score": 40.27,
-      "summary_mode": "ai",
-      "one_liner": "Python 声学测量库，按 IEC/ANSI 标准实现滤波、计权与声级计量",
-      "highlights": [
-        "1899 项一致性校验，覆盖 111 个领域，CI 每次 PR 自动重跑",
-        "倍频程滤波器达 IEC 61260-1 Class 1，计权与声级达 IEC 61672-1 Class 1",
-        "覆盖建筑、环境、心理、水声、航空噪声及 2D FDTD 波模拟"
-      ],
-      "use_cases": "适合 NVH 工程师、声学研究者及需标准合规声学计算的 Python 开发者",
-      "quick_start": "pip install phonometry",
-      "reason": "标准逐条实现且可验证，替代零散脚本，是少见的合规声学工具箱",
-      "topics": [
-        "acoustics",
-        "aircraft-noise",
-        "building-acoustics",
-        "dsp",
-        "environmental-noise",
-        "filter-bank"
-      ],
-      "sources": [
-        "search:nvh-signal"
-      ]
-    },
-    {
-      "full_name": "photoview/photoview",
-      "html_url": "https://github.com/photoview/photoview",
+      "full_name": "wiltodelta/remove-ai-watermarks",
+      "html_url": "https://github.com/wiltodelta/remove-ai-watermarks",
       "track_id": "photography-imaging",
       "track_name": "摄影后期与影像 AI",
-      "language": "Go",
-      "stars": 6575,
+      "language": "Python",
+      "stars": 6655,
       "stars_today": 0,
-      "forks": 501,
-      "score": 38.77,
+      "forks": 617,
+      "score": 38.1,
       "summary_mode": "ai",
-      "one_liner": "为自托管服务器打造的照片画廊，按文件系统目录组织并快速浏览海量高清照片。",
+      "one_liner": "本地清除图像、视频、音频中可见与不可见的 AI 水印及来源元数据。",
       "highlights": [
-        "扫描本地目录自动生成缩略图，浏览极速",
-        "目录即相册，与文件系统结构完全一致",
-        "支持多用户路径隔离与相册/单图公开分享"
+        "覆盖可见标识、SynthID 等隐形水印与 C2PA/EXIF 元数据",
+        "支持图像、视频、音频、文本多模态，含批量与目录处理",
+        "提供 Python 库、CLI 与 Agent Skill，可接入 Claude Code 等"
       ],
-      "use_cases": "拥有 NAS 或自建服务器的摄影师，需要私有化照片管理与分享。",
-      "quick_start": "docker compose up -d",
-      "reason": "6.5k 星的自托管相册方案，Docker 一键部署，适合替代云相册保护隐私。",
+      "use_cases": "适合处理自己生成的 AI 影像、需去除来源标记的创作者与研究者。",
+      "quick_start": "uv tool install \"remove-ai-watermarks[visible]\"",
+      "reason": "Stars 超 6600，多模态水印清除工具链完整，且已支持 Agent 集成。",
       "topics": [
-        "docker",
-        "exif",
-        "gallery",
-        "hacktoberfest",
-        "nas",
-        "photo"
+        "agent-skill",
+        "ai-watermark",
+        "audio-watermarking",
+        "c2pa",
+        "cli",
+        "comfyui"
       ],
       "sources": [
         "search:photography-imaging"
       ]
     },
     {
-      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "full_name": "Alishahryar1/free-claude-code",
+      "html_url": "https://github.com/Alishahryar1/free-claude-code",
       "track_id": "trending-general",
       "track_name": "全站热榜",
       "language": "Python",
-      "stars": 158792,
-      "stars_today": 611,
-      "forks": 16723,
-      "score": 37.95,
+      "stars": 77317,
+      "stars_today": 397,
+      "forks": 12097,
+      "score": 35.95,
       "summary_mode": "ai",
-      "one_liner": "为 AI 编程助手提供专业 UI/UX 设计智能，一键生成完整设计系统。",
+      "one_liner": "让 Claude Code 等 12 种编程工具免费接入 61 家模型提供商，月省 13 亿+ token。",
       "highlights": [
-        "内置194条推理规则与80种可检索 UI 风格",
-        "AI 驱动的设计系统生成器，秒级输出定制方案",
-        "支持多平台多框架，覆盖 Claude、Cursor 等主流 AI 工具"
+        "统一路由 12 种 harness 到 61 家提供商，保留原生流式与工具调用",
+        "支持 Anthropic/OpenAI/Gemini 四种 API，终端、IDE、手机、浏览器全端可用",
+        "自动重试、限流、并发控制与模型/密钥故障转移，RTK 降 token 达 90%"
       ],
-      "use_cases": "适合用 AI 写前端、需要快速产出专业级界面设计的开发者与团队",
-      "quick_start": "npx ui-ux-pro-max-cli",
-      "reason": "全站热榜高星项目，今日新增611星，AI 辅助设计赛道热度持续攀升",
+      "use_cases": "想低成本用 Claude Code、Codex 等 AI 编程工具的个人开发者与团队",
+      "quick_start": "curl -fsSL \"https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/scripts/install.sh\" | sh",
+      "reason": "今日热榜新增 397 星，免费额度加多端多模型路由，直击 AI 编程成本痛点。",
+      "topics": [],
+      "sources": [
+        "trending"
+      ]
+    },
+    {
+      "full_name": "bitcoin/bitcoin",
+      "html_url": "https://github.com/bitcoin/bitcoin",
+      "track_id": "trending-general",
+      "track_name": "全站热榜",
+      "language": "C++",
+      "stars": 91321,
+      "stars_today": 307,
+      "forks": 39662,
+      "score": 35.8,
+      "summary_mode": "ai",
+      "one_liner": "比特币官方全节点实现，连接P2P网络下载并完整验证区块与交易。",
+      "highlights": [
+        "完整验证区块链与交易，内置钱包和可选图形界面",
+        "C++实现，覆盖P2P网络、密码学与共识核心逻辑",
+        "CI跨Windows/Linux/macOS测试，安全关键项目严格评审"
+      ],
+      "use_cases": "适合运行比特币全节点、验证交易及研究比特币协议核心实现的开发者。",
+      "quick_start": "",
+      "reason": "比特币核心参考实现，今日热榜显示社区对其安全与共识演进持续高度关注。",
       "topics": [
-        "ai-skills",
-        "antigravity",
-        "claude",
-        "claude-code",
-        "codex",
-        "command-line"
+        "bitcoin",
+        "c-plus-plus",
+        "cryptocurrency",
+        "cryptography",
+        "p2p"
       ],
       "sources": [
         "trending"
       ]
     },
     {
-      "full_name": "AhmadHassan-BTed/AhSilence",
-      "html_url": "https://github.com/AhmadHassan-BTed/AhSilence",
-      "track_id": "nvh-signal",
-      "track_name": "NVH 试验与信号处理",
-      "language": "Kotlin",
-      "stars": 4910,
+      "full_name": "photoprism/photoprism",
+      "html_url": "https://github.com/photoprism/photoprism",
+      "track_id": "photography-imaging",
+      "track_name": "摄影后期与影像 AI",
+      "language": "Go",
+      "stars": 40514,
       "stars_today": 0,
-      "forks": 17,
-      "score": 37.94,
+      "forks": 2351,
+      "score": 35.14,
       "summary_mode": "ai",
-      "one_liner": "开源安卓主动降噪引擎，实时分析环境低频嗡鸣并发出反相声波抵消。",
+      "one_liner": "自托管 AI 相册，隐私优先地浏览、整理和分享照片视频。",
       "highlights": [
-        "自研Cooley-Tukey Radix-2 FFT实时识别主频噪声",
-        "零分配GC-free热循环，避免掉帧与系统限流",
-        "前台服务常驻，锁屏仍持续降噪"
+        "AI 自动打标签、识别人脸并按内容与地点分类",
+        "支持 RAW、Live Photo 及多格式视频，PWA 跨端体验",
+        "Exif/XMP 元数据合并，WebDAV 直连本地文件管理"
       ],
-      "use_cases": "适合受空调、电器低频嗡鸣困扰的安卓用户及DSP学习者",
-      "quick_start": "git clone https://github.com/ahmadhassan-bted/ahsilence.git && ./gradlew clean assembleDebug",
-      "reason": "把复杂DSP降噪做成可运行的安卓开源应用，架构清晰值得学习。",
+      "use_cases": "重视隐私、想自建私有云相册的个人与家庭用户",
+      "quick_start": "docker run -d -p 2342:2342 photoprism/photoprism",
+      "reason": "4 万星隐私优先相册，Docker 一键自托管替代谷歌相册",
       "topics": [
-        "acoustics",
-        "active-noise-cancellation",
-        "android",
-        "audio-processing",
-        "clean-architecture",
-        "digital-signal-processing"
+        "ai",
+        "golang",
+        "google-photos",
+        "machine-learning",
+        "photography",
+        "private-cloud"
       ],
       "sources": [
-        "search:nvh-signal"
+        "search:photography-imaging"
       ]
     },
     {
-      "full_name": "pyvista/scikit-gmsh",
-      "html_url": "https://github.com/pyvista/scikit-gmsh",
+      "full_name": "mfem/mfem",
+      "html_url": "https://github.com/mfem/mfem",
       "track_id": "cae-fem",
       "track_name": "CAE 仿真与物理 AI",
-      "language": "Python",
-      "stars": 82,
+      "language": "C++",
+      "stars": 2315,
       "stars_today": 0,
-      "forks": 6,
-      "score": 36.16,
+      "forks": 675,
+      "score": 34.91,
       "summary_mode": "ai",
-      "one_liner": "为 Gmsh 提供面向对象的 Python 接口，简化 3D 有限元网格生成。",
+      "one_liner": "轻量可扩展的 C++ 有限元库，从笔记本到超算都能跑高性能 FEM。",
       "highlights": [
-        "类 scipy.spatial.Delaunay 的直观对象化 API",
-        "无缝集成 Scientific Python 生态（PyVista 等）",
-        "基于成熟 Gmsh 内核生成高质量 3D 有限元网格"
+        "支持任意高阶 H1/L2/H(div)/H(curl)/NURBS 单元与 AMR 自适应网格",
+        "MPI 并行 + GPU 加速（CUDA/HIP/RAJA/OCCA/OpenMP），可对接 hypre/PETSc",
+        "兼具原型开发与生产级求解，内置 Krylov、Newton、特征值与时间积分器"
       ],
-      "use_cases": "需要 Python 快速构建有限元网格的 CAE 工程师与科研人员",
-      "quick_start": "pip install scikit-gmsh",
-      "reason": "降低 Gmsh 使用门槛，让 Python 仿真前处理更简洁高效。",
+      "use_cases": "适合做有限元算法研究、CAE 求解器开发及 HPC 大规模仿真的科研与工程团队。",
+      "quick_start": "make config && make -j",
+      "reason": "LLNL 出品的成熟开源 FEM 基座，是构建物理 AI 与 CAE 求解器的高性能底层选择。",
       "topics": [
-        "3d",
-        "engineering",
+        "amr",
+        "computational-science",
         "fem",
-        "finite-element-analysis",
-        "gmsh",
-        "hacktoberfest"
+        "finite-elements",
+        "high-order",
+        "high-performance-computing"
+      ],
+      "sources": [
+        "search:cae-fem"
+      ]
+    },
+    {
+      "full_name": "dealii/dealii",
+      "html_url": "https://github.com/dealii/dealii",
+      "track_id": "cae-fem",
+      "track_name": "CAE 仿真与物理 AI",
+      "language": "C++",
+      "stars": 1767,
+      "stars_today": 0,
+      "forks": 877,
+      "score": 34.21,
+      "summary_mode": "ai",
+      "one_liner": "用自适应有限元求解偏微分方程的现代C++高性能库",
+      "highlights": [
+        "自适应网格与hp有限元，支持复杂几何与高阶精度",
+        "MPI并行+Kokkos后端，可扩展至超算大规模仿真",
+        "完整教程体系与回归/性能测试，工程化程度高"
+      ],
+      "use_cases": "做CAE仿真、科学计算与HPC有限元研发的C++团队和研究者",
+      "quick_start": "docker run --rm -t -i dealii/dealii:master-focal",
+      "reason": "成熟开源FEM框架，是构建物理AI与仿真求解器的可靠底座",
+      "topics": [
+        "c-plus-plus",
+        "fem",
+        "finite-elements",
+        "hpc",
+        "kokkos",
+        "parallel-computing"
       ],
       "sources": [
         "search:cae-fem"
