@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T01:49:59.856355+00:00",
+  "total_candidates": 154,
+  "ai_enabled": true,
+  "items": [
+    {
+      "full_name": "tinyhumansai/openhuman",
+      "html_url": "https://github.com/tinyhumansai/openhuman",
+      "track_id": "ai-agent",
+      "track_name": "AI 应用与多模态",
+      "language": "Rust",
+      "stars": 43047,
+      "stars_today": 0,
+      "forks": 4244,
+      "score": 50.7,
+      "summary_mode": "ai",
+      "one_liner": "开源智能体框架，用Rust实现，10美元VPS可跑500+个Agent。",
+      "highlights": [
+        "Rust编写，冷启动仅0.1秒，编码任务约20秒完成",
+        "Token用量比常见方案少2.6倍，成本最低",
+        "单机可承载500+智能体，适合大规模Agent集群"
+      ],
+      "use_cases": "需要低成本大规模部署AI Agent的开发者与自托管用户",
+      "quick_start": "curl -fsSL https://raw.githubusercontent.com/tinyhumansai/openhuman/main/scripts/install.sh | bash",
+      "reason": "曾连续九天登顶GitHub趋势榜，性能与成本优势经公开基准验证。",
+      "topics": [
+        "agent-orchestration",
+        "ai-agents",
+        "ai-assistant",
+        "desktop",
+        "llm",
+        "local-first"
+      ],
+      "sources": [
+        "search:devtools-indie"
+      ]
+    },
+    {
+      "full_name": "garrytan/gstack",
+      "html_url": "https://github.com/garrytan/gstack",
+      "track_id": "ai-agent",
+      "track_name": "AI 应用与多模态",
+      "language": "TypeScript",
+      "stars": 142717,
+      "stars_today": 0,
+      "forks": 21247,
+      "score": 47.44,
+      "summary_mode": "ai",
+      "one_liner": "为AI编码代理提供可信任的代码审查、QA和破坏性命令防护，让代理写的代码能安全上线。",
+      "highlights": [
+        "审查面板捕获78.9%植入bug，远超单次普通审查的42.2%",
+        "破坏性命令防护拦截98.1%危险操作，误报率仅0.39%",
+        "以斜杠命令模拟小团队：评审、QA、发布工程师分工协作"
+      ],
+      "use_cases": "使用Claude Code等编码代理、需要可靠审查与上线保障的开发者",
+      "quick_start": "git clone --single-branch --depth 1 https://github.com/garrytan/gstack.git ~/.claude/skills/gstack && cd ~/.claude/skill",
+      "reason": "YC总裁日常使用，公开自测数据并淘汰无效技能，可信度高",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "code-review",
+        "codex"
+      ],
+      "sources": [
+        "search:ai-agent"
+      ]
+    },
+    {
+      "full_name": "Leonxlnx/taste-skill",
+      "html_url": "https://github.com/Leonxlnx/taste-skill",
+      "track_id": "ai-agent",
+      "track_name": "AI 应用与多模态",
+      "language": "JavaScript",
+      "stars": 126429,
+      "stars_today": 0,
+      "forks": 8583,
+      "score": 45.01,
+      "summary_mode": "ai",
+      "one_liner": "让编码 Agent 具备设计品味，产出专业级网站而非通用 AI 页面。",
+      "highlights": [
+        "内置艺术方向、参考图与真实浏览器检查，强制统一设计系统",
+        "用真实照片、品牌图标和产品 UI 替代占位素材，杜绝 AI 味",
+        "按页面类型约束动效与着色器，避免滥用特效"
+      ],
+      "use_cases": "使用 Claude Code、Cursor 等 Agent 构建前端页面的开发者与设计工程师",
+      "quick_start": "npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\"",
+      "reason": "12.6 万星，直击 AI 生成页面千篇一律的痛点，让 Agent 输出可直接交付的网站。",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "anti-slop",
+        "claude-code",
+        "codex",
+        "cursor"
+      ],
+      "sources": [
+        "search:ai-agent"
+      ]
+    },
+    {
+      "full_name": "coollabsio/coolify",
+      "html_url": "https://github.com/coollabsio/coolify",
+      "track_id": "devtools-indie",
+      "track_name": "效率工具 & 自动化",
+      "language": "PHP",
+      "stars": 67956,
+      "stars_today": 0,
+      "forks": 6250,
+      "score": 39.4,
+      "summary_mode": "ai",
+      "one_liner": "开源可自托管的 PaaS，让你在自己的服务器上一键部署应用、数据库和服务。",
+      "highlights": [
+        "支持任意技术栈与 360+ 一键服务，自动 HTTPS 与域名管理",
+        "通过 SSH 管理无限服务器，实时监控、日志与 Web 终端",
+        "配置留在自有服务器，停止使用后资源仍可独立运行管理"
+      ],
+      "use_cases": "想摆脱 Vercel/Heroku 锁定、用自有 VPS 部署全栈应用的开发者与小团队",
+      "quick_start": "curl -fsSL https://cdn.coollabs.io/coolify/install.sh | bash",
+      "reason": "近 6.8 万星的自托管 PaaS 标杆，完全免费无付费墙，替代云平台首选。",
+      "topics": [
+        "coolify",
+        "databases",
+        "deployment",
+        "docker",
+        "docker-compose",
+        "inertiajs"
+      ],
+      "sources": [
+        "search:devtools-indie"
+      ]
+    },
+    {
+      "full_name": "openclaw/openclaw",
+      "html_url": "https://github.com/openclaw/openclaw",
+      "track_id": "trending-general",
+      "track_name": "全站热榜",
+      "language": "TypeScript",
+      "stars": 395745,
+      "stars_today": 103,
+      "forks": 83101,
+      "score": 36.46,
+      "summary_mode": "ai",
+      "one_liner": "开源个人 AI 助手，运行在你自己的设备上，并接入你常用的聊天软件。",
+      "highlights": [
+        "状态、记忆与凭证全部保存在本地硬件，模型可插拔替换",
+        "一个 Gateway 同时支持单人与多人共享，覆盖 20+ 聊天渠道",
+        "可信网关与不可信执行分离，策略由代码强制执行"
+      ],
+      "use_cases": "注重数据主权、希望在自己设备上使用 AI 助手的个人与团队",
+      "quick_start": "curl -fsSL https://openclaw.ai/install.sh | bash",
+      "reason": "近 40 万星标且今日仍增长，主打本地数据主权与全渠道接入。",
+      "topics": [
+        "ai",
+        "assistant",
+        "crustacean",
+        "molty",
+        "openclaw",
+        "own-your-data"
+      ],
+      "sources": [
+        "trending"
+      ]
+    },
+    {
+      "full_name": "thesysdev/openui",
+      "html_url": "https://github.com/thesysdev/openui",
+      "track_id": "trending-general",
+      "track_name": "全站热榜",
+      "language": "TypeScript",
+      "stars": 19368,
+      "stars_today": 1056,
+      "forks": 1428,
+      "score": 35.24,
+      "summary_mode": "ai",
+      "one_liner": "让大模型直接生成可流式渲染的结构化UI，而非纯文本回复",
+      "highlights": [
+        "自研OpenUI Lang比JSON省67% token，专为流式输出设计",
+        "框架无关核心，官方支持React/Vue/Svelte/Angular运行时",
+        "从组件库自动生成提示词，模型只能生成允许的组件"
+      ],
+      "use_cases": "构建AI助手、Copilot及生成式UI产品的全栈开发者",
+      "quick_start": "npx @openuidev/cli@latest create --name genui-chat-app",
+      "reason": "生成式UI渐成AI应用标配，它提供开放标准与多框架落地能力",
+      "topics": [
+        "ag-ui",
+        "agent",
+        "agents",
+        "ai",
+        "generative-ui",
+        "javascript"
+      ],
+      "sources": [
+        "trending"
+      ]
+    },
+    {
+      "full_name": "sambecker/exif-photo-blog",
+      "html_url": "https://github.com/sambecker/exif-photo-blog",
+      "track_id": "photography-imaging",
+      "track_name": "摄影后期与影像 AI",
+      "language": "TypeScript",
+      "stars": 1728,
+      "stars_today": 0,
+      "forks": 384,
+      "score": 34.0,
+      "summary_mode": "ai",
+      "one_liner": "一个自动提取并展示相机EXIF参数的开源摄影博客模板，基于Next.js。",
+      "highlights": [
+        "上传照片自动解析光圈、快门、ISO等EXIF信息",
+        "内置认证、标签分类、无限滚动与明暗主题",
+        "AI生成图片描述，支持富士胶片模拟与奥林巴斯色彩配方"
+      ],
+      "use_cases": "适合摄影师、摄影爱好者快速搭建带专业参数展示的个人作品集博客。",
+      "quick_start": "pnpm i && vercel dev",
+      "reason": "一键部署即可拥有专业摄影博客，EXIF展示与胶片配方支持在开源方案中少见。",
+      "topics": [
+        "ai",
+        "approuter",
+        "blob-storage",
+        "exif",
+        "minio",
+        "nextjs"
+      ],
+      "sources": [
+        "search:photography-imaging"
+      ]
+    },
+    {
+      "full_name": "c8501024/Hertzon",
+      "html_url": "https://github.com/c8501024/Hertzon",
+      "track_id": "cae-fem",
+      "track_name": "CAE 仿真与物理 AI",
+      "language": "Python",
+      "stars": 94,
+      "stars_today": 0,
+      "forks": 19,
+      "score": 33.92,
+      "summary_mode": "ai",
+      "one_liner": "开源3D全波电磁仿真器，用FEM和自适应网格分析天线、滤波器与波导。",
+      "highlights": [
+        "基于EMerge的Nédélec有限元求解核心，支持自适应网格与曲边单元",
+        "建模、扫频、优化、电路与PCB导入均可通过MCP供AI代理调用",
+        "内置电路与3D版图双向转换，支持多保真度与参数优化"
+      ],
+      "use_cases": "适合天线、微波滤波器、波导与PCB设计工程师，以及做电磁仿真的AI代理开发者。",
+      "quick_start": "",
+      "reason": "开源替代商业全波EM工具，并率先把AI代理协同设计做进仿真流程。",
+      "topics": [
+        "antenna",
+        "electromagnetics",
+        "fem",
+        "finite-element-method",
+        "full-wave",
+        "microwave"
+      ],
+      "sources": [
+        "search:cae-fem"
+      ]
+    },
+    {
+      "full_name": "Afilmory/afilmory",
+      "html_url": "https://github.com/Afilmory/afilmory",
+      "track_id": "photography-imaging",
+      "track_name": "摄影后期与影像 AI",
+      "language": "TypeScript",
+      "stars": 2694,
+      "stars_today": 0,
+      "forks": 333,
+      "score": 33.68,
+      "summary_mode": "ai",
+      "one_liner": "为摄影师打造的自托管现代相册，自动同步 S3/GitHub 照片并展示完整 EXIF 信息。",
+      "highlights": [
+        "WebGPU 优先、WebGL 回退的 GPU 查看器，支持 HDR gain-map 与分块渲染",
+        "增量同步多存储源（S3/B2/GitHub/Eagle/本地），自动转 HEIC/TIFF 并生成缩略图",
+        "完整 EXIF、Live Photo、Fujifilm 配方展示，附 MapLibre 地图与 iOS 原生 App"
+      ],
+      "use_cases": "适合想自托管作品集、重视 EXIF 与画质的摄影师和前端开发者。",
+      "quick_start": "git clone https://github.com/Afilmory/Afilmory.git && cd Afilmory && pnpm install && pnpm run build:manifest && pnpm dev",
+      "reason": "WebGPU 相册查看器加多源同步与完整 EXIF，是少见的摄影师向自托管方案。",
+      "topics": [
+        "exif",
+        "hono",
+        "live-photo",
+        "photo-gallery",
+        "photography",
+        "react"
+      ],
+      "sources": [
+        "search:photography-imaging"
+      ]
+    },
+    {
+      "full_name": "getfem/getfem",
+      "html_url": "https://github.com/getfem/getfem",
+      "track_id": "cae-fem",
+      "track_name": "CAE 仿真与物理 AI",
+      "language": "C++",
+      "stars": 69,
+      "stars_today": 0,
+      "forks": 22,
+      "score": 32.68,
+      "summary_mode": "ai",
+      "one_liner": "开源有限元库，灵活求解线性/非线性偏微分方程耦合系统",
+      "highlights": [
+        "弱形式语言+符号求导，自动生成非线性问题切线系统",
+        "几何变换、有限元方法、积分方法完全解耦，可自由切换",
+        "支持任意维度及1D/2D/3D耦合，提供Python/Matlab等脚本接口"
+      ],
+      "use_cases": "需要自定义有限元方法的研究人员、CAE仿真开发者、多物理场耦合问题求解",
+      "quick_start": "",
+      "reason": "灵活弱形式与符号推导能力，适合快速实验自定义有限元格式与耦合模型",
+      "topics": [
+        "fem",
+        "finite-element-analysis",
+        "finite-element-methods",
+        "gmsh",
+        "hacktoberfest",
+        "hacktoberfest2020"
+      ],
+      "sources": [
+        "search:cae-fem"
+      ]
+    }
+  ]
+}
