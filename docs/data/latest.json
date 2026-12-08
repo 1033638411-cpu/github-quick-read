@@ -1,326 +1,313 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T01:49:59.856355+00:00",
-  "total_candidates": 154,
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T01:49:12.677453+00:00",
+  "total_candidates": 173,
   "ai_enabled": true,
   "items": [
     {
-      "full_name": "tinyhumansai/openhuman",
-      "html_url": "https://github.com/tinyhumansai/openhuman",
+      "full_name": "pascalorg/editor",
+      "html_url": "https://github.com/pascalorg/editor",
       "track_id": "ai-agent",
       "track_name": "AI 应用与多模态",
-      "language": "Rust",
-      "stars": 43047,
+      "language": "TypeScript",
+      "stars": 26061,
       "stars_today": 0,
-      "forks": 4244,
-      "score": 50.7,
+      "forks": 3253,
+      "score": 44.68,
       "summary_mode": "ai",
-      "one_liner": "开源智能体框架，用Rust实现，10美元VPS可跑500+个Agent。",
+      "one_liner": "开源浏览器端3D建筑编辑器，支持AI代理通过MCP读写建筑模型。",
       "highlights": [
-        "Rust编写，冷启动仅0.1秒，编码任务约20秒完成",
-        "Token用量比常见方案少2.6倍，成本最低",
-        "单机可承载500+智能体，适合大规模Agent集群"
+        "本地优先、MIT许可，React Three Fiber+WebGPU渲染",
+        "MCP协议让Claude、Cursor等代理直接编辑校验场景",
+        "支持3D扫描参考层，打通scan-to-BIM工作流"
       ],
-      "use_cases": "需要低成本大规模部署AI Agent的开发者与自托管用户",
-      "quick_start": "curl -fsSL https://raw.githubusercontent.com/tinyhumansai/openhuman/main/scripts/install.sh | bash",
-      "reason": "曾连续九天登顶GitHub趋势榜，性能与成本优势经公开基准验证。",
+      "use_cases": "建筑、工程、施工从业者及想用AI代理建模的开发者",
+      "quick_start": "npx @pascal-app/cli editor",
+      "reason": "AECO领域少见的开源AI代理友好3D建模工具，已获2.6万星。",
       "topics": [
-        "agent-orchestration",
+        "3d",
+        "3d-scanning",
+        "aec",
+        "agent-skills",
         "ai-agents",
-        "ai-assistant",
-        "desktop",
-        "llm",
-        "local-first"
+        "bim"
       ],
       "sources": [
         "search:devtools-indie"
       ]
     },
     {
-      "full_name": "garrytan/gstack",
-      "html_url": "https://github.com/garrytan/gstack",
+      "full_name": "ruvnet/ruflo",
+      "html_url": "https://github.com/ruvnet/ruflo",
       "track_id": "ai-agent",
       "track_name": "AI 应用与多模态",
       "language": "TypeScript",
-      "stars": 142717,
-      "stars_today": 0,
-      "forks": 21247,
-      "score": 47.44,
+      "stars": 83118,
+      "stars_today": 135,
+      "forks": 9803,
+      "score": 44.01,
       "summary_mode": "ai",
-      "one_liner": "为AI编码代理提供可信任的代码审查、QA和破坏性命令防护，让代理写的代码能安全上线。",
+      "one_liner": "为 Claude Code 和 Codex 提供多智能体集群编排与自适应记忆的元框架。",
       "highlights": [
-        "审查面板捕获78.9%植入bug，远超单次普通审查的42.2%",
-        "破坏性命令防护拦截98.1%危险操作，误报率仅0.39%",
-        "以斜杠命令模拟小团队：评审、QA、发布工程师分工协作"
+        "支持多智能体集群协作与自主工作流协调",
+        "内置自适应记忆、自学习与向量 RAG 集成",
+        "原生接入 Claude Code、Codex 等 MCP 客户端"
       ],
-      "use_cases": "使用Claude Code等编码代理、需要可靠审查与上线保障的开发者",
-      "quick_start": "git clone --single-branch --depth 1 https://github.com/garrytan/gstack.git ~/.claude/skills/gstack && cd ~/.claude/skill",
-      "reason": "YC总裁日常使用，公开自测数据并淘汰无效技能，可信度高",
+      "use_cases": "适合用 Claude Code 或 Codex 构建多智能体自动化工作流的开发者。",
+      "quick_start": "npx ruflo@latest init",
+      "reason": "8.3 万星且今日仍增长，是当前热门的智能体编排基础设施。",
       "topics": [
-        "agent-skills",
+        "agent-memory",
+        "agent-orchestration",
+        "agentic-ai",
+        "agentic-workflow",
         "ai-agents",
-        "claude-code",
-        "code-review",
-        "codex"
+        "autonomous-agents"
       ],
       "sources": [
-        "search:ai-agent"
+        "trending"
       ]
     },
     {
-      "full_name": "Leonxlnx/taste-skill",
-      "html_url": "https://github.com/Leonxlnx/taste-skill",
+      "full_name": "TencentCloud/TencentDB-Agent-Memory",
+      "html_url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
       "track_id": "ai-agent",
       "track_name": "AI 应用与多模态",
-      "language": "JavaScript",
-      "stars": 126429,
+      "language": "TypeScript",
+      "stars": 31392,
       "stars_today": 0,
-      "forks": 8583,
-      "score": 45.01,
+      "forks": 3087,
+      "score": 42.94,
       "summary_mode": "ai",
-      "one_liner": "让编码 Agent 具备设计品味，产出专业级网站而非通用 AI 页面。",
+      "one_liner": "为AI Agent提供团队级共享记忆中枢，把对话、文档、代码沉淀为可复用记忆资产。",
       "highlights": [
-        "内置艺术方向、参考图与真实浏览器检查，强制统一设计系统",
-        "用真实照片、品牌图标和产品 UI 替代占位素材，杜绝 AI 味",
-        "按页面类型约束动效与着色器，避免滥用特效"
+        "四类记忆资产：Chat Memory、Skill、LLM-Wiki、Code-Graph",
+        "统一Proxy接入，改base URL即可零代码接入多框架",
+        "记忆可治理、可共享，跨Agent与框架复用"
       ],
-      "use_cases": "使用 Claude Code、Cursor 等 Agent 构建前端页面的开发者与设计工程师",
-      "quick_start": "npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\"",
-      "reason": "12.6 万星，直击 AI 生成页面千篇一律的痛点，让 Agent 输出可直接交付的网站。",
+      "use_cases": "需要长期记忆与团队协作的AI Agent开发者、多Agent团队及一人公司场景。",
+      "quick_start": "git clone https://github.com/TencentCloud/TencentDB-Agent-Memory.git && cd TencentDB-Agent-Memory/deploy/global-images && cp .env.example .env && ./start-all.sh",
+      "reason": "腾讯开源、3万+星，解决Agent记忆孤岛，支持Claude Code等主流框架即插即用。",
       "topics": [
-        "agent-skills",
-        "ai-agents",
-        "anti-slop",
-        "claude-code",
-        "codex",
-        "cursor"
+        "agent",
+        "ai-agent",
+        "embedding",
+        "llm",
+        "local-first",
+        "long-term-memory"
       ],
       "sources": [
-        "search:ai-agent"
+        "search:devtools-indie"
       ]
     },
     {
-      "full_name": "coollabsio/coolify",
-      "html_url": "https://github.com/coollabsio/coolify",
+      "full_name": "Niko1221/Strata",
+      "html_url": "https://github.com/Niko1221/Strata",
       "track_id": "devtools-indie",
       "track_name": "效率工具 & 自动化",
-      "language": "PHP",
-      "stars": 67956,
-      "stars_today": 0,
-      "forks": 6250,
-      "score": 39.4,
+      "language": "C++",
+      "stars": 56303,
+      "stars_today": 2852,
+      "forks": 6531,
+      "score": 40.32,
       "summary_mode": "ai",
-      "one_liner": "开源可自托管的 PaaS，让你在自己的服务器上一键部署应用、数据库和服务。",
+      "one_liner": "让普通消费级电脑一键本地运行大模型，无需账号和云端。",
       "highlights": [
-        "支持任意技术栈与 360+ 一键服务，自动 HTTPS 与域名管理",
-        "通过 SSH 管理无限服务器，实时监控、日志与 Web 终端",
-        "配置留在自有服务器，停止使用后资源仍可独立运行管理"
+        "自研推理引擎兼容 Intel、AMD、Nvidia 与 Apple 全平台硬件",
+        "按显存与内存分档的量化包，6GiB 显卡或 16GiB Mac 即可起步",
+        "Windows/Linux/Mac 一键安装，首次启动自动匹配显卡引擎"
       ],
-      "use_cases": "想摆脱 Vercel/Heroku 锁定、用自有 VPS 部署全栈应用的开发者与小团队",
-      "quick_start": "curl -fsSL https://cdn.coollabs.io/coolify/install.sh | bash",
-      "reason": "近 6.8 万星的自托管 PaaS 标杆，完全免费无付费墙，替代云平台首选。",
-      "topics": [
-        "coolify",
-        "databases",
-        "deployment",
-        "docker",
-        "docker-compose",
-        "inertiajs"
-      ],
-      "sources": [
-        "search:devtools-indie"
-      ]
-    },
-    {
-      "full_name": "openclaw/openclaw",
-      "html_url": "https://github.com/openclaw/openclaw",
-      "track_id": "trending-general",
-      "track_name": "全站热榜",
-      "language": "TypeScript",
-      "stars": 395745,
-      "stars_today": 103,
-      "forks": 83101,
-      "score": 36.46,
-      "summary_mode": "ai",
-      "one_liner": "开源个人 AI 助手，运行在你自己的设备上，并接入你常用的聊天软件。",
-      "highlights": [
-        "状态、记忆与凭证全部保存在本地硬件，模型可插拔替换",
-        "一个 Gateway 同时支持单人与多人共享，覆盖 20+ 聊天渠道",
-        "可信网关与不可信执行分离，策略由代码强制执行"
-      ],
-      "use_cases": "注重数据主权、希望在自己设备上使用 AI 助手的个人与团队",
-      "quick_start": "curl -fsSL https://openclaw.ai/install.sh | bash",
-      "reason": "近 40 万星标且今日仍增长，主打本地数据主权与全渠道接入。",
-      "topics": [
-        "ai",
-        "assistant",
-        "crustacean",
-        "molty",
-        "openclaw",
-        "own-your-data"
-      ],
-      "sources": [
-        "trending"
-      ]
-    },
-    {
-      "full_name": "thesysdev/openui",
-      "html_url": "https://github.com/thesysdev/openui",
-      "track_id": "trending-general",
-      "track_name": "全站热榜",
-      "language": "TypeScript",
-      "stars": 19368,
-      "stars_today": 1056,
-      "forks": 1428,
-      "score": 35.24,
-      "summary_mode": "ai",
-      "one_liner": "让大模型直接生成可流式渲染的结构化UI，而非纯文本回复",
-      "highlights": [
-        "自研OpenUI Lang比JSON省67% token，专为流式输出设计",
-        "框架无关核心，官方支持React/Vue/Svelte/Angular运行时",
-        "从组件库自动生成提示词，模型只能生成允许的组件"
-      ],
-      "use_cases": "构建AI助手、Copilot及生成式UI产品的全栈开发者",
-      "quick_start": "npx @openuidev/cli@latest create --name genui-chat-app",
-      "reason": "生成式UI渐成AI应用标配，它提供开放标准与多框架落地能力",
-      "topics": [
-        "ag-ui",
-        "agent",
-        "agents",
-        "ai",
-        "generative-ui",
-        "javascript"
-      ],
-      "sources": [
-        "trending"
-      ]
-    },
-    {
-      "full_name": "sambecker/exif-photo-blog",
-      "html_url": "https://github.com/sambecker/exif-photo-blog",
-      "track_id": "photography-imaging",
-      "track_name": "摄影后期与影像 AI",
-      "language": "TypeScript",
-      "stars": 1728,
-      "stars_today": 0,
-      "forks": 384,
-      "score": 34.0,
-      "summary_mode": "ai",
-      "one_liner": "一个自动提取并展示相机EXIF参数的开源摄影博客模板，基于Next.js。",
-      "highlights": [
-        "上传照片自动解析光圈、快门、ISO等EXIF信息",
-        "内置认证、标签分类、无限滚动与明暗主题",
-        "AI生成图片描述，支持富士胶片模拟与奥林巴斯色彩配方"
-      ],
-      "use_cases": "适合摄影师、摄影爱好者快速搭建带专业参数展示的个人作品集博客。",
-      "quick_start": "pnpm i && vercel dev",
-      "reason": "一键部署即可拥有专业摄影博客，EXIF展示与胶片配方支持在开源方案中少见。",
-      "topics": [
-        "ai",
-        "approuter",
-        "blob-storage",
-        "exif",
-        "minio",
-        "nextjs"
-      ],
-      "sources": [
-        "search:photography-imaging"
-      ]
-    },
-    {
-      "full_name": "c8501024/Hertzon",
-      "html_url": "https://github.com/c8501024/Hertzon",
-      "track_id": "cae-fem",
-      "track_name": "CAE 仿真与物理 AI",
-      "language": "Python",
-      "stars": 94,
-      "stars_today": 0,
-      "forks": 19,
-      "score": 33.92,
-      "summary_mode": "ai",
-      "one_liner": "开源3D全波电磁仿真器，用FEM和自适应网格分析天线、滤波器与波导。",
-      "highlights": [
-        "基于EMerge的Nédélec有限元求解核心，支持自适应网格与曲边单元",
-        "建模、扫频、优化、电路与PCB导入均可通过MCP供AI代理调用",
-        "内置电路与3D版图双向转换，支持多保真度与参数优化"
-      ],
-      "use_cases": "适合天线、微波滤波器、波导与PCB设计工程师，以及做电磁仿真的AI代理开发者。",
+      "use_cases": "想在本地私密使用大模型聊天、写代码、处理图像的普通用户与开发者",
       "quick_start": "",
-      "reason": "开源替代商业全波EM工具，并率先把AI代理协同设计做进仿真流程。",
-      "topics": [
-        "antenna",
-        "electromagnetics",
-        "fem",
-        "finite-element-method",
-        "full-wave",
-        "microwave"
-      ],
+      "reason": "今日新增 2852 星，本地大模型部署门槛被压到一键安装级别",
+      "topics": [],
       "sources": [
-        "search:cae-fem"
+        "trending"
       ]
     },
     {
-      "full_name": "Afilmory/afilmory",
-      "html_url": "https://github.com/Afilmory/afilmory",
+      "full_name": "yt-dlp/yt-dlp",
+      "html_url": "https://github.com/yt-dlp/yt-dlp",
+      "track_id": "trending-general",
+      "track_name": "全站热榜",
+      "language": "Python",
+      "stars": 213707,
+      "stars_today": 259,
+      "forks": 19010,
+      "score": 36.98,
+      "summary_mode": "ai",
+      "one_liner": "功能丰富的命令行音视频下载器，支持数千个网站。",
+      "highlights": [
+        "支持数千站点，含YouTube、B站等主流平台",
+        "内置SponsorBlock去赞助片段、格式选择与元数据修改",
+        "youtube-dl活跃分支，更新频繁、插件可扩展"
+      ],
+      "use_cases": "需要批量下载或归档网络音视频的开发者、运维与内容创作者。",
+      "quick_start": "pip install -U yt-dlp",
+      "reason": "21万星持续日更，是youtube-dl事实上的活跃继任者。",
+      "topics": [
+        "cli",
+        "downloader",
+        "python",
+        "sponsorblock",
+        "youtube-dl",
+        "youtube-downloader"
+      ],
+      "sources": [
+        "trending"
+      ]
+    },
+    {
+      "full_name": "sandialabs/sdynpy",
+      "html_url": "https://github.com/sandialabs/sdynpy",
+      "track_id": "nvh-signal",
+      "track_name": "NVH 试验与信号处理",
+      "language": "Python",
+      "stars": 52,
+      "stars_today": 0,
+      "forks": 10,
+      "score": 35.32,
+      "summary_mode": "ai",
+      "one_liner": "用 Python 完成结构动力学与振动测试分析的开源库",
+      "highlights": [
+        "内置试验几何与数据核心对象，统一管理测试模型",
+        "支持常见振动数据格式读写，打通采集与分析流程",
+        "集成模态分析与信号处理工具，覆盖 NVH 分析全链路"
+      ],
+      "use_cases": "适合从事 NVH 试验、模态测试与结构动力学分析的研究人员和工程师",
+      "quick_start": "",
+      "reason": "桑迪亚国家实验室开源，为振动测试提供可替代商业软件的 Python 方案",
+      "topics": [
+        "geometry",
+        "modal-analysis",
+        "scr-2826",
+        "signal-processing",
+        "snl-applications",
+        "structural-dynamics"
+      ],
+      "sources": [
+        "search:nvh-signal"
+      ]
+    },
+    {
+      "full_name": "andrewyng/openworker",
+      "html_url": "https://github.com/andrewyng/openworker",
+      "track_id": "trending-general",
+      "track_name": "全站热榜",
+      "language": "Python",
+      "stars": 21934,
+      "stars_today": 720,
+      "forks": 3247,
+      "score": 34.8,
+      "summary_mode": "ai",
+      "one_liner": "本地运行的AI工作助手桌面应用，可研究、写作、审代码并跨工具执行任务。",
+      "highlights": [
+        "自带模型密钥或本地Ollama，支持权限审批与OpenShell沙箱隔离",
+        "提供Harness SDK，用TypeScript/Rust把Agent循环嵌入自有应用",
+        "可接入GitHub、Slack、邮件等工具，支持MCP扩展与定时任务"
+      ],
+      "use_cases": "需要AI代做日常办公与代码审查的个人及团队，或想快速构建Agent应用的开发者。",
+      "quick_start": "npm install @openworkerai/harness-sdk",
+      "reason": "吴恩达团队出品，今日热榜新增720星，桌面Agent与SDK双形态值得关注。",
+      "topics": [],
+      "sources": [
+        "trending"
+      ]
+    },
+    {
+      "full_name": "lovell/sharp",
+      "html_url": "https://github.com/lovell/sharp",
       "track_id": "photography-imaging",
       "track_name": "摄影后期与影像 AI",
-      "language": "TypeScript",
-      "stars": 2694,
+      "language": "JavaScript",
+      "stars": 32907,
       "stars_today": 0,
-      "forks": 333,
-      "score": 33.68,
+      "forks": 1461,
+      "score": 33.57,
       "summary_mode": "ai",
-      "one_liner": "为摄影师打造的自托管现代相册，自动同步 S3/GitHub 照片并展示完整 EXIF 信息。",
+      "one_liner": "Node.js 高性能图像处理库，基于 libvips 快速缩放转换 JPEG/PNG/WebP/AVIF/TIFF。",
       "highlights": [
-        "WebGPU 优先、WebGL 回退的 GPU 查看器，支持 HDR gain-map 与分块渲染",
-        "增量同步多存储源（S3/B2/GitHub/Eagle/本地），自动转 HEIC/TIFF 并生成缩略图",
-        "完整 EXIF、Live Photo、Fujifilm 配方展示，附 MapLibre 地图与 iOS 原生 App"
+        "基于 libvips，缩放速度比 ImageMagick 快 4-5 倍",
+        "正确处理色彩空间、ICC 配置与透明通道，Lanczos 重采样保质量",
+        "支持 Node.js、Deno、Bun，主流系统无需额外依赖"
       ],
-      "use_cases": "适合想自托管作品集、重视 EXIF 与画质的摄影师和前端开发者。",
-      "quick_start": "git clone https://github.com/Afilmory/Afilmory.git && cd Afilmory && pnpm install && pnpm run build:manifest && pnpm dev",
-      "reason": "WebGPU 相册查看器加多源同步与完整 EXIF，是少见的摄影师向自托管方案。",
+      "use_cases": "适合 Web 后端、图片 CDN、批量缩略图生成等需要高性能图像处理的场景。",
+      "quick_start": "npm install sharp",
+      "reason": "3.2 万星的老牌高性能图像库，仍是 Node 生态图片处理的事实标准。",
       "topics": [
+        "avif",
+        "crop",
         "exif",
-        "hono",
-        "live-photo",
-        "photo-gallery",
-        "photography",
-        "react"
+        "icc",
+        "image",
+        "image-processing"
       ],
       "sources": [
         "search:photography-imaging"
       ]
     },
     {
-      "full_name": "getfem/getfem",
-      "html_url": "https://github.com/getfem/getfem",
+      "full_name": "zeux/meshoptimizer",
+      "html_url": "https://github.com/zeux/meshoptimizer",
       "track_id": "cae-fem",
       "track_name": "CAE 仿真与物理 AI",
       "language": "C++",
-      "stars": 69,
-      "stars_today": 0,
-      "forks": 22,
-      "score": 32.68,
+      "stars": 9211,
+      "stars_today": 60,
+      "forks": 794,
+      "score": 33.0,
       "summary_mode": "ai",
-      "one_liner": "开源有限元库，灵活求解线性/非线性偏微分方程耦合系统",
+      "one_liner": "优化三角网格数据，让网格更小、GPU渲染更快。",
       "highlights": [
-        "弱形式语言+符号求导，自动生成非线性问题切线系统",
-        "几何变换、有限元方法、积分方法完全解耦，可自由切换",
-        "支持任意维度及1D/2D/3D耦合，提供Python/Matlab等脚本接口"
+        "顶点缓存、过度绘制、顶点获取等多阶段优化流水线",
+        "支持网格简化、量化与索引压缩，降低存储与带宽",
+        "提供C/C++接口及gltfpack命令行工具"
       ],
-      "use_cases": "需要自定义有限元方法的研究人员、CAE仿真开发者、多物理场耦合问题求解",
-      "quick_start": "",
-      "reason": "灵活弱形式与符号推导能力，适合快速实验自定义有限元格式与耦合模型",
+      "use_cases": "游戏引擎、实时渲染、glTF资产管线及CAE可视化开发者",
+      "quick_start": "git clone -b v1.3 https://github.com/zeux/meshoptimizer.git",
+      "reason": "9千星老牌库持续活跃，是GPU网格优化的工业级标准方案。",
       "topics": [
-        "fem",
-        "finite-element-analysis",
-        "finite-element-methods",
-        "gmsh",
-        "hacktoberfest",
-        "hacktoberfest2020"
+        "compression",
+        "gltf",
+        "gpu",
+        "mesh-processing",
+        "optimization",
+        "simplification"
       ],
       "sources": [
-        "search:cae-fem"
+        "trending"
+      ]
+    },
+    {
+      "full_name": "T8RIN/ImageToolbox",
+      "html_url": "https://github.com/T8RIN/ImageToolbox",
+      "track_id": "photography-imaging",
+      "track_name": "摄影后期与影像 AI",
+      "language": "Kotlin",
+      "stars": 15973,
+      "stars_today": 0,
+      "forks": 708,
+      "score": 32.94,
+      "summary_mode": "ai",
+      "one_liner": "一款开源 Android 全能图像处理应用，集裁剪、滤镜、OCR、AI 抠图于一身。",
+      "highlights": [
+        "基于 Kotlin 与 Jetpack Compose 构建，支持 Material You 动态主题",
+        "内置 AI 背景移除、OCR 文字识别、EXIF 编辑等数十种工具",
+        "完全开源，可在 F-Droid 与 Google Play 免费获取"
+      ],
+      "use_cases": "适合需要离线处理图片的 Android 用户、摄影爱好者及注重隐私者",
+      "quick_start": "",
+      "reason": "近 1.6 万 Star 的成熟开源项目，功能全面且持续更新，是移动端图像工具的优秀替代。",
+      "topics": [
+        "ai",
+        "android",
+        "background-removal",
+        "crop",
+        "edit-photo",
+        "exif"
+      ],
+      "sources": [
+        "search:photography-imaging"
       ]
     }
   ]

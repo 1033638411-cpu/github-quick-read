@@ -1,0 +1,314 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T01:49:12.677453+00:00",
+  "total_candidates": 173,
+  "ai_enabled": true,
+  "items": [
+    {
+      "full_name": "pascalorg/editor",
+      "html_url": "https://github.com/pascalorg/editor",
+      "track_id": "ai-agent",
+      "track_name": "AI 应用与多模态",
+      "language": "TypeScript",
+      "stars": 26061,
+      "stars_today": 0,
+      "forks": 3253,
+      "score": 44.68,
+      "summary_mode": "ai",
+      "one_liner": "开源浏览器端3D建筑编辑器，支持AI代理通过MCP读写建筑模型。",
+      "highlights": [
+        "本地优先、MIT许可，React Three Fiber+WebGPU渲染",
+        "MCP协议让Claude、Cursor等代理直接编辑校验场景",
+        "支持3D扫描参考层，打通scan-to-BIM工作流"
+      ],
+      "use_cases": "建筑、工程、施工从业者及想用AI代理建模的开发者",
+      "quick_start": "npx @pascal-app/cli editor",
+      "reason": "AECO领域少见的开源AI代理友好3D建模工具，已获2.6万星。",
+      "topics": [
+        "3d",
+        "3d-scanning",
+        "aec",
+        "agent-skills",
+        "ai-agents",
+        "bim"
+      ],
+      "sources": [
+        "search:devtools-indie"
+      ]
+    },
+    {
+      "full_name": "ruvnet/ruflo",
+      "html_url": "https://github.com/ruvnet/ruflo",
+      "track_id": "ai-agent",
+      "track_name": "AI 应用与多模态",
+      "language": "TypeScript",
+      "stars": 83118,
+      "stars_today": 135,
+      "forks": 9803,
+      "score": 44.01,
+      "summary_mode": "ai",
+      "one_liner": "为 Claude Code 和 Codex 提供多智能体集群编排与自适应记忆的元框架。",
+      "highlights": [
+        "支持多智能体集群协作与自主工作流协调",
+        "内置自适应记忆、自学习与向量 RAG 集成",
+        "原生接入 Claude Code、Codex 等 MCP 客户端"
+      ],
+      "use_cases": "适合用 Claude Code 或 Codex 构建多智能体自动化工作流的开发者。",
+      "quick_start": "npx ruflo@latest init",
+      "reason": "8.3 万星且今日仍增长，是当前热门的智能体编排基础设施。",
+      "topics": [
+        "agent-memory",
+        "agent-orchestration",
+        "agentic-ai",
+        "agentic-workflow",
+        "ai-agents",
+        "autonomous-agents"
+      ],
+      "sources": [
+        "trending"
+      ]
+    },
+    {
+      "full_name": "TencentCloud/TencentDB-Agent-Memory",
+      "html_url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+      "track_id": "ai-agent",
+      "track_name": "AI 应用与多模态",
+      "language": "TypeScript",
+      "stars": 31392,
+      "stars_today": 0,
+      "forks": 3087,
+      "score": 42.94,
+      "summary_mode": "ai",
+      "one_liner": "为AI Agent提供团队级共享记忆中枢，把对话、文档、代码沉淀为可复用记忆资产。",
+      "highlights": [
+        "四类记忆资产：Chat Memory、Skill、LLM-Wiki、Code-Graph",
+        "统一Proxy接入，改base URL即可零代码接入多框架",
+        "记忆可治理、可共享，跨Agent与框架复用"
+      ],
+      "use_cases": "需要长期记忆与团队协作的AI Agent开发者、多Agent团队及一人公司场景。",
+      "quick_start": "git clone https://github.com/TencentCloud/TencentDB-Agent-Memory.git && cd TencentDB-Agent-Memory/deploy/global-images && cp .env.example .env && ./start-all.sh",
+      "reason": "腾讯开源、3万+星，解决Agent记忆孤岛，支持Claude Code等主流框架即插即用。",
+      "topics": [
+        "agent",
+        "ai-agent",
+        "embedding",
+        "llm",
+        "local-first",
+        "long-term-memory"
+      ],
+      "sources": [
+        "search:devtools-indie"
+      ]
+    },
+    {
+      "full_name": "Niko1221/Strata",
+      "html_url": "https://github.com/Niko1221/Strata",
+      "track_id": "devtools-indie",
+      "track_name": "效率工具 & 自动化",
+      "language": "C++",
+      "stars": 56303,
+      "stars_today": 2852,
+      "forks": 6531,
+      "score": 40.32,
+      "summary_mode": "ai",
+      "one_liner": "让普通消费级电脑一键本地运行大模型，无需账号和云端。",
+      "highlights": [
+        "自研推理引擎兼容 Intel、AMD、Nvidia 与 Apple 全平台硬件",
+        "按显存与内存分档的量化包，6GiB 显卡或 16GiB Mac 即可起步",
+        "Windows/Linux/Mac 一键安装，首次启动自动匹配显卡引擎"
+      ],
+      "use_cases": "想在本地私密使用大模型聊天、写代码、处理图像的普通用户与开发者",
+      "quick_start": "",
+      "reason": "今日新增 2852 星，本地大模型部署门槛被压到一键安装级别",
+      "topics": [],
+      "sources": [
+        "trending"
+      ]
+    },
+    {
+      "full_name": "yt-dlp/yt-dlp",
+      "html_url": "https://github.com/yt-dlp/yt-dlp",
+      "track_id": "trending-general",
+      "track_name": "全站热榜",
+      "language": "Python",
+      "stars": 213707,
+      "stars_today": 259,
+      "forks": 19010,
+      "score": 36.98,
+      "summary_mode": "ai",
+      "one_liner": "功能丰富的命令行音视频下载器，支持数千个网站。",
+      "highlights": [
+        "支持数千站点，含YouTube、B站等主流平台",
+        "内置SponsorBlock去赞助片段、格式选择与元数据修改",
+        "youtube-dl活跃分支，更新频繁、插件可扩展"
+      ],
+      "use_cases": "需要批量下载或归档网络音视频的开发者、运维与内容创作者。",
+      "quick_start": "pip install -U yt-dlp",
+      "reason": "21万星持续日更，是youtube-dl事实上的活跃继任者。",
+      "topics": [
+        "cli",
+        "downloader",
+        "python",
+        "sponsorblock",
+        "youtube-dl",
+        "youtube-downloader"
+      ],
+      "sources": [
+        "trending"
+      ]
+    },
+    {
+      "full_name": "sandialabs/sdynpy",
+      "html_url": "https://github.com/sandialabs/sdynpy",
+      "track_id": "nvh-signal",
+      "track_name": "NVH 试验与信号处理",
+      "language": "Python",
+      "stars": 52,
+      "stars_today": 0,
+      "forks": 10,
+      "score": 35.32,
+      "summary_mode": "ai",
+      "one_liner": "用 Python 完成结构动力学与振动测试分析的开源库",
+      "highlights": [
+        "内置试验几何与数据核心对象，统一管理测试模型",
+        "支持常见振动数据格式读写，打通采集与分析流程",
+        "集成模态分析与信号处理工具，覆盖 NVH 分析全链路"
+      ],
+      "use_cases": "适合从事 NVH 试验、模态测试与结构动力学分析的研究人员和工程师",
+      "quick_start": "",
+      "reason": "桑迪亚国家实验室开源，为振动测试提供可替代商业软件的 Python 方案",
+      "topics": [
+        "geometry",
+        "modal-analysis",
+        "scr-2826",
+        "signal-processing",
+        "snl-applications",
+        "structural-dynamics"
+      ],
+      "sources": [
+        "search:nvh-signal"
+      ]
+    },
+    {
+      "full_name": "andrewyng/openworker",
+      "html_url": "https://github.com/andrewyng/openworker",
+      "track_id": "trending-general",
+      "track_name": "全站热榜",
+      "language": "Python",
+      "stars": 21934,
+      "stars_today": 720,
+      "forks": 3247,
+      "score": 34.8,
+      "summary_mode": "ai",
+      "one_liner": "本地运行的AI工作助手桌面应用，可研究、写作、审代码并跨工具执行任务。",
+      "highlights": [
+        "自带模型密钥或本地Ollama，支持权限审批与OpenShell沙箱隔离",
+        "提供Harness SDK，用TypeScript/Rust把Agent循环嵌入自有应用",
+        "可接入GitHub、Slack、邮件等工具，支持MCP扩展与定时任务"
+      ],
+      "use_cases": "需要AI代做日常办公与代码审查的个人及团队，或想快速构建Agent应用的开发者。",
+      "quick_start": "npm install @openworkerai/harness-sdk",
+      "reason": "吴恩达团队出品，今日热榜新增720星，桌面Agent与SDK双形态值得关注。",
+      "topics": [],
+      "sources": [
+        "trending"
+      ]
+    },
+    {
+      "full_name": "lovell/sharp",
+      "html_url": "https://github.com/lovell/sharp",
+      "track_id": "photography-imaging",
+      "track_name": "摄影后期与影像 AI",
+      "language": "JavaScript",
+      "stars": 32907,
+      "stars_today": 0,
+      "forks": 1461,
+      "score": 33.57,
+      "summary_mode": "ai",
+      "one_liner": "Node.js 高性能图像处理库，基于 libvips 快速缩放转换 JPEG/PNG/WebP/AVIF/TIFF。",
+      "highlights": [
+        "基于 libvips，缩放速度比 ImageMagick 快 4-5 倍",
+        "正确处理色彩空间、ICC 配置与透明通道，Lanczos 重采样保质量",
+        "支持 Node.js、Deno、Bun，主流系统无需额外依赖"
+      ],
+      "use_cases": "适合 Web 后端、图片 CDN、批量缩略图生成等需要高性能图像处理的场景。",
+      "quick_start": "npm install sharp",
+      "reason": "3.2 万星的老牌高性能图像库，仍是 Node 生态图片处理的事实标准。",
+      "topics": [
+        "avif",
+        "crop",
+        "exif",
+        "icc",
+        "image",
+        "image-processing"
+      ],
+      "sources": [
+        "search:photography-imaging"
+      ]
+    },
+    {
+      "full_name": "zeux/meshoptimizer",
+      "html_url": "https://github.com/zeux/meshoptimizer",
+      "track_id": "cae-fem",
+      "track_name": "CAE 仿真与物理 AI",
+      "language": "C++",
+      "stars": 9211,
+      "stars_today": 60,
+      "forks": 794,
+      "score": 33.0,
+      "summary_mode": "ai",
+      "one_liner": "优化三角网格数据，让网格更小、GPU渲染更快。",
+      "highlights": [
+        "顶点缓存、过度绘制、顶点获取等多阶段优化流水线",
+        "支持网格简化、量化与索引压缩，降低存储与带宽",
+        "提供C/C++接口及gltfpack命令行工具"
+      ],
+      "use_cases": "游戏引擎、实时渲染、glTF资产管线及CAE可视化开发者",
+      "quick_start": "git clone -b v1.3 https://github.com/zeux/meshoptimizer.git",
+      "reason": "9千星老牌库持续活跃，是GPU网格优化的工业级标准方案。",
+      "topics": [
+        "compression",
+        "gltf",
+        "gpu",
+        "mesh-processing",
+        "optimization",
+        "simplification"
+      ],
+      "sources": [
+        "trending"
+      ]
+    },
+    {
+      "full_name": "T8RIN/ImageToolbox",
+      "html_url": "https://github.com/T8RIN/ImageToolbox",
+      "track_id": "photography-imaging",
+      "track_name": "摄影后期与影像 AI",
+      "language": "Kotlin",
+      "stars": 15973,
+      "stars_today": 0,
+      "forks": 708,
+      "score": 32.94,
+      "summary_mode": "ai",
+      "one_liner": "一款开源 Android 全能图像处理应用，集裁剪、滤镜、OCR、AI 抠图于一身。",
+      "highlights": [
+        "基于 Kotlin 与 Jetpack Compose 构建，支持 Material You 动态主题",
+        "内置 AI 背景移除、OCR 文字识别、EXIF 编辑等数十种工具",
+        "完全开源，可在 F-Droid 与 Google Play 免费获取"
+      ],
+      "use_cases": "适合需要离线处理图片的 Android 用户、摄影爱好者及注重隐私者",
+      "quick_start": "",
+      "reason": "近 1.6 万 Star 的成熟开源项目，功能全面且持续更新，是移动端图像工具的优秀替代。",
+      "topics": [
+        "ai",
+        "android",
+        "background-removal",
+        "crop",
+        "edit-photo",
+        "exif"
+      ],
+      "sources": [
+        "search:photography-imaging"
+      ]
+    }
+  ]
+}
