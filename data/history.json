@@ -108,5 +108,15 @@
   "pch/rawmakase": "2026-12-09T01:49:54.840859+00:00",
   "recastnavigation/recastnavigation": "2026-12-09T01:49:54.840859+00:00",
   "deckerst/aves": "2026-12-09T01:49:54.840859+00:00",
-  "idaholab/moose": "2026-12-09T01:49:54.840859+00:00"
+  "idaholab/moose": "2026-12-09T01:49:54.840859+00:00",
+  "hindsightai/hindsight": "2026-12-10T02:16:05.115362+00:00",
+  "LibreChat-AI/LibreChat": "2026-12-10T02:16:05.115362+00:00",
+  "OtterMind/Chat2DB": "2026-12-10T02:16:05.115362+00:00",
+  "genspark-ai/genoffice": "2026-12-10T02:16:05.115362+00:00",
+  "jamiepine/voicebox": "2026-12-10T02:16:05.115362+00:00",
+  "elastic/elasticsearch": "2026-12-10T02:16:05.115362+00:00",
+  "acoular/acoular": "2026-12-10T02:16:05.115362+00:00",
+  "drewnoakes/metadata-extractor": "2026-12-10T02:16:05.115362+00:00",
+  "darktable-org/darktable": "2026-12-10T02:16:05.115362+00:00",
+  "Dicklesworthstone/frankensim": "2026-12-10T02:16:05.115362+00:00"
 }

@@ -1,315 +1,312 @@
 {
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T01:49:54.840859+00:00",
-  "total_candidates": 181,
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T02:16:05.115362+00:00",
+  "total_candidates": 174,
   "ai_enabled": true,
   "items": [
     {
-      "full_name": "ChromeDevTools/chrome-devtools-mcp",
-      "html_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "track_id": "ai-agent",
-      "track_name": "AI 应用与多模态",
-      "language": "TypeScript",
-      "stars": 62277,
-      "stars_today": 398,
-      "forks": 5253,
-      "score": 42.38,
-      "summary_mode": "ai",
-      "one_liner": "让 AI 编码助手通过 MCP 或 CLI 直接控制并检查真实 Chrome 浏览器",
-      "highlights": [
-        "基于 Puppeteer 实现可靠自动化，自动等待操作结果",
-        "录制性能 trace 并提取可执行的性能洞察",
-        "分析网络请求、截图、控制台日志及源码映射堆栈"
-      ],
-      "use_cases": "使用 Claude、Cursor、Copilot 等 AI 编码助手做前端调试与性能分析的开发者",
-      "quick_start": "npx -y chrome-devtools-mcp@latest",
-      "reason": "官方出品、6.2 万星，把完整 Chrome DevTools 能力接入 AI Agent 生态",
-      "topics": [
-        "browser",
-        "chrome",
-        "chrome-devtools",
-        "debugging",
-        "devtools",
-        "mcp"
-      ],
-      "sources": [
-        "trending"
-      ]
-    },
-    {
-      "full_name": "jackwener/OpenCLI",
-      "html_url": "https://github.com/jackwener/OpenCLI",
-      "track_id": "ai-agent",
-      "track_name": "AI 应用与多模态",
-      "language": "JavaScript",
-      "stars": 32793,
-      "stars_today": 575,
-      "forks": 3296,
-      "score": 40.1,
-      "summary_mode": "ai",
-      "one_liner": "把任意网站变成 CLI，让 AI 代理直接操作你已登录的 Chrome 浏览器。",
-      "highlights": [
-        "内置 170+ 网站适配器，覆盖 B 站、知乎、小红书、X 等",
-        "复用已登录 Chrome 会话，无需导出 Cookie，零 LLM token 开销",
-        "命令默认输出 JSON，便于 AI Agent 与脚本确定性调用"
-      ],
-      "use_cases": "适合用 Claude Code、Cursor 等 AI 代理做网页自动化的开发者与团队。",
-      "quick_start": "npm install -g @jackwener/opencli",
-      "reason": "今日新增 575 星，作为 agent-browser 替代方案正快速获得 AI 代理社区关注。",
-      "topics": [
-        "agent-browser",
-        "ai-agent",
-        "ai-agents",
-        "ai-tools",
-        "automation",
-        "browser-automation"
-      ],
-      "sources": [
-        "trending"
-      ]
-    },
-    {
-      "full_name": "ayghri/i-have-adhd",
-      "html_url": "https://github.com/ayghri/i-have-adhd",
+      "full_name": "hindsightai/hindsight",
+      "html_url": "https://github.com/hindsightai/hindsight",
       "track_id": "ai-agent",
       "track_name": "AI 应用与多模态",
       "language": "Python",
-      "stars": 65555,
-      "stars_today": 303,
-      "forks": 3863,
-      "score": 39.0,
+      "stars": 68426,
+      "stars_today": 1573,
+      "forks": 8226,
+      "score": 41.93,
       "summary_mode": "ai",
-      "one_liner": "让编码 AI 助手先给答案和下一步，不再把结论埋在长篇废话里。",
+      "one_liner": "让 AI Agent 具备可学习、可演进的长期记忆，而非仅回放对话历史。",
       "highlights": [
-        "10 条规则强制先行动、编号步骤、结尾给一个具体下一步",
-        "每轮重述状态、限列表 5 项、错误直说不铺垫",
-        "可 fork 修改 SKILL.md 自定义输出风格"
+        "在 LongMemEval 长期记忆基准上达到 SOTA，并经第三方独立复现",
+        "提供 retain/recall/reflect 三操作与观察、心智模型等记忆抽象",
+        "支持 25+ LLM 提供商，含本地模型与 OpenAI 兼容端点"
       ],
-      "use_cases": "被 AI 长篇回复淹没、想快速拿到可执行结论的开发者",
-      "quick_start": "Install the i-have-adhd skill/plugin from https://github.com/ayghri/i-have-adhd, refer to the repo's AGENTS.md for instructions.",
-      "reason": "6.5 万星且今日仍涨 300+，直击 AI 编码回复冗长的普遍痛点。",
+      "use_cases": "构建需跨会话记忆与持续学习的 Agent 开发者及企业团队",
+      "quick_start": "docker run -it --pull always --name hindsight -p 8888:8888 -p 9999:9999 -e HINDSIGHT_API_LLM_API_KEY=$OPENAI_API_KEY -v hindsight-data:/home/hindsight/.pg0 images.hindsight.ai/hindsight:latest",
+      "reason": "今日新增 1573 星，记忆能力经独立基准验证，正成为 Agent 长期记忆热门方案。",
       "topics": [
-        "adhd",
-        "claude-",
-        "claude-code-plugin",
-        "claude-skills",
-        "developer-tools",
-        "productivity"
+        "agentic-ai",
+        "agents",
+        "ai-memory",
+        "memory"
       ],
       "sources": [
         "trending"
       ]
     },
     {
-      "full_name": "louislam/uptime-kuma",
-      "html_url": "https://github.com/louislam/uptime-kuma",
-      "track_id": "devtools-indie",
-      "track_name": "效率工具 & 自动化",
-      "language": "JavaScript",
-      "stars": 95354,
-      "stars_today": 0,
-      "forks": 8933,
-      "score": 38.37,
+      "full_name": "LibreChat-AI/LibreChat",
+      "html_url": "https://github.com/LibreChat-AI/LibreChat",
+      "track_id": "ai-agent",
+      "track_name": "AI 应用与多模态",
+      "language": "TypeScript",
+      "stars": 48038,
+      "stars_today": 49,
+      "forks": 9912,
+      "score": 41.32,
       "summary_mode": "ai",
-      "one_liner": "自托管的开源监控工具，替代 UptimeRobot 实时检测服务可用性。",
+      "one_liner": "开源自托管 AI 平台，统一接入 OpenAI、Claude、Gemini、DeepSeek 及本地模型。",
       "highlights": [
-        "支持 HTTP/TCP/Ping/DNS/Docker 等 10+ 种监控类型",
-        "90+ 通知渠道，20 秒检测间隔，多语言响应式界面",
-        "支持多状态页、2FA、代理与证书信息查看"
+        "多模型统一入口，支持自定义 OpenAI 兼容端点与本地模型",
+        "内置无代码 Agent 构建器、MCP 工具、子代理与技能包",
+        "沙箱代码解释器支持 Python、Node.js、Go、Rust 等多语言"
       ],
-      "use_cases": "适合自建服务器、个人站长或小团队监控网站与服务状态",
-      "quick_start": "docker run -d --restart=always -p 3001:3001 -v uptime-kuma:/app/data --name uptime-kuma louislam/uptime-kuma:2",
-      "reason": "近 10 万 Star 的成熟自托管监控方案，一条 Docker 命令即可部署",
+      "use_cases": "适合需要私有部署、多模型切换与团队协作的开发者、企业与 AI 爱好者。",
+      "quick_start": "docker compose up -d",
+      "reason": "48k Star 持续活跃，v0.8.9 新增 Projects、Agent Channels 与后台响应等能力。",
       "topics": [
-        "docker",
-        "monitor",
-        "monitoring",
-        "responsive",
-        "self-hosted",
-        "selfhosted"
+        "agentic-ai",
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "artificial-intelligence",
+        "claude"
+      ],
+      "sources": [
+        "trending"
+      ]
+    },
+    {
+      "full_name": "OtterMind/Chat2DB",
+      "html_url": "https://github.com/OtterMind/Chat2DB",
+      "track_id": "ai-agent",
+      "track_name": "AI 应用与多模态",
+      "language": "Java",
+      "stars": 28390,
+      "stars_today": 0,
+      "forks": 3044,
+      "score": 40.86,
+      "summary_mode": "ai",
+      "one_liner": "免费跨平台本地优先的 AI 数据库客户端，支持 40+ 数据库与自然语言 SQL 生成优化。",
+      "highlights": [
+        "支持 40+ 数据库，新 JDBC 库仅需配置即可接入",
+        "自带 AI 助手，可接入自有模型生成、解释和优化 SQL",
+        "桌面、Web、Docker、CLI 多端可用，并支持 MCP"
+      ],
+      "use_cases": "适合开发者、DBA 与数据分析师日常管理多数据库、编写和调优 SQL。",
+      "quick_start": "docker run --detach --name chat2db-community --publish 127.0.0.1:10825:10825 chat2db/chat2db:latest",
+      "reason": "近 2.8 万星，本地优先加自带模型 AI，兼顾数据安全与多库统一管理。",
+      "topics": [
+        "ai",
+        "clickhouse",
+        "database",
+        "database-client",
+        "database-gui",
+        "database-management"
       ],
       "sources": [
         "search:devtools-indie"
       ]
     },
     {
-      "full_name": "magnitudedev/magnitude",
-      "html_url": "https://github.com/magnitudedev/magnitude",
-      "track_id": "trending-general",
-      "track_name": "全站热榜",
-      "language": "Rust",
-      "stars": 13160,
-      "stars_today": 1409,
-      "forks": 1106,
-      "score": 35.07,
+      "full_name": "genspark-ai/genoffice",
+      "html_url": "https://github.com/genspark-ai/genoffice",
+      "track_id": "devtools-indie",
+      "track_name": "效率工具 & 自动化",
+      "language": "TypeScript",
+      "stars": 13794,
+      "stars_today": 260,
+      "forks": 1897,
+      "score": 37.73,
       "summary_mode": "ai",
-      "one_liner": "开源推理引擎，把模型分散到 GPU、内存和 SSD，让普通 Mac 与 PC 也能跑大模型。",
+      "one_liner": "开源AI办公套件，本地编辑Word/Excel/PPT/PDF，内置AI代理直接改真实文件。",
       "highlights": [
-        "按 GPU 显存、内存、SSD 分层存放 MoE 专家，并提前预取",
-        "针对你的芯片自动编译调优内核，并搭配最佳投机解码草稿模型",
-        "支持 Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU，开箱即用"
+        "字节级保留原格式，仅重写编辑部分，兼容Office",
+        "AI改动以修订和diff呈现，支持一键回滚",
+        "自带genoffice CLI与Agent技能，可被Claude Code等调用"
       ],
-      "use_cases": "想在本地私有运行大模型、没有高端显卡的开发者与个人用户",
-      "quick_start": "curl -fsSL https://magnitude.dev/install.sh | sh",
-      "reason": "今日新增 1409 星，让消费级硬件跑大模型，本地推理门槛再降。",
-      "topics": [],
+      "use_cases": "需要AI辅助处理docx/xlsx/pptx且注重本地隐私的办公人群与开发者。",
+      "quick_start": "",
+      "reason": "今日新增260星，填补开源AI原生Office空白，且深度集成编码代理。",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "claude-code",
+        "cli",
+        "codex",
+        "cursor"
+      ],
       "sources": [
         "trending"
       ]
     },
     {
-      "full_name": "rohitg00/ai-engineering-from-scratch",
-      "html_url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "full_name": "jamiepine/voicebox",
+      "html_url": "https://github.com/jamiepine/voicebox",
       "track_id": "trending-general",
       "track_name": "全站热榜",
       "language": "Python",
-      "stars": 82419,
-      "stars_today": 219,
-      "forks": 14894,
-      "score": 35.03,
+      "stars": 62413,
+      "stars_today": 276,
+      "forks": 7934,
+      "score": 34.95,
       "summary_mode": "ai",
-      "one_liner": "从零手写模型内部、检索管线与Agent运行时，真正学会AI工程。",
+      "one_liner": "本地优先的开源AI语音工作室，集声音克隆、语音生成与听写于一体。",
       "highlights": [
-        "542节课、20阶段，覆盖Python/TS/Rust/Go/Julia",
-        "先手写小版本再对照生产工具，理解失败根因",
-        "一条命令把编码Agent变成AI工程私教"
+        "9种TTS引擎、23种语言，几秒音频即可克隆音色",
+        "全局热键听写进任意输入框，内置本地LLM润色",
+        "兼容OpenAI TTS接口，可接入任意MCP智能体"
       ],
-      "use_cases": "想深入AI底层、不满足于调框架的工程师与学生。",
-      "quick_start": "npx skills add rohitg00/ai-engineering-from-scratch",
-      "reason": "8.2万星热榜项目，免费MIT，体系化补齐AI工程底层能力。",
+      "use_cases": "需要隐私本地化语音克隆、配音或听写的创作者与开发者。",
+      "quick_start": "",
+      "reason": "62k星全站热榜，本地替代ElevenLabs+WisprFlow，隐私且免费。",
       "topics": [
-        "agents",
         "ai",
-        "ai-agents",
-        "ai-engineering",
-        "computer-vision",
-        "course"
+        "cuda",
+        "mlx",
+        "qwen3-tts",
+        "qwen3-tts-ui",
+        "voice-ai"
       ],
       "sources": [
         "trending"
       ]
     },
     {
-      "full_name": "pch/rawmakase",
-      "html_url": "https://github.com/pch/rawmakase",
-      "track_id": "photography-imaging",
-      "track_name": "摄影后期与影像 AI",
-      "language": "Rust",
-      "stars": 1789,
-      "stars_today": 0,
-      "forks": 76,
-      "score": 32.81,
+      "full_name": "elastic/elasticsearch",
+      "html_url": "https://github.com/elastic/elasticsearch",
+      "track_id": "trending-general",
+      "track_name": "全站热榜",
+      "language": "Java",
+      "stars": 79238,
+      "stars_today": 202,
+      "forks": 26188,
+      "score": 34.83,
       "summary_mode": "ai",
-      "one_liner": "用 Rust 编写的免费快速 RAW 照片编辑器，跨平台且非破坏性，对标 Lightroom。",
+      "one_liner": "开源分布式搜索分析引擎，支持全文、向量检索与日志分析。",
       "highlights": [
-        "Rust 实现，GPU 加速预览，支持几乎所有相机 RAW 格式",
-        "内置 AI 降噪、AI 蒙版和实验性 AI 对象移除，本地运行",
-        "可导入 Lightroom 目录与 XMP 预设，支持命令行无头渲染"
+        "近实时搜索海量数据，支持向量检索与RAG集成",
+        "分布式架构可横向扩展，RESTful API 易于集成",
+        "同时覆盖全文搜索、日志、指标与APM等场景"
       ],
-      "use_cases": "适合需要免费、快速、跨平台 RAW 后期工具的摄影师，以及从 Lightroom 迁移的用户。",
-      "quick_start": "brew install --cask pch/tap/rawmakase",
-      "reason": "免费开源、Rust 高性能、AI 功能齐全，是 Lightroom 的有力替代品。",
+      "use_cases": "适合需要全文搜索、日志分析或向量检索的开发者与企业团队",
+      "quick_start": "curl -fsSL https://elastic.co/start-local | sh",
+      "reason": "今日热榜新增202星，向量检索与RAG能力持续受AI应用关注",
       "topics": [
-        "linux-desktop",
-        "omarchy",
-        "photography",
-        "raw-editor"
-      ],
-      "sources": [
-        "search:photography-imaging"
-      ]
-    },
-    {
-      "full_name": "recastnavigation/recastnavigation",
-      "html_url": "https://github.com/recastnavigation/recastnavigation",
-      "track_id": "cae-fem",
-      "track_name": "CAE 仿真与物理 AI",
-      "language": "C++",
-      "stars": 8563,
-      "stars_today": 46,
-      "forks": 1897,
-      "score": 32.42,
-      "summary_mode": "ai",
-      "one_liner": "为游戏自动生成导航网格并提供寻路与群体避障的工业级 C++ 工具集。",
-      "highlights": [
-        "从任意关卡几何体自动体素化生成导航网格，速度快",
-        "模块化设计：Recast 生成、Detour 寻路、TileCache 流式加载",
-        "零依赖，仅需 C++98 编译器，被 Unity/Unreal/Godot 采用"
-      ],
-      "use_cases": "游戏 AI 导航开发、开放世界大场景寻路与人群模拟的引擎/独立开发者",
-      "quick_start": "",
-      "reason": "8563 星行业标准库，今日仍活跃更新，是游戏 AI 导航的事实基石。",
-      "topics": [
-        "ai",
-        "crowd-simulation",
-        "game",
-        "game-ai",
-        "game-dev",
-        "game-development"
+        "elasticsearch",
+        "java",
+        "search-engine"
       ],
       "sources": [
         "trending"
       ]
     },
     {
-      "full_name": "deckerst/aves",
-      "html_url": "https://github.com/deckerst/aves",
+      "full_name": "acoular/acoular",
+      "html_url": "https://github.com/acoular/acoular",
+      "track_id": "nvh-signal",
+      "track_name": "NVH 试验与信号处理",
+      "language": "Python",
+      "stars": 675,
+      "stars_today": 0,
+      "forks": 168,
+      "score": 32.83,
+      "summary_mode": "ai",
+      "one_liner": "Python 声学波束成形库，用麦克风阵列数据生成声源分布图以定位噪声源。",
+      "highlights": [
+        "频域/时域波束成形与反卷积算法齐全，支持 DAMAS、Clean、CMF 等",
+        "支持 1D/2D/3D 映射网格、背景流、旋转与移动声源",
+        "Numba 多线程加速，惰性求值与自动缓存避免重复计算"
+      ],
+      "use_cases": "适合 NVH 试验工程师、声学研究者做麦克风阵列测试与声源定位分析。",
+      "quick_start": "pip install acoular",
+      "reason": "开源 BSD 许可、算法覆盖全面，是声学成像与阵列信号处理的成熟 Python 工具。",
+      "topics": [
+        "acoustic-imaging",
+        "acoustic-testing",
+        "acoustics",
+        "beamforming",
+        "microphone-array",
+        "microphone-array-processing"
+      ],
+      "sources": [
+        "search:nvh-signal"
+      ]
+    },
+    {
+      "full_name": "drewnoakes/metadata-extractor",
+      "html_url": "https://github.com/drewnoakes/metadata-extractor",
       "track_id": "photography-imaging",
       "track_name": "摄影后期与影像 AI",
-      "language": "Dart",
-      "stars": 5635,
+      "language": "Java",
+      "stars": 2850,
       "stars_today": 0,
-      "forks": 273,
-      "score": 31.39,
+      "forks": 510,
+      "score": 32.28,
       "summary_mode": "ai",
-      "one_liner": "Android 上的开源相册与元数据浏览器，支持海量格式与深度信息查看。",
+      "one_liner": "Java 库，从图片、视频、音频文件中读取 Exif、IPTC、XMP、ICC 等元数据。",
       "highlights": [
-        "支持多页TIFF、SVG、GeoTIFF等冷门格式及动态照片、全景识别",
-        "以标签、地图、相册多维导航搜索，集成C2PA与EXIF元数据",
-        "深度融入Android生态，提供小组件、全局搜索与媒体选择器"
+        "支持 JPEG、HEIF、RAW、MP4、WebM 等数十种格式",
+        "解析佳能、尼康、索尼等 18 家相机厂商的 makernote",
+        "覆盖 Exif、IPTC、XMP、ICC、GeoTIFF 等多种元数据标准"
       ],
-      "use_cases": "适合摄影爱好者、元数据研究者及需要管理复杂媒体库的Android用户。",
-      "quick_start": "",
-      "reason": "5.6k星的开源相册工具，元数据探索能力远超系统相册，隐私友好。",
+      "use_cases": "适合摄影后期工具、影像管理软件、媒体处理后端等 Java/Android 开发者。",
+      "quick_start": "<dependency><groupId>com.drewnoakes</groupId><artifactId>metadata-extractor</artifactId><version>2.19.0</version></dependency>",
+      "reason": "摄影后期与影像 AI 赛道的基础设施，格式覆盖广、厂商解析全，是元数据读取的可靠选择。",
       "topics": [
-        "android",
-        "c2pa",
+        "eps",
         "exif",
-        "flutter",
-        "gallery",
-        "geotiff"
+        "icc",
+        "iptc",
+        "java",
+        "jpeg"
       ],
       "sources": [
         "search:photography-imaging"
       ]
     },
     {
-      "full_name": "idaholab/moose",
-      "html_url": "https://github.com/idaholab/moose",
+      "full_name": "darktable-org/darktable",
+      "html_url": "https://github.com/darktable-org/darktable",
+      "track_id": "photography-imaging",
+      "track_name": "摄影后期与影像 AI",
+      "language": "C",
+      "stars": 13592,
+      "stars_today": 0,
+      "forks": 1546,
+      "score": 29.75,
+      "summary_mode": "ai",
+      "one_liner": "开源摄影工作流与RAW非破坏性后期软件，管理、浏览并开发数字底片。",
+      "highlights": [
+        "虚拟灯箱+暗房双视图，数据库管理照片并非破坏性编辑RAW",
+        "可选AI功能：对象蒙版、降噪、放大，支持CPU/GPU推理",
+        "跨Linux/Windows/macOS，支持OpenCL加速与Lua扩展"
+      ],
+      "use_cases": "适合追求自由开源、需要专业RAW后期与照片库管理的摄影师。",
+      "quick_start": "",
+      "reason": "老牌开源摄影工具持续集成可选AI模块，是Lightroom之外值得关注的替代方案。",
+      "topics": [],
+      "sources": [
+        "search:photography-imaging"
+      ]
+    },
+    {
+      "full_name": "Dicklesworthstone/frankensim",
+      "html_url": "https://github.com/Dicklesworthstone/frankensim",
       "track_id": "cae-fem",
       "track_name": "CAE 仿真与物理 AI",
-      "language": "C++",
-      "stars": 2437,
+      "language": "Rust",
+      "stars": 87,
       "stars_today": 0,
-      "forks": 1284,
-      "score": 31.21,
+      "forks": 16,
+      "score": 29.24,
       "summary_mode": "ai",
-      "one_liner": "面向多物理场仿真的开源有限元/有限体积框架，让工程师快速构建复杂耦合仿真。",
+      "one_liner": "为 Rust 提供带契约验证的仿真与设计内核，集成几何、网格、物理求解与优化。",
       "highlights": [
-        "全耦合全隐式多物理场求解器，自动并行支持超10万CPU核",
-        "内置网格自适应与连续/间断伽辽金混合，约30个可插拔接口",
-        "模块化面向对象设计，维度无关物理，简化代码复用"
+        "201 个 fs-* crate 全部带 CONTRACT.md 契约与 6803 个集成测试",
+        "声明式 .fsim 装配描述，每个数值都带来源与证据回执",
+        "覆盖几何、网格、求解器、伴随优化到渲染的完整链路"
       ],
-      "use_cases": "适合核能、材料、力学等领域科研人员与工程师做多物理场耦合仿真。",
+      "use_cases": "需要可复现、可审计的 CAE 仿真与设计优化的 Rust 开发者与科研团队。",
       "quick_start": "",
-      "reason": "由爱达荷国家实验室维护，工业级求解能力与超算扩展性兼具，是CAE开源仿真重要基座。",
+      "reason": "用契约与证据链把仿真可信度工程化，是物理 AI 基础设施的少见尝试。",
       "topics": [
-        "amr",
-        "fem",
-        "finite-elements",
-        "finite-volumes",
-        "multiphysics",
-        "object-oriented"
+        "computational-geometry",
+        "finite-element-method",
+        "numerical-methods",
+        "optimization",
+        "physics-simulation",
+        "rust"
       ],
       "sources": [
         "search:cae-fem"

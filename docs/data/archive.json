@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-10",
+    "count": 10,
+    "ai_enabled": true,
+    "tracks": [
+      "AI 应用与多模态",
+      "CAE 仿真与物理 AI",
+      "NVH 试验与信号处理",
+      "全站热榜",
+      "摄影后期与影像 AI",
+      "效率工具 & 自动化"
+    ],
+    "json_path": "data/digests/2026-12-10.json",
+    "md_path": "digests/2026-12-10.md"
+  },
+  {
     "date": "2026-12-09",
     "count": 10,
     "ai_enabled": true,
