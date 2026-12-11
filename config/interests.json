@@ -14,9 +14,9 @@
   ],
   "tracks": [
     {
-      "id": "nvh-signal",
-      "name": "NVH 试验与信号处理",
-      "description": "振动噪声试验、FFT/阶次跟踪、模态分析、FRF、声品质与车载测试数据（MDF/TDMS/CAN）",
+      "id": "每日热点",
+      "name": "每日热点",
+      "description": "最多星","最多推荐",
       "keywords": [
         "vibration",
         "acoustics",
